@@ -1,0 +1,194 @@
+[
+  {
+    "id": "spencer-mansion",
+    "name": {
+      "en": "Spencer Mansion / Arklay Mountains",
+      "vi": "Dinh Thự Spencer / Dãy Núi Arklay"
+    },
+    "era": "umbrella-era",
+    "region": {
+      "en": "Raccoon City outskirts, Midwestern USA",
+      "vi": "Ngoại ô Raccoon City, miền Trung Tây Mỹ"
+    },
+    "description": {
+      "en": "A remote mountain estate built by Oswell Spencer as a front for Umbrella's first underground bioweapon laboratory. Designed by George Trevor (later killed by Spencer). Beneath the mansion: a multi-level lab conducting T-Virus B.O.W. experiments. In May 1998, containment breach infected all staff. In July 1998, S.T.A.R.S. was lured here by Wesker to generate combat data. Destroyed by self-destruct system.",
+      "vi": "Dinh thự hẻo lánh trên núi được Oswell Spencer xây như vỏ bọc cho phòng lab B.O.W. ngầm đầu tiên của Umbrella. Thiết kế bởi George Trevor (sau bị Spencer giết). Bên dưới: lab nhiều tầng thí nghiệm T-Virus. Tháng 5/1998, virus thoát lây nhiễm toàn bộ nhân viên. Tháng 7/1998, S.T.A.R.S. bị Wesker dẫn dụ để thu thập dữ liệu chiến đấu. Bị phá hủy bởi hệ thống tự hủy."
+    },
+    "events": [
+      "mansion-incident"
+    ],
+    "significance": {
+      "en": "The franchise's founding location — where bioweapon horror began, Wesker's betrayal was revealed, and S.T.A.R.S. was forged through survival.",
+      "vi": "Địa điểm khai sinh franchise — nơi kinh dị B.O.W. bắt đầu, sự phản bội Wesker bị phơi bày, và S.T.A.R.S. được rèn qua sống sót."
+    },
+    "chunk": "S3-LOC"
+  },
+  {
+    "id": "raccoon-city",
+    "name": {
+      "en": "Raccoon City",
+      "vi": "Raccoon City"
+    },
+    "era": "umbrella-era",
+    "region": {
+      "en": "Midwestern USA",
+      "vi": "Miền Trung Tây Mỹ"
+    },
+    "description": {
+      "en": "A mid-sized American city serving as Umbrella's primary base — the corporation embedded in its economy, politics, and police. Umbrella operated NEST (underground G-Virus lab) and compromised RPD leadership. September 1998: T-Virus contaminated water supply via rats from NEST sewers (caused by Birkin's self-injection). 100,000+ zombified. October 1, 1998: US government authorized nuclear missile strike destroying the city.",
+      "vi": "Thành phố cỡ trung ở Mỹ là cơ sở chính Umbrella — tập đoàn ăn sâu vào kinh tế, chính trị, cảnh sát. Umbrella vận hành NEST (lab G-Virus ngầm) và mua chuộc lãnh đạo RPD. Tháng 9/1998: T-Virus nhiễm nguồn nước qua chuột từ cống NEST (do Birkin tự tiêm). Hơn 100.000 bị zombie hóa. 1/10/1998: chính phủ Mỹ cho phép tên lửa hạt nhân phá hủy thành phố."
+    },
+    "events": [
+      "raccoon-city"
+    ],
+    "significance": {
+      "en": "The franchise's defining catastrophe — city-scale demonstration of bioweapon horror. Where Leon, Claire, Jill, and Sherry converge. Destruction by government (not villain) is the darkest institutional commentary.",
+      "vi": "Thảm họa định hình franchise — minh chứng cấp thành phố về kinh dị B.O.W. Nơi Leon, Claire, Jill, Sherry hội tụ. Hủy diệt bởi chính phủ (không phải phản diện) là bình luận thể chế đen tối nhất."
+    },
+    "chunk": "S3-LOC"
+  },
+  {
+    "id": "rural-spain",
+    "name": {
+      "en": "Rural Spain (Village, Castle, Island)",
+      "vi": "Nông Thôn Tây Ban Nha (Làng, Lâu Đài, Đảo)"
+    },
+    "era": "post-umbrella",
+    "region": {
+      "en": "Rural Spain, unspecified province",
+      "vi": "Nông thôn Tây Ban Nha, tỉnh không xác định"
+    },
+    "description": {
+      "en": "Three connected zones: an isolated village (Ganados population), Ramón Salazar's medieval castle, and a militarized island compound with B.O.W. production and Plaga-removal surgery. Los Illuminados used Las Plagas to control the population. Leon Kennedy fought through all three to rescue Ashley Graham (2004). Ada Wong and Jack Krauser operated covertly for Wesker. Island self-destructed after Saddler's death.",
+      "vi": "Ba khu vực kết nối: làng biệt lập (dân Ganados), lâu đài trung cổ Ramón Salazar, và cơ sở đảo quân sự hóa với sản xuất B.O.W. và phẫu thuật loại Plaga. Los Illuminados dùng Las Plagas kiểm soát dân. Leon Kennedy chiến đấu xuyên cả ba để giải cứu Ashley Graham (2004). Ada Wong và Jack Krauser hoạt động bí mật cho Wesker. Đảo tự hủy sau cái chết Saddler."
+    },
+    "events": [
+      "los-plagas"
+    ],
+    "significance": {
+      "en": "First non-Umbrella location — bioterrorism can emerge from any ideology. Where the threat model shifted from viral infection to parasitic mind-control.",
+      "vi": "Địa điểm không-Umbrella đầu tiên — khủng bố sinh học phát sinh từ bất kỳ hệ tư tưởng nào. Nơi mô hình mối đe dọa chuyển từ virus sang kiểm soát tâm trí ký sinh."
+    },
+    "chunk": "S3-LOC"
+  },
+  {
+    "id": "kijuju",
+    "name": {
+      "en": "Kijuju, West Africa",
+      "vi": "Kijuju, Tây Phi"
+    },
+    "era": "post-umbrella",
+    "region": {
+      "en": "West Africa (unspecified country)",
+      "vi": "Tây Phi (quốc gia không xác định)"
+    },
+    "description": {
+      "en": "Region centered around a former Tricell facility converted into Wesker's Uroboros production base. Local population infected with combat-optimized Las Plagas (Majini). Chosen for remoteness, Tricell infrastructure, and proximity to Progenitor flower habitat. Managed by Excella Gionne with Irving as arms dealer. Chris and Sheva fought through markets, wetlands, oil fields, and Tricell facilities. Jill held in cryogenic stasis here. Final confrontation in volcanic caldera where Wesker was killed.",
+      "vi": "Khu vực quanh cơ sở Tricell cũ chuyển thành căn cứ sản xuất Uroboros Wesker. Dân nhiễm Las Plagas tối ưu chiến đấu (Majini). Chọn vì hẻo lánh, hạ tầng Tricell, gần môi trường sống hoa Progenitor. Quản lý bởi Excella Gionne với Irving là trung gian. Chris và Sheva chiến đấu qua chợ, đầm lầy, giàn khoan, cơ sở Tricell. Jill bị giam đông lạnh tại đây. Đối đầu cuối trong núi lửa nơi Wesker bị tiêu diệt."
+    },
+    "events": [
+      "uroboros"
+    ],
+    "significance": {
+      "en": "Where the Wesker arc ended — 15 years of villainy concluded in a volcano. Also where the Progenitor flower originated, creating a narrative circle: the virus began in Africa and the franchise's greatest villain died there.",
+      "vi": "Nơi vòng cung Wesker kết thúc — 15 năm phản diện khép lại trong núi lửa. Cũng nơi hoa Progenitor bắt nguồn, tạo vòng tròn tường thuật: virus bắt đầu ở châu Phi và phản diện lớn nhất chết ở châu Phi."
+    },
+    "chunk": "S3-LOC"
+  },
+  {
+    "id": "dulvey",
+    "name": {
+      "en": "Dulvey, Louisiana (Baker Plantation)",
+      "vi": "Dulvey, Louisiana (Trang Trại Baker)"
+    },
+    "era": "winters-saga",
+    "region": {
+      "en": "Dulvey, Louisiana, USA",
+      "vi": "Dulvey, Louisiana, Mỹ"
+    },
+    "description": {
+      "en": "A decaying plantation in the Louisiana bayou, home to the Baker family. In 2014, freighter Annabelle ran aground nearby carrying Eveline (E-001), who infected the Bakers with Mold. For three years they kidnapped and killed under Eveline's hive-mind control. In July 2017, Ethan Winters arrived for Mia. The compound included main house, guest house, old house, Lucas's death-trap areas, salt mine, and wrecked tanker. Ethan was killed early by Jack but sustained by Mold. Sealed by Chris's extraction team after Eveline's destruction.",
+      "vi": "Trang trại mục nát trong đầm lầy Louisiana, nhà gia đình Baker. 2014: tàu Annabelle mắc cạn gần đó chở Eveline (E-001), lây nhiễm Mold cho gia đình Baker. Suốt ba năm họ bắt cóc và giết dưới kiểm soát tâm trí bầy đàn Eveline. Tháng 7/2017, Ethan Winters đến tìm Mia. Khu phức hợp gồm nhà chính, nhà khách, nhà cũ, khu bẫy Lucas, mỏ muối, xác tàu. Ethan bị Jack giết sớm nhưng Mold duy trì. Chris niêm phong sau khi Eveline bị tiêu diệt."
+    },
+    "events": [
+      "baker-plantation"
+    ],
+    "significance": {
+      "en": "The franchise's genre reset location — RE returned to intimate domestic horror. Where the Mold paradigm was introduced and Ethan unknowingly became a walking corpse.",
+      "vi": "Địa điểm reset thể loại franchise — RE quay về kinh dị gia đình thân mật. Nơi paradigm Mold được giới thiệu và Ethan vô thức trở thành xác chết biết đi."
+    },
+    "chunk": "S3-LOC"
+  },
+  {
+    "id": "the-village",
+    "name": {
+      "en": "The Village (Eastern Europe)",
+      "vi": "Ngôi Làng (Đông Âu)"
+    },
+    "era": "winters-saga",
+    "region": {
+      "en": "Eastern Europe (likely Romania)",
+      "vi": "Đông Âu (có thể Romania)"
+    },
+    "description": {
+      "en": "Medieval-style mountain village ruled by Mother Miranda for a century. Sits above the Megamycete — source of the Mold and indirect origin of all Umbrella bioweapons. Miranda used Cadou to create Four Lords governing domains: Castle Dimitrescu, House Beneviento, Reservoir (Moreau), Factory (Heisenberg). In 2021, Miranda abducted Rose Winters and split her bio-essence into four flasks. Ethan fought through all domains, killed every Lord. Village destroyed when Ethan detonated explosives at the Megamycete's core, sacrificing himself.",
+      "vi": "Làng kiểu trung cổ trên núi được Mother Miranda cai trị một thế kỷ. Nằm trên Megamycete — nguồn gốc Mold và khởi nguồn gián tiếp mọi B.O.W. Umbrella. Miranda dùng Cadou tạo Tứ Lãnh Chúa cai quản: Castle Dimitrescu, House Beneviento, Hồ Chứa (Moreau), Nhà Máy (Heisenberg). 2021: Miranda bắt Rose Winters, chia linh hồn sinh học thành bốn lọ. Ethan chiến đấu qua bốn lãnh địa, giết mọi Lãnh Chúa. Làng bị phá hủy khi Ethan kích nổ thuốc nổ tại lõi Megamycete, hy sinh bản thân."
+    },
+    "events": [
+      "village-miranda"
+    ],
+    "significance": {
+      "en": "The franchise's deepest origin point — Megamycete predates everything. Where Ethan's death was revealed, Miranda's century-long obsession ended, and the Winters saga concluded. Retconned the franchise: Spencer learned from Miranda, making every Umbrella bioweapon a derivative of what was found here.",
+      "vi": "Điểm khởi nguồn sâu nhất franchise — Megamycete có trước mọi thứ. Nơi cái chết Ethan được tiết lộ, ám ảnh trăm năm Miranda kết thúc, Winters-saga khép lại. Retcon franchise: Spencer học từ Miranda, mọi B.O.W. Umbrella là dẫn xuất từ những gì tìm thấy đây."
+    },
+    "chunk": "S3-LOC"
+  },
+  {
+    "id": "rockfort-island",
+    "name": {
+      "en": "Rockfort Island / Antarctic Base",
+      "vi": "Đảo Rockfort / Căn Cứ Nam Cực"
+    },
+    "era": "umbrella-era",
+    "region": {
+      "en": "South Pacific (Rockfort) / Antarctica (Base)",
+      "vi": "Nam Thái Bình Dương (Rockfort) / Nam Cực (Căn cứ)"
+    },
+    "description": {
+      "en": "Rockfort: Umbrella prison and military facility with secret lab. Antarctic Base: Alexia Ashford's T-Veronica research station and 15-year cryogenic incubation site. In Code Veronica (1998), Claire was imprisoned on Rockfort; outbreak triggered by attack (likely Wesker's forces). Claire escaped with Steve Burnside. At Antarctic Base, Alexia awoke with T-Veronica powers. Steve was forcibly infected and died. Chris killed Alexia. Wesker claimed T-Veronica samples.",
+      "vi": "Rockfort: nhà tù và cơ sở quân sự Umbrella với lab bí mật. Căn cứ Nam Cực: trạm nghiên cứu T-Veronica của Alexia Ashford và nơi ủ đông lạnh 15 năm. Code Veronica (1998): Claire bị giam trên Rockfort; dịch bùng phát do tấn công (có thể lực lượng Wesker). Claire trốn cùng Steve Burnside. Tại căn cứ Nam Cực, Alexia tỉnh dậy với sức mạnh T-Veronica. Steve bị tiêm cưỡng bức và chết. Chris giết Alexia. Wesker chiếm mẫu T-Veronica."
+    },
+    "events": [
+      "rockfort-antarctic"
+    ],
+    "significance": {
+      "en": "Bridges Umbrella Era to post-Umbrella world — Wesker's T-Veronica acquisition here fed his Uroboros project. Only franchise location spanning two continents in one game.",
+      "vi": "Cầu nối Kỷ nguyên Umbrella sang thế giới hậu Umbrella — việc Wesker thu T-Veronica ở đây nuôi dự án Uroboros. Địa điểm franchise duy nhất trải hai châu lục trong một game."
+    },
+    "chunk": "S3-LOC"
+  },
+  {
+    "id": "spencer-estate",
+    "name": {
+      "en": "Spencer Estate (2006)",
+      "vi": "Dinh Thự Spencer (2006)"
+    },
+    "era": "post-umbrella",
+    "region": {
+      "en": "Europe (unspecified)",
+      "vi": "Châu Âu (không xác định)"
+    },
+    "description": {
+      "en": "Spencer's private European residence where he lived in hiding post-Umbrella. In 2006, Chris and Jill tracked Spencer here. Wesker arrived first: Spencer revealed the Wesker Children project — Wesker was one of many genetically engineered children created as Progenitor hosts. Wesker killed Spencer. In the ensuing fight, Jill tackled Wesker through a cliff-side window. Both fell; Jill survived but was captured and held in cryogenic stasis for three years as Wesker's antibody source and P30 mind-control weapon.",
+      "vi": "Nơi ở riêng của Spencer tại Châu Âu, sống ẩn sau Umbrella sụp đổ. 2006: Chris và Jill truy tìm Spencer. Wesker đến trước: Spencer tiết lộ dự án Wesker Children — Wesker là một trong nhiều trẻ kỹ thuật gen tạo làm vật chủ Progenitor. Wesker giết Spencer. Trong trận chiến, Jill lao vào Wesker qua cửa sổ vách đá. Cả hai rơi; Jill sống sót nhưng bị bắt và giam đông lạnh ba năm làm nguồn kháng thể và vũ khí kiểm soát tâm trí P30."
+    },
+    "events": [
+      "spencer-estate-confrontation"
+    ],
+    "significance": {
+      "en": "Where Spencer→Wesker villain chain completed. Wesker Children reveal recontextualized Wesker's history. Where Jill's three-year enslavement began — darkest fate of any franchise hero.",
+      "vi": "Nơi chuỗi phản diện Spencer→Wesker hoàn thành. Tiết lộ Wesker Children đặt lại bối cảnh lịch sử Wesker. Nơi ba năm nô lệ Jill bắt đầu — số phận đen tối nhất anh hùng franchise."
+    },
+    "chunk": "S3-LOC"
+  }
+]

@@ -1,0 +1,388 @@
+[
+  {
+    "id": "rel-chris-claire",
+    "source": "chris-redfield",
+    "target": "claire-redfield",
+    "type": "family",
+    "label": { "en": "Siblings", "vi": "Anh em ruột" },
+    "description": {
+      "en": "Chris is Claire's older brother. Claire went to Raccoon City specifically to find him (RE2). Chris later rescued Claire from Rockfort Island (Code Veronica). Their bond is one of the few purely positive relationships in the franchise.",
+      "vi": "Chris là anh trai của Claire. Claire đến Raccoon City đặc biệt để tìm anh (RE2). Chris sau đó giải cứu Claire khỏi đảo Rockfort (Code Veronica). Mối quan hệ của họ là một trong số ít quan hệ thuần túy tích cực trong franchise."
+    },
+    "strength": 5,
+    "tone": "positive",
+    "evolution": [
+      { "game": "RE2", "change": "Claire searches for Chris in Raccoon City" },
+      { "game": "Code Veronica", "change": "Chris rescues Claire from Rockfort Island" }
+    ]
+  },
+  {
+    "id": "rel-chris-jill",
+    "source": "chris-redfield",
+    "target": "jill-valentine",
+    "type": "ally",
+    "label": { "en": "Partners / S.T.A.R.S. teammates", "vi": "Đồng đội S.T.A.R.S. / Đối tác" },
+    "description": {
+      "en": "S.T.A.R.S. Alpha Team partners since 1998. Jill sacrificed herself pushing Wesker off a cliff to save Chris — presumed dead for years. Chris never stopped searching for her. In RE5, he discovered Wesker had captured and mind-controlled Jill. Chris and Sheva freed her. One of the franchise's deepest bonds.",
+      "vi": "Đồng đội S.T.A.R.S. Alpha Team từ 1998. Jill hy sinh bản thân đẩy Wesker khỏi vách đá để cứu Chris — bị cho là đã chết nhiều năm. Chris không bao giờ ngừng tìm kiếm cô. Trong RE5, anh phát hiện Wesker đã bắt và kiểm soát tâm trí Jill. Chris và Sheva giải cứu cô. Một trong những mối quan hệ sâu sắc nhất franchise."
+    },
+    "strength": 5,
+    "tone": "positive",
+    "evolution": [
+      { "game": "RE1", "change": "Partners in Mansion Incident" },
+      { "game": "RE5 (pre-events)", "change": "Jill falls off cliff with Wesker saving Chris — presumed dead" },
+      { "game": "RE5", "change": "Chris discovers Jill alive but mind-controlled; frees her" }
+    ]
+  },
+  {
+    "id": "rel-chris-wesker",
+    "source": "chris-redfield",
+    "target": "albert-wesker",
+    "type": "enemy",
+    "label": { "en": "Nemesis (15 years)", "vi": "Kẻ thù truyền kiếp (15 năm)" },
+    "description": {
+      "en": "The franchise's longest antagonist thread. Wesker was Chris's captain in S.T.A.R.S. — betrayed the team in RE1. Chris spent 15 years (1998–2009) opposing Wesker across multiple games. Wesker captured and mind-controlled Chris's partner Jill. Chris finally killed Wesker in a volcano in RE5.",
+      "vi": "Sợi chỉ phản diện dài nhất franchise. Wesker là đội trưởng của Chris trong S.T.A.R.S. — phản bội đội trong RE1. Chris dành 15 năm (1998–2009) đối đầu Wesker xuyên nhiều game. Wesker bắt và kiểm soát tâm trí Jill, đồng đội của Chris. Chris cuối cùng tiêu diệt Wesker trong núi lửa RE5."
+    },
+    "strength": 5,
+    "tone": "negative",
+    "evolution": [
+      { "game": "RE1", "change": "Wesker revealed as traitor captain" },
+      { "game": "RE5 (pre-events)", "change": "Wesker captures Jill" },
+      { "game": "RE5", "change": "Chris kills Wesker in volcano — arc ends" }
+    ]
+  },
+  {
+    "id": "rel-chris-ethan",
+    "source": "chris-redfield",
+    "target": "ethan-winters",
+    "type": "ally",
+    "label": { "en": "Complicated ally", "vi": "Đồng minh phức tạp" },
+    "description": {
+      "en": "Chris's team helped Ethan escape the Baker plantation in RE7. In RE Village, Chris's raid on the Winters household appeared to be a betrayal — but Chris was actually targeting Mother Miranda who had replaced Mia. Chris kept Ethan in the dark to protect the operation. Ethan sacrificed himself before Chris could save him.",
+      "vi": "Đội của Chris giúp Ethan thoát khỏi trang trại Baker trong RE7. Trong RE Village, vụ đột kích nhà Winters có vẻ là phản bội — nhưng Chris thực ra nhắm vào Mother Miranda đã thay thế Mia. Chris giấu Ethan để bảo vệ chiến dịch. Ethan hy sinh trước khi Chris kịp cứu."
+    },
+    "strength": 3,
+    "tone": "complex",
+    "evolution": [
+      { "game": "RE7", "change": "Chris's team evacuates Ethan" },
+      { "game": "RE Village", "change": "Chris raids Ethan's home (misdirection); Ethan sacrifices before rescue" }
+    ]
+  },
+  {
+    "id": "rel-leon-ada",
+    "source": "leon-kennedy",
+    "target": "ada-wong",
+    "type": "romantic",
+    "label": { "en": "Complicated romance", "vi": "Mối tình phức tạp" },
+    "description": {
+      "en": "Met in Raccoon City (RE2). Developed feelings despite Ada being on a spy mission. Ada was shot and fell — Leon believed she died. She survived. In RE4, Ada saved Leon's life repeatedly against her mission objectives. She double-crossed Wesker to protect Leon indirectly. In RE6, their paths crossed again. She repeatedly puts Leon's survival above her mission — the one consistent pattern in her otherwise unknowable loyalties.",
+      "vi": "Gặp nhau tại Raccoon City (RE2). Nảy sinh tình cảm dù Ada đang trong nhiệm vụ gián điệp. Ada bị bắn và ngã — Leon tin cô đã chết. Cô sống sót. Trong RE4, Ada cứu mạng Leon nhiều lần trái với mục tiêu nhiệm vụ. Cô phản bội Wesker để gián tiếp bảo vệ Leon. Trong RE6, đường đi của họ lại giao nhau. Cô luôn đặt sự sống sót của Leon trên nhiệm vụ — mẫu hành vi nhất quán duy nhất trong lòng trung thành bí ẩn của cô."
+    },
+    "strength": 4,
+    "tone": "complex",
+    "evolution": [
+      { "game": "RE2", "change": "First meeting; Ada 'dies'" },
+      { "game": "RE4", "change": "Ada repeatedly saves Leon, double-crosses Wesker" },
+      { "game": "RE6", "change": "Paths cross again amid clone subplot" }
+    ]
+  },
+  {
+    "id": "rel-leon-claire",
+    "source": "leon-kennedy",
+    "target": "claire-redfield",
+    "type": "ally",
+    "label": { "en": "Raccoon City survivors", "vi": "Đồng hành sống sót Raccoon City" },
+    "description": {
+      "en": "Met during the Raccoon City outbreak (RE2). Worked together to survive and protect Sherry Birkin. Their shared trauma bonded them permanently. Went separate ways after — Leon to government service, Claire to TerraSave — but remained allies.",
+      "vi": "Gặp nhau trong dịch bệnh bùng phát Raccoon City (RE2). Cùng nhau sống sót và bảo vệ Sherry Birkin. Chấn thương chung gắn kết họ vĩnh viễn. Đi con đường riêng sau đó — Leon vào chính phủ, Claire vào TerraSave — nhưng vẫn là đồng minh."
+    },
+    "strength": 3,
+    "tone": "positive",
+    "evolution": [
+      { "game": "RE2", "change": "Survive Raccoon City together" }
+    ]
+  },
+  {
+    "id": "rel-leon-sherry",
+    "source": "leon-kennedy",
+    "target": "sherry-birkin",
+    "type": "ally",
+    "label": { "en": "Protector → Colleagues", "vi": "Người bảo vệ → Đồng nghiệp" },
+    "description": {
+      "en": "Leon helped protect 12-year-old Sherry during the Raccoon City escape (RE2). By RE6, Sherry has grown into a DSO agent — they are now professional colleagues in the same government agency.",
+      "vi": "Leon giúp bảo vệ Sherry 12 tuổi trong cuộc chạy trốn khỏi Raccoon City (RE2). Đến RE6, Sherry đã trưởng thành thành đặc vụ DSO — họ giờ là đồng nghiệp trong cùng cơ quan chính phủ."
+    },
+    "strength": 3,
+    "tone": "positive",
+    "evolution": [
+      { "game": "RE2", "change": "Leon protects child Sherry" },
+      { "game": "RE6", "change": "Both now DSO agents" }
+    ]
+  },
+  {
+    "id": "rel-claire-sherry",
+    "source": "claire-redfield",
+    "target": "sherry-birkin",
+    "type": "ally",
+    "label": { "en": "Surrogate family / Protector", "vi": "Gia đình thay thế / Người bảo vệ" },
+    "description": {
+      "en": "Claire found and protected 12-year-old Sherry during the Raccoon City outbreak (RE2). Became a surrogate family figure — one of the franchise's most emotionally significant bonds. Their relationship mirrors the protective instinct that defines Claire's character.",
+      "vi": "Claire tìm thấy và bảo vệ Sherry 12 tuổi trong dịch bệnh bùng phát Raccoon City (RE2). Trở thành người gia đình thay thế — một trong những mối quan hệ cảm xúc quan trọng nhất franchise. Mối quan hệ của họ phản ánh bản năng bảo vệ định nghĩa nhân vật Claire."
+    },
+    "strength": 5,
+    "tone": "positive",
+    "evolution": [
+      { "game": "RE2", "change": "Claire becomes Sherry's protector" },
+      { "game": "RE6", "change": "Sherry is now an adult agent — Claire's influence shaped her" }
+    ]
+  },
+  {
+    "id": "rel-ethan-mia",
+    "source": "ethan-winters",
+    "target": "mia-winters",
+    "type": "romantic",
+    "label": { "en": "Husband & Wife", "vi": "Vợ chồng" },
+    "description": {
+      "en": "Married couple. Mia disappeared for 3 years — secretly a Connections operative transporting Eveline. Ethan went to the Baker plantation to rescue her. In RE Village, Miranda replaced Mia with a disguise. Ethan never fully learned the extent of Mia's secret past.",
+      "vi": "Vợ chồng. Mia mất tích 3 năm — bí mật là đặc vụ The Connections vận chuyển Eveline. Ethan đến trang trại Baker để cứu cô. Trong RE Village, Miranda thay thế Mia bằng ngụy trang. Ethan không bao giờ biết hết quá khứ bí mật của Mia."
+    },
+    "strength": 5,
+    "tone": "complex",
+    "evolution": [
+      { "game": "RE7", "change": "Ethan rescues Mia; discovers she was hiding something" },
+      { "game": "RE Village", "change": "Miranda impersonates Mia; Ethan dies before reunion" }
+    ]
+  },
+  {
+    "id": "rel-ethan-rose",
+    "source": "ethan-winters",
+    "target": "rose-winters",
+    "type": "family",
+    "label": { "en": "Father → Daughter", "vi": "Cha → Con gái" },
+    "description": {
+      "en": "Ethan's entire motivation in RE Village is saving Rose. He defeats four lords and Miranda to recover her. Sacrifices his life detonating the Megamycete so Rose can live. Rose inherits both his legacy and Mold-based powers.",
+      "vi": "Toàn bộ động lực của Ethan trong RE Village là cứu Rose. Anh đánh bại Tứ Lãnh Chúa và Miranda để lấy lại cô bé. Hy sinh bản thân kích nổ Megamycete để Rose được sống. Rose thừa hưởng cả di sản và sức mạnh Mold của anh."
+    },
+    "strength": 5,
+    "tone": "positive",
+    "evolution": [
+      { "game": "RE Village", "change": "Ethan fights through everything to save Rose; dies for her" },
+      { "game": "Shadows of Rose", "change": "Rose confronts her father's legacy within the Megamycete" }
+    ]
+  },
+  {
+    "id": "rel-ethan-miranda",
+    "source": "ethan-winters",
+    "target": "mother-miranda",
+    "type": "enemy",
+    "label": { "en": "Final enemy", "vi": "Kẻ thù cuối cùng" },
+    "description": {
+      "en": "Miranda kidnapped Rose and impersonated Mia. Ethan fought through her Four Lords and ultimately killed her. Both are parents driven by love for their children — Miranda's century-long grief for Eva mirrors Ethan's desperate fight for Rose. This parallel gives the confrontation unusual emotional depth.",
+      "vi": "Miranda bắt cóc Rose và giả dạng Mia. Ethan chiến đấu xuyên qua Tứ Lãnh Chúa và cuối cùng tiêu diệt bà. Cả hai đều là cha/mẹ được thúc đẩy bởi tình yêu con — nỗi đau mất mát trăm năm của Miranda cho Eva phản chiếu cuộc chiến tuyệt vọng của Ethan cho Rose. Sự song song này tạo chiều sâu cảm xúc bất thường cho cuộc đối đầu."
+    },
+    "strength": 5,
+    "tone": "negative",
+    "evolution": [
+      { "game": "RE Village", "change": "Miranda kidnaps Rose, impersonates Mia; Ethan kills Miranda" }
+    ]
+  },
+  {
+    "id": "rel-wesker-spencer",
+    "source": "albert-wesker",
+    "target": "oswell-spencer",
+    "type": "enemy",
+    "label": { "en": "Creation kills creator", "vi": "Tạo vật giết người tạo ra" },
+    "description": {
+      "en": "Spencer created Wesker through the Wesker Children project — genetically engineered him from childhood. Wesker killed Spencer at his estate in 2006 when Spencer tried to reveal the truth about the project. A deeply ironic relationship: the creator destroyed by his most successful creation.",
+      "vi": "Spencer tạo ra Wesker qua dự án Wesker Children — kỹ thuật gen từ nhỏ. Wesker giết Spencer tại dinh thự năm 2006 khi Spencer cố tiết lộ sự thật về dự án. Mối quan hệ đầy mỉa mai: người tạo ra bị hủy diệt bởi tạo vật thành công nhất."
+    },
+    "strength": 5,
+    "tone": "negative",
+    "evolution": [
+      { "game": "RE1-era", "change": "Wesker serves Spencer's Umbrella" },
+      { "game": "RE5 (pre-events, 2006)", "change": "Wesker kills Spencer" }
+    ]
+  },
+  {
+    "id": "rel-wesker-ada",
+    "source": "albert-wesker",
+    "target": "ada-wong",
+    "type": "professional",
+    "label": { "en": "Employer → Agent", "vi": "Chủ thuê → Đặc vụ" },
+    "description": {
+      "en": "Wesker employed Ada as a field agent in RE4 to retrieve Las Plagas samples. Ada completed the mission but double-crossed him — giving Wesker a subordinate Plagas sample and keeping the dominant one for her own client. A transactional relationship defined by mutual opportunism.",
+      "vi": "Wesker thuê Ada làm đặc vụ thực địa trong RE4 để lấy mẫu Las Plagas. Ada hoàn thành nhiệm vụ nhưng phản bội hắn — đưa Wesker mẫu phụ và giữ mẫu chính cho khách hàng riêng. Mối quan hệ giao dịch được định nghĩa bởi chủ nghĩa cơ hội lẫn nhau."
+    },
+    "strength": 2,
+    "tone": "negative",
+    "evolution": [
+      { "game": "RE4", "change": "Ada works for Wesker but betrays him" }
+    ]
+  },
+  {
+    "id": "rel-spencer-miranda",
+    "source": "oswell-spencer",
+    "target": "mother-miranda",
+    "type": "professional",
+    "label": { "en": "Student → Teacher", "vi": "Học trò → Thầy" },
+    "description": {
+      "en": "Spencer studied under Miranda in Europe. She showed him the Progenitor flower — the origin of all bioweapons. Spencer took this knowledge to found Umbrella without crediting Miranda. Miranda predates and is the true origin of Umbrella's research. This relationship connects the franchise's earliest (Miranda, 1919) and most prominent (Umbrella, 1968) villains.",
+      "vi": "Spencer học dưới trướng Miranda ở châu Âu. Bà chỉ cho ông hoa Progenitor — nguồn gốc mọi vũ khí sinh học. Spencer lấy kiến thức đi sáng lập Umbrella mà không ghi công Miranda. Miranda có trước và là nguồn gốc thật sự nghiên cứu của Umbrella. Mối quan hệ này kết nối phản diện sớm nhất (Miranda, 1919) và nổi bật nhất (Umbrella, 1968) của franchise."
+    },
+    "strength": 4,
+    "tone": "negative",
+    "evolution": [
+      { "game": "Pre-RE (1950s-60s)", "change": "Spencer studies under Miranda, learns of Progenitor" },
+      { "game": "RE Village (revealed)", "change": "Connection between Miranda and Umbrella's origin exposed" }
+    ]
+  },
+  {
+    "id": "rel-birkin-sherry",
+    "source": "william-birkin",
+    "target": "sherry-birkin",
+    "type": "family",
+    "label": { "en": "Father → Daughter", "vi": "Cha → Con gái" },
+    "description": {
+      "en": "William is Sherry's father. His obsession with G-Virus destroyed their family. In his mutated G-form, he implanted a G-embryo in Sherry (unknowingly seeking a compatible host). This gave Sherry G-Virus antibodies and regenerative abilities that define her adult life.",
+      "vi": "William là cha của Sherry. Nỗi ám ảnh G-Virus của ông phá hủy gia đình. Trong hình dạng đột biến G, ông cấy phôi G-Virus vào Sherry (vô thức tìm vật chủ tương thích). Điều này cho Sherry kháng thể G-Virus và khả năng tái sinh định hình cuộc đời trưởng thành của cô."
+    },
+    "strength": 4,
+    "tone": "complex",
+    "evolution": [
+      { "game": "RE2", "change": "Birkin mutates, implants G-embryo in his own daughter" }
+    ]
+  },
+  {
+    "id": "rel-birkin-wesker",
+    "source": "william-birkin",
+    "target": "albert-wesker",
+    "type": "professional",
+    "label": { "en": "Research partners", "vi": "Đồng nghiệp nghiên cứu" },
+    "description": {
+      "en": "Close research partners at Umbrella's Raccoon City underground lab. Both brilliant, both ambitious, both ultimately betrayed Umbrella — Birkin through desperate self-preservation, Wesker through calculated ambition. Birkin's G-Virus research and Wesker's prototype virus work ran in parallel.",
+      "vi": "Đồng nghiệp nghiên cứu thân thiết tại phòng thí nghiệm ngầm Raccoon City của Umbrella. Cả hai đều thiên tài, cả hai đều tham vọng, cả hai cuối cùng đều phản bội Umbrella — Birkin qua sự tự bảo tồn tuyệt vọng, Wesker qua tham vọng tính toán. Nghiên cứu G-Virus của Birkin và virus nguyên mẫu của Wesker diễn ra song song."
+    },
+    "strength": 3,
+    "tone": "neutral",
+    "evolution": [
+      { "game": "RE1-era", "change": "Research partners at Umbrella" },
+      { "game": "RE2", "change": "Birkin dies; Wesker continues independently" }
+    ]
+  },
+  {
+    "id": "rel-miranda-rose",
+    "source": "mother-miranda",
+    "target": "rose-winters",
+    "type": "enemy",
+    "label": { "en": "Wants Rose as vessel for Eva", "vi": "Muốn Rose làm vật chủ cho Eva" },
+    "description": {
+      "en": "Miranda targeted Rose as the perfect genetic vessel to resurrect her dead daughter Eva through consciousness transfer. Rose's innate Mold powers made her uniquely compatible. Miranda kidnapped Rose and split her into four flasks for the ceremony. Ethan's sacrifice prevented the resurrection.",
+      "vi": "Miranda nhắm Rose là vật chủ gen hoàn hảo để tái sinh con gái đã chết Eva qua chuyển giao ý thức. Sức mạnh Mold bẩm sinh của Rose khiến cô tương thích đặc biệt. Miranda bắt cóc Rose và chia thành 4 bình cho nghi lễ. Sự hy sinh của Ethan ngăn chặn sự tái sinh."
+    },
+    "strength": 5,
+    "tone": "negative",
+    "evolution": [
+      { "game": "RE Village", "change": "Miranda kidnaps and splits Rose; ceremony prevented by Ethan" }
+    ]
+  },
+  {
+    "id": "rel-jill-wesker",
+    "source": "jill-valentine",
+    "target": "albert-wesker",
+    "type": "enemy",
+    "label": { "en": "Captor / Mind control victim", "vi": "Bị bắt giữ / Nạn nhân kiểm soát tâm trí" },
+    "description": {
+      "en": "Jill fell off a cliff pushing Wesker to save Chris — presumed dead. Wesker captured her, fitted a mind-control device on her chest, and used her as a weapon against BSAA. Chris and Sheva removed the device and freed her in RE5. One of Wesker's most personal acts of cruelty.",
+      "vi": "Jill ngã khỏi vách đá khi đẩy Wesker để cứu Chris — bị cho là đã chết. Wesker bắt cô, gắn thiết bị kiểm soát tâm trí lên ngực, và sử dụng cô làm vũ khí chống BSAA. Chris và Sheva gỡ thiết bị và giải cứu cô trong RE5. Một trong những hành động tàn nhẫn cá nhân nhất của Wesker."
+    },
+    "strength": 4,
+    "tone": "negative",
+    "evolution": [
+      { "game": "RE5 (pre-events)", "change": "Wesker captures Jill after cliff fall" },
+      { "game": "RE5", "change": "Chris and Sheva free Jill from mind control" }
+    ]
+  },
+  {
+    "id": "rel-miranda-eveline",
+    "source": "mother-miranda",
+    "target": "eveline",
+    "type": "professional",
+    "label": { "en": "Origin of Eveline's Mold", "vi": "Nguồn gốc Mold của Eveline" },
+    "description": {
+      "en": "The Connections created Eveline using Mold samples that ultimately trace back to Miranda's research with the Megamycete. Eveline is, in a sense, a derivative of Miranda's century-long work — weaponized by a criminal syndicate. Miranda herself never directly controlled Eveline.",
+      "vi": "The Connections tạo ra Eveline sử dụng mẫu Mold bắt nguồn từ nghiên cứu của Miranda với Megamycete. Eveline, theo một nghĩa nào đó, là dẫn xuất từ công trình trăm năm của Miranda — được tập đoàn tội phạm vũ khí hóa. Miranda không bao giờ trực tiếp kiểm soát Eveline."
+    },
+    "strength": 2,
+    "tone": "neutral",
+    "evolution": [
+      { "game": "RE7/RE Village (revealed)", "change": "Connection between Miranda's research and Eveline's creation exposed" }
+    ]
+  },
+  {
+    "id": "rel-miranda-fourlords",
+    "source": "mother-miranda",
+    "target": "lady-dimitrescu",
+    "type": "professional",
+    "label": { "en": "Creator → Lord", "vi": "Người tạo ra → Lãnh Chúa" },
+    "description": {
+      "en": "Miranda implanted Cadou in villagers seeking Eva vessels. Four survived with powers: Dimitrescu, Heisenberg, Moreau, Beneviento. None were suitable vessels. Miranda used them as territorial guardians. Heisenberg secretly plotted against her; Moreau desperately sought her approval.",
+      "vi": "Miranda cấy Cadou vào dân làng tìm vật chủ cho Eva. Bốn người sống sót có sức mạnh: Dimitrescu, Heisenberg, Moreau, Beneviento. Không ai phù hợp làm vật chủ. Miranda dùng họ làm người canh giữ lãnh thổ. Heisenberg bí mật âm mưu chống bà; Moreau tuyệt vọng tìm kiếm sự chấp thuận."
+    },
+    "strength": 4,
+    "tone": "complex",
+    "evolution": [
+      { "game": "RE Village", "change": "Four Lords serve Miranda; all killed by Ethan" }
+    ]
+  },
+  {
+    "id": "rel-eveline-mia",
+    "source": "eveline",
+    "target": "mia-winters",
+    "type": "professional",
+    "label": { "en": "Bioweapon → Handler", "vi": "Vũ khí sinh học → Người hộ tống" },
+    "description": {
+      "en": "Mia was assigned by The Connections as Eveline's handler during transport on the Annabelle. Eveline lost control, infected Mia, and sank the ship. Mia became Eveline's puppet for 3 years at the Baker plantation. The handler-weapon relationship inverted — Eveline controlled her 'caretaker.'",
+      "vi": "Mia được The Connections giao làm người hộ tống Eveline trên tàu Annabelle. Eveline mất kiểm soát, lây nhiễm Mia, và đánh chìm tàu. Mia trở thành con rối của Eveline suốt 3 năm tại trang trại Baker. Mối quan hệ người hộ tống-vũ khí bị đảo ngược — Eveline kiểm soát chính 'người chăm sóc' của mình."
+    },
+    "strength": 4,
+    "tone": "negative",
+    "evolution": [
+      { "game": "RE7 (2014 backstory)", "change": "Eveline infects Mia on the Annabelle" },
+      { "game": "RE7 (2017)", "change": "Ethan frees Mia; Eveline destroyed" }
+    ]
+  },
+  {
+    "id": "rel-rebecca-chris",
+    "source": "rebecca-chambers",
+    "target": "chris-redfield",
+    "type": "ally",
+    "label": { "en": "S.T.A.R.S. teammates", "vi": "Đồng đội S.T.A.R.S." },
+    "description": {
+      "en": "Rebecca (Bravo Team medic) and Chris (Alpha Team) survived the Mansion Incident together. Rebecca provided medical support during RE1. Their bond continued into RE Vendetta where Rebecca helped Chris and Leon.",
+      "vi": "Rebecca (y sĩ Bravo Team) và Chris (Alpha Team) cùng sống sót qua Sự cố Dinh thự. Rebecca hỗ trợ y tế trong RE1. Mối quan hệ tiếp tục đến RE Vendetta nơi Rebecca giúp Chris và Leon."
+    },
+    "strength": 3,
+    "tone": "positive",
+    "evolution": [
+      { "game": "RE1", "change": "Survive Mansion together" },
+      { "game": "RE Vendetta", "change": "Reunite against Glenn Arias" }
+    ]
+  },
+  {
+    "id": "rel-chris-rose",
+    "source": "chris-redfield",
+    "target": "rose-winters",
+    "type": "ally",
+    "label": { "en": "Protector", "vi": "Người bảo vệ" },
+    "description": {
+      "en": "After Ethan's sacrifice, Chris and BSAA took responsibility for protecting Rose. Chris carries the weight of Ethan's death — he was too late to save him. Rose grows up under BSAA's watch.",
+      "vi": "Sau sự hy sinh của Ethan, Chris và BSAA nhận trách nhiệm bảo vệ Rose. Chris mang gánh nặng cái chết của Ethan — anh đến quá muộn để cứu. Rose lớn lên dưới sự giám sát của BSAA."
+    },
+    "strength": 3,
+    "tone": "positive",
+    "evolution": [
+      { "game": "RE Village", "change": "Chris becomes Rose's guardian after Ethan's death" }
+    ]
+  }
+]

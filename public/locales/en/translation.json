@@ -1,0 +1,57 @@
+{
+  "app": {
+    "title": "Story Wiki",
+    "subtitle": "Interactive Story Analysis",
+    "search": "Search characters, events, locations...",
+    "loading": "Loading story data..."
+  },
+  "nav": {
+    "graph": "Relationship Map",
+    "timeline": "Timeline",
+    "story": "Story",
+    "characters": "Characters",
+    "events": "Events",
+    "locations": "Locations"
+  },
+  "graph": {
+    "title": "Character Relationship Map",
+    "zoomIn": "Zoom In",
+    "zoomOut": "Zoom Out",
+    "fitView": "Fit View",
+    "filterByEra": "Filter by Era",
+    "allEras": "All Eras",
+    "showRelationships": "Show Relationships"
+  },
+  "panel": {
+    "biography": "Biography",
+    "stats": "Stats",
+    "appearances": "Appearances",
+    "relationships": "Relationships",
+    "firstAppearance": "First Appearance",
+    "affiliation": "Affiliation",
+    "status": "Status",
+    "keyTraits": "Key Traits",
+    "close": "Close"
+  },
+  "filters": {
+    "all": "All",
+    "heroes": "Heroes",
+    "villains": "Villains",
+    "neutral": "Neutral",
+    "protagonist": "Protagonist",
+    "antagonist": "Antagonist",
+    "supporting": "Supporting",
+    "antiHero": "Anti-Hero"
+  },
+  "relationship": {
+    "family": "Family",
+    "ally": "Ally",
+    "enemy": "Enemy",
+    "romantic": "Romantic",
+    "professional": "Professional"
+  },
+  "language": {
+    "en": "English",
+    "vi": "Tiếng Việt"
+  }
+}

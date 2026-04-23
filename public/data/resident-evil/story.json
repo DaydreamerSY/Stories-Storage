@@ -1,0 +1,901 @@
+{
+  "id": "resident-evil",
+  "title": {
+    "en": "Resident Evil - Complete Story",
+    "vi": "Resident Evil - Toàn Bộ Cốt Truyện"
+  },
+  "description": {
+    "en": "The complete story spanning from 1919 to 2026, covering bioweapon conspiracies, corporate corruption, and humanity's fight for survival.",
+    "vi": "Toàn bộ câu chuyện trải dài từ 1919 đến 2026, bao gồm âm mưu vũ khí sinh học, tham nhũng tập đoàn, và cuộc chiến sinh tồn của nhân loại."
+  },
+  "coverImage": "",
+  "tags": [
+    "horror",
+    "survival",
+    "bioweapon",
+    "action"
+  ],
+  "progenitorChain": {
+    "en": "Every bioweapon in the franchise traces to a single origin: a natural virus found in a West African flower, discovered by Oswell Spencer in 1966. Spencer weaponized it as the Progenitor Virus → T-Virus. The chain flows: T-Virus → G-Virus → T-Veronica → Las Plagas (parallel evolution) → Uroboros → C-Virus → The Mold → Elanthropus. Each era's threat is, at root, a mutation or derivative of one man's original ambition. This single thread connects all four eras and gives the franchise its thematic coherence: the consequences of one act of hubris, unfolding across a century.",
+    "vi": "Mọi B.O.W. trong franchise đều bắt nguồn từ một điểm duy nhất: một loại virus tự nhiên tìm thấy trong một loài hoa ở Tây Phi, được Oswell Spencer phát hiện năm 1966. Spencer vũ khí hóa nó thành Progenitor Virus → T-Virus. Chuỗi lan rộng: T-Virus → G-Virus → T-Veronica → Las Plagas (tiến hóa song song) → Uroboros → C-Virus → Mold → Elanthropus. Mối đe dọa của mỗi era, về bản chất, là một đột biến hoặc dẫn xuất từ tham vọng ban đầu của một người. Sợi chỉ duy nhất này kết nối cả bốn era và tạo ra sự mạch lạc thematic của franchise: hậu quả của một hành động ngạo mạn, trải dài qua một thế kỷ."
+  },
+  "eras": [
+    {
+      "id": "umbrella-era",
+      "name": {
+        "en": "The Umbrella Era",
+        "vi": "Thời Đại Umbrella"
+      },
+      "timeRange": "1919–2003",
+      "color": "#8B0000",
+      "games": [
+        "RE0",
+        "RE1",
+        "RE2",
+        "RE3",
+        "Code Veronica"
+      ],
+      "inGameTimespan": "1998–1999",
+      "overview": {
+        "en": "The franchise's founding era — corporate horror where one company's ambition poisons an entire city. The Raccoon City nuclear strike is the defining atrocity: over 100,000 civilians erased to cover up a corporation's crimes.",
+        "vi": "Era khai mở của franchise — kinh dị thể chế nơi tham vọng của một công ty đầu độc cả một thành phố. Vụ tấn công hạt nhân Raccoon City là tội ác định hình: hơn 100.000 thường dân bị xóa sổ để che đậy tội lỗi của một tập đoàn."
+      },
+      "themes": {
+        "en": "Corporate malfeasance as the root of horror. Umbrella Corporation, founded in 1968, secretly weaponized the Progenitor Virus into the T-Virus, building a global pharmaceutical empire on a foundation of bioweapon research. The era's central tragedy is the Raccoon City outbreak: a single corporation's greed and reckless experimentation results in the death of over 100,000 civilians, culminating in the U.S. government authorizing a nuclear strike to erase the city in October 1998.",
+        "vi": "Sự tham nhũng của thể chế doanh nghiệp là nguồn gốc của nỗi kinh hoàng. Umbrella Corporation, thành lập năm 1968, bí mật vũ khí hóa Progenitor Virus thành T-Virus, xây dựng đế chế dược phẩm toàn cầu trên nền tảng nghiên cứu B.O.W. (Vũ khí sinh học hữu cơ). Bi kịch trung tâm của era này là vụ dịch bệnh bùng phát tại Raccoon City: lòng tham và sự thử nghiệm bất cẩn của một tập đoàn dẫn đến cái chết của hơn 100.000 thường dân, kết thúc bằng lệnh của chính phủ Mỹ phóng tên lửa hạt nhân xóa sổ thành phố vào tháng 10/1998."
+      },
+      "narrativeTechniques": {
+        "en": "Linear, single-protagonist survival horror with heavy environmental storytelling. Players discover the conspiracy through physical documents — diaries, research reports, incident logs — scattered throughout locations. The world is essentially a crime scene, and the player is the detective. Code Veronica introduces a divided protagonist structure (Claire first half → Chris second half), allowing two perspectives on the same crisis. Gothic architecture and atmospheric dread reinforce the sense of dark secrets long buried.",
+        "vi": "Cấu trúc survival horror tuyến tính, nhân vật chính đơn lẻ, kể chuyện nặng qua môi trường. Người chơi khám phá âm mưu thông qua các tài liệu vật lý — nhật ký, báo cáo nghiên cứu, nhật ký sự kiện — rải rác khắp các địa điểm. Thế giới về bản chất là một hiện trường vụ án, người chơi là thám tử. Code Veronica giới thiệu cấu trúc nhân vật chính chia đôi (nửa đầu là Claire → nửa sau là Chris), cho phép hai góc nhìn về cùng một cuộc khủng hoảng. Kiến trúc gothic và bầu không khí u ám củng cố cảm giác về những bí mật đen tối bị chôn vùi từ lâu."
+      },
+      "antagonistStructure": {
+        "en": "Umbrella Corporation is a faceless institutional villain. Individual antagonists (Wesker, Birkin) act as extensions of the system before pursuing personal agendas. The T-Virus and its mutations are the true 'monster' — a product of human ambition.",
+        "vi": "Umbrella Corporation là kẻ phản diện thể chế vô danh. Các phản diện cá nhân (Wesker, Birkin) hoạt động như những cánh tay nối dài của hệ thống trước khi theo đuổi tham vọng riêng. T-Virus và các đột biến của nó mới là 'quái vật' thực sự — sản phẩm của tham vọng con người."
+      },
+      "transition": {
+        "en": "Umbrella's downfall begins with Raccoon City and ends with its 2004 bankruptcy following global exposure. The technology, however, survives — sold on the black market, the seeds of every future crisis are planted here.",
+        "vi": "Sự sụp đổ của Umbrella bắt đầu từ Raccoon City và kết thúc bằng vụ phá sản năm 2004 sau khi bị phơi bày toàn cầu. Tuy nhiên, công nghệ vẫn tồn tại — được bán trên thị trường chợ đen, hạt mầm của mọi cuộc khủng hoảng tương lai được gieo từ đây."
+      }
+    },
+    {
+      "id": "post-umbrella",
+      "name": {
+        "en": "Post-Umbrella / Bioterrorism Era",
+        "vi": "Thời Đại Hậu Umbrella / Khủng Bố Sinh Học"
+      },
+      "timeRange": "2004–2009",
+      "color": "#CC5500",
+      "games": [
+        "RE4",
+        "RE5"
+      ],
+      "inGameTimespan": "2004–2009",
+      "overview": {
+        "en": "Without Umbrella, bioweapon tech fragments across black markets, cults, and rogue scientists. The threat expands from a single city to rural Europe and sub-Saharan Africa — while Wesker works his 15-year plan in the background.",
+        "vi": "Không có Umbrella, công nghệ B.O.W. phân mảnh ra khắp chợ đen, giáo phái, và các nhà khoa học lưu manh. Mối đe dọa mở rộng từ một thành phố đến vùng nông thôn châu Âu và châu Phi — trong khi Wesker âm thầm thực thi kế hoạch 15 năm của hắn."
+      },
+      "themes": {
+        "en": "Institutional collapse creates a power vacuum. Without Umbrella, bioweapon research fragments across black-market networks, cults, and rogue scientists. The era shifts from corporate conspiracy to ideological extremism — religious cults (Los Illuminados), African warlords, and rogue operatives weaponizing parasitic organisms rather than viruses. The threat is no longer contained to a single city; it spreads to rural Europe and sub-Saharan Africa.",
+        "vi": "Sự sụp đổ thể chế tạo ra khoảng trống quyền lực. Không có Umbrella, nghiên cứu B.O.W. phân mảnh ra khắp các mạng lưới chợ đen, giáo phái, và các nhà khoa học lưu manh. Era này chuyển dịch từ âm mưu doanh nghiệp sang chủ nghĩa cực đoan tư tưởng — các giáo phái tôn giáo (Los Illuminados), các lãnh chúa châu Phi, và các đặc vụ phản bội vũ khí hóa các sinh vật ký sinh trùng thay vì virus. Mối đe dọa không còn bị giới hạn trong một thành phố; nó lan rộng sang vùng nông thôn châu Âu và châu Phi."
+      },
+      "narrativeTechniques": {
+        "en": "Mission-based action narrative replaces survivor-discovery structure. Protagonists are now trained government agents (Leon as DSO operative, Chris as BSAA commander) with explicit objectives rather than accidental witnesses. Las Plagas parasites introduce mind control as a narrative mechanic — enemies are not mindless zombies but coordinated, cultist-controlled hosts. RE5 expands scope to show global bioterror infrastructure, closing the Wesker arc with his death in a volcano.",
+        "vi": "Cấu trúc tường thuật dựa trên nhiệm vụ hành động thay thế cấu trúc nhân vật sống sót khám phá. Nhân vật chính giờ là đặc vụ chính phủ được huấn luyện (Leon là đặc vụ thực địa của DSO, Chris là chỉ huy BSAA) với mục tiêu rõ ràng thay vì những nhân chứng tình cờ. Las Plagas giới thiệu kiểm soát tâm trí như một cơ chế tường thuật — kẻ thù không phải zombie vô tri mà là các vật chủ có phối hợp, bị kiểm soát bởi giáo phái. RE5 mở rộng phạm vi để phơi bày hạ tầng khủng bố sinh học toàn cầu, kết thúc arc của Wesker bằng cái chết của hắn trong miệng núi lửa."
+      },
+      "antagonistStructure": {
+        "en": "Wesker becomes the overarching personal villain — a singular, 15-year nemesis who connects RE1 through RE5. Individual cult leaders (Saddler, Excella) serve as local antagonists within his larger scheme. The era closes with Wesker's death and the severing of the franchise's most persistent villain thread.",
+        "vi": "Wesker trở thành kẻ phản diện cá nhân bao trùm — một kẻ thù đơn độc kéo dài 15 năm kết nối RE1 đến RE5. Các giáo chủ địa phương (Saddler, Excella) phục vụ như phản diện tại chỗ trong kế hoạch lớn hơn của hắn. Era kết thúc với cái chết của Wesker và sự cắt đứt sợi chỉ phản diện dai dẳng nhất của franchise."
+      },
+      "transition": {
+        "en": "Bioweapon research continues proliferating. RE5's post-credits and RE6's setup show that the global bioterror infrastructure Umbrella seeded has metastasized beyond any single organization's control.",
+        "vi": "Nghiên cứu B.O.W. tiếp tục phổ biến. Sau credits RE5 và setup của RE6 cho thấy hạ tầng khủng bố sinh học toàn cầu mà Umbrella gieo mầm đã biến tướng ra ngoài tầm kiểm soát của bất kỳ tổ chức nào."
+      }
+    },
+    {
+      "id": "global-crisis",
+      "name": {
+        "en": "Global Crisis Era",
+        "vi": "Thời Đại Khủng Hoảng Toàn Cầu"
+      },
+      "timeRange": "2012–2013",
+      "color": "#B45309",
+      "games": [
+        "RE6",
+        "Revelations 1 & 2"
+      ],
+      "inGameTimespan": "2012–2013",
+      "overview": {
+        "en": "Bioterrorism is now institutional — governments, militaries, and intelligence agencies entangled in bioweapon politics. Epidemics as geopolitical tools. The franchise's broadest and most polarizing execution.",
+        "vi": "Khủng bố sinh học đã trở thành vấn đề thể chế — chính phủ, quân đội, và cơ quan tình báo bị cuốn vào chính trị B.O.W. Các đại dịch như công cụ địa chính trị. Thực thi rộng lớn nhất và gây tranh cãi nhất của franchise."
+      },
+      "themes": {
+        "en": "Bioterrorism has gone institutional — governments, militaries, and intelligence agencies are now entangled in bioweapon politics. The C-Virus enables large-scale weaponization of civilian populations. The BSAA, once a hopeful counter-force, becomes mired in its own failures: thousands of civilians killed in counter-bioterrorism operations, institutional inadequacy exposed.",
+        "vi": "Khủng bố sinh học đã trở thành vấn đề thể chế — chính phủ, quân đội, và cơ quan tình báo giờ bị cuốn vào chính trị B.O.W. C-Virus cho phép vũ khí hóa dân thường quy mô lớn. BSAA, từng là lực lượng chống khủng bố sinh học đầy hy vọng, lún sâu vào những thất bại của chính mình: hàng nghìn thường dân thiệt mạng trong các chiến dịch chống khủng bố sinh học, sự bất lực thể chế bị phơi bày."
+      },
+      "narrativeTechniques": {
+        "en": "Multi-protagonist, intersecting campaign structure (Chris, Leon, Jake, Ada in parallel storylines that converge). Globe-trotting scale — Eastern Europe, China, North America simultaneously. The narrative sprawl reflects the franchise's broadest ambition and most polarizing execution. Epidemics are now used as geopolitical tools; the story operates at the level of military campaigns and intelligence operations rather than personal survival.",
+        "vi": "Cấu trúc chiến dịch đa nhân vật chính, giao thoa nhau (Chris, Leon, Jake, Ada trong các nhánh cốt truyện song song hội tụ lại). Phạm vi xuyên toàn cầu — Đông Âu, Trung Quốc, Bắc Mỹ cùng lúc. Sự phân tán tường thuật phản ánh tham vọng rộng lớn nhất và cách thực thi gây tranh cãi nhất của franchise. Các đại dịch giờ được dùng như công cụ địa chính trị; câu chuyện vận hành ở tầm các chiến dịch quân sự và chiến dịch tình báo thay vì sự sống còn cá nhân."
+      },
+      "antagonistStructure": {
+        "en": "Neo-Umbrella operates as an ideological successor. Derek Simmons as shadow government power. Ada Wong as perpetual wildcard. No single villain dominates — the era's antagonist is the system itself: a world too far gone to contain bioweapon proliferation.",
+        "vi": "Neo-Umbrella hoạt động như kẻ thừa kế tư tưởng. Derek Simmons là thế lực ngầm chính phủ. Ada Wong là quân bài khó đoán vĩnh cửu. Không có kẻ phản diện đơn lẻ nào thống trị — kẻ phản diện của era này chính là hệ thống: một thế giới đã bị tha hóa quá sâu để ngăn chặn sự phổ biến B.O.W."
+      },
+      "transition": {
+        "en": "The global crisis model reaches its limit. RE6's narrative sprawl and institutional scale left the franchise exhausted. RE7 represents a deliberate retreat — from global to personal, from action to horror, from third-person to first-person.",
+        "vi": "Mô hình khủng hoảng toàn cầu đạt đến giới hạn. Sự phân tán tường thuật và quy mô thể chế của RE6 khiến franchise kiệt sức. RE7 là sự rút lui có chủ đích — từ toàn cầu về cá nhân, từ hành động về kinh dị, từ góc nhìn thứ ba về góc nhìn thứ nhất."
+      }
+    },
+    {
+      "id": "winters-saga",
+      "name": {
+        "en": "The Winters Saga",
+        "vi": "Câu Chuyện Nhà Winters"
+      },
+      "timeRange": "2017–2021",
+      "color": "#1A3A5C",
+      "games": [
+        "RE7: Biohazard",
+        "RE Village"
+      ],
+      "inGameTimespan": "2017–2021",
+      "overview": {
+        "en": "A return to intimate horror — but existential rather than corporate. Ethan Winters: a man who discovers he died before either story began, yet fights and sacrifices for his family anyway. The emotional core is family, grief, and what it means to remain human when your humanity is chemically constructed.",
+        "vi": "Sự quay trở lại với kinh dị thầm lặng — nhưng hiện sinh thay vì thể chế. Ethan Winters: một người đàn ông phát hiện ra anh đã chết trước khi cả hai câu chuyện bắt đầu, nhưng vẫn chiến đấu và hy sinh vì gia đình. Trọng tâm cảm xúc là gia đình, nỗi đau mất mát, và ý nghĩa của việc giữ lại bản chất con người."
+      },
+      "themes": {
+        "en": "A return to intimate horror — but the horror is now existential rather than corporate. The Mold (Megamycete) is a psychotropic organism capable of regeneration, mind control, and identity dissolution. The era's central tragedy is Ethan Winters: a man who discovers, across two games, that he died before either story began — his body rebuilt by Mold after Jack Baker killed him with a sledgehammer — yet he fights and sacrifices for his wife and daughter anyway. The emotional core is family, grief, and what it means to remain human when your humanity is chemically constructed.",
+        "vi": "Sự quay trở lại với kinh dị thầm lặng — nhưng nỗi kinh hoàng giờ là hiện sinh thay vì thể chế. Mold (Megamycete — một loại nấm khổng lồ) là sinh vật tâm thần có khả năng tái sinh, kiểm soát tâm trí, và làm tan rã danh tính. Bi kịch trung tâm của era này là Ethan Winters: một người đàn ông phát hiện ra, qua hai game, rằng anh ta đã chết trước khi cả hai câu chuyện bắt đầu — cơ thể anh được Mold tái tạo sau khi Jack Baker giết bằng búa — nhưng anh vẫn chiến đấu và hy sinh vì vợ và con gái. Trọng tâm cảm xúc là gia đình, nỗi đau mất mát, và ý nghĩa của việc giữ lại bản chất con người khi nhân tính của bạn được tạo ra bằng hóa học."
+      },
+      "narrativeTechniques": {
+        "en": "First-person perspective — the most significant structural departure in franchise history. Confined, atmospheric locations (Baker plantation, Romanian mountain village) replace global battlefields. Found-footage elements in RE7 (VHS tapes revealing past events) add fragmented discovery reminiscent of the original era, but filtered through psychological horror. Mother Miranda's motivation — a century of grief over her dead daughter Eva — mirrors Ethan's arc as a parent, creating unusual antagonist empathy.",
+        "vi": "Góc nhìn thứ nhất — sự thay đổi cấu trúc quan trọng nhất trong lịch sử franchise. Các địa điểm hẹp, đậm chất khí quyển (đồn điền Baker, ngôi làng trên núi Romania) thay thế các chiến trường toàn cầu. Các yếu tố phim tìm thấy trong RE7 (các băng VHS tiết lộ sự kiện quá khứ) thêm vào sự khám phá phân mảnh gợi nhớ era đầu tiên, nhưng được lọc qua lăng kính kinh dị tâm lý. Động lực của Mother Miranda — một thế kỷ đau buồn vì người con gái Eva đã mất — phản chiếu arc của Ethan như một người cha, tạo ra sự đồng cảm bất thường với kẻ phản diện."
+      },
+      "antagonistStructure": {
+        "en": "Mother Miranda as cult leader and scientific obsessive, predating Umbrella itself (Spencer learned from Miranda, not the reverse). Eveline as a child-weapon who weaponizes loneliness. The Four Lords as tragic extensions of Miranda's experiments. BSAA itself becomes an ambiguous institutional threat in RE Village — Chris's unsanctioned operation blurs heroic and antagonist lines.",
+        "vi": "Mother Miranda là giáo chủ và nhà khoa học ám ảnh, xuất hiện trước cả Umbrella (Spencer học từ Miranda, không phải ngược lại). Eveline là vũ khí dạng trẻ em vũ khí hóa sự cô đơn. Tứ Lãnh Chúa (The Four Lords) là những phần mở rộng bi thảm của các thí nghiệm Miranda. Chính BSAA trở thành mối đe dọa thể chế mơ hồ trong RE Village — chiến dịch không được phép của Chris làm nhòa ranh giới anh hùng và phản diện."
+      },
+      "transition": {
+        "en": "Ethan sacrifices himself to destroy the Megamycete and save Rosemary. His death is final this time — no mold reconstruction possible. The Winters saga closes; Rose carries mold-derived powers into the next generation.",
+        "vi": "Ethan hy sinh để phá hủy Megamycete và cứu Rosemary. Cái chết của anh là vĩnh viễn lần này — không còn có thể tái tạo bằng Mold. Hành trình của Winters khép lại; Rose mang trong mình sức mạnh từ Mold bước vào thế hệ tiếp theo."
+      }
+    },
+    {
+      "id": "new-generation",
+      "name": {
+        "en": "New Generation",
+        "vi": "Thế Hệ Mới"
+      },
+      "timeRange": "2026+",
+      "color": "#2E8B57",
+      "games": [
+        "RE Requiem"
+      ],
+      "inGameTimespan": "2036 (16 years after Village)",
+      "overview": {
+        "en": "Rose Winters, carrying Mold-derived powers inherited from her father's sacrifice, faces a new threat as the next generation takes the stage.",
+        "vi": "Rose Winters, mang sức mạnh từ Mold thừa hưởng từ sự hy sinh của cha, đối mặt với mối đe dọa mới khi thế hệ tiếp theo bước lên sân khấu."
+      },
+      "themes": {
+        "en": "Legacy and the next generation. Rose inherits both Ethan's humanity and the Mold's power — the question is which defines her. The era opens what happens when bioweapon heritage is born into, not infected into, a person.",
+        "vi": "Di sản và thế hệ kế tiếp. Rose thừa hưởng cả nhân tính của Ethan lẫn sức mạnh của Mold — câu hỏi là điều nào định nghĩa cô. Era này mở ra câu hỏi về điều gì xảy ra khi di sản B.O.W. được sinh ra cùng người, không phải lây nhiễm vào."
+      },
+      "narrativeTechniques": {
+        "en": "New protagonist taking the stage — Rose as a powered civilian, not a trained soldier. The franchise's first true second-generation protagonist.",
+        "vi": "Nhân vật chính mới bước lên — Rose là dân thường có sức mạnh, không phải chiến binh được huấn luyện. Nhân vật chính thế hệ thứ hai đầu tiên thực sự của franchise."
+      },
+      "antagonistStructure": {
+        "en": "Unknown as of 2026 — to be filled by S4-REQUIEM chunk.",
+        "vi": "Chưa rõ tính đến 2026 — sẽ được điền bởi chunk S4-REQUIEM."
+      },
+      "transition": {
+        "en": "Ongoing — the new generation era is just beginning.",
+        "vi": "Đang diễn ra — era thế hệ mới mới chỉ bắt đầu."
+      }
+    }
+  ],
+  "characters": [
+    {
+      "id": "chris-redfield",
+      "name": "Chris Redfield",
+      "role": "protagonist",
+      "group": "heroes",
+      "avatar": "",
+      "color": "#2563EB",
+      "bio": {
+        "en": "S.T.A.R.S. Alpha Team member turned BSAA co-founder. Chris is the franchise's most enduring hero — a decorated soldier driven by duty and loyalty to his teammates. He confronts Wesker across 15 years, ultimately killing him in a volcano in 2009.",
+        "vi": "Thành viên S.T.A.R.S. Alpha Team, sau trở thành đồng sáng lập BSAA. Chris là anh hùng bền bỉ nhất của series — một chiến binh được tôn vinh, luôn hành động vì nghĩa vụ và lòng trung thành với đồng đội. Anh đối đầu với Wesker suốt 15 năm, cuối cùng tiêu diệt hắn trong núi lửa năm 2009."
+      },
+      "stats": {
+        "firstAppearance": "RE1 (1998)",
+        "affiliation": "S.T.A.R.S. → BSAA",
+        "status": {
+          "en": "Active",
+          "vi": "Còn hoạt động"
+        },
+        "keyTraits": {
+          "en": "Leadership, Combat expertise, Unwavering loyalty",
+          "vi": "Khả năng lãnh đạo, Chuyên gia chiến đấu, Lòng trung thành vững chắc"
+        }
+      },
+      "appearances": [
+        "re0",
+        "re1",
+        "re5",
+        "re6",
+        "re7",
+        "re-village",
+        "revelations1"
+      ],
+      "era": "umbrella-era"
+    },
+    {
+      "id": "leon-kennedy",
+      "name": "Leon S. Kennedy",
+      "role": "protagonist",
+      "group": "heroes",
+      "avatar": "",
+      "color": "#7C3AED",
+      "bio": {
+        "en": "Rookie cop who arrives in Raccoon City on his first day, only to face a zombie apocalypse. Survives to become an elite U.S. government agent. His complicated relationship with Ada Wong spans the entire series.",
+        "vi": "Cảnh sát tập sự đến Raccoon City vào ngày đầu tiên, chỉ để đối mặt với đại dịch zombie. Sống sót và trở thành đặc vụ tinh nhuệ của chính phủ Mỹ. Mối quan hệ phức tạp với Ada Wong kéo dài suốt cả series."
+      },
+      "stats": {
+        "firstAppearance": "RE2 (1998)",
+        "affiliation": {
+          "en": "RPD → U.S. Government → DSO",
+          "vi": "RPD → Chính phủ Mỹ → DSO"
+        },
+        "status": {
+          "en": "Active (Veteran)",
+          "vi": "Còn hoạt động (Cựu binh)"
+        },
+        "keyTraits": {
+          "en": "Resourcefulness, Marksmanship, Dry humor",
+          "vi": "Tháo vát, Thiện xạ, Hài hước kiểu tỉnh bơ"
+        }
+      },
+      "appearances": [
+        "re2",
+        "re4",
+        "re6",
+        "re-requiem"
+      ],
+      "era": "umbrella-era"
+    },
+    {
+      "id": "jill-valentine",
+      "name": "Jill Valentine",
+      "role": "protagonist",
+      "group": "heroes",
+      "avatar": "",
+      "color": "#0891B2",
+      "bio": {
+        "en": "S.T.A.R.S. member and master of unlocking. Survived both the Mansion Incident and Nemesis pursuit. Captured and mind-controlled by Wesker for years before being rescued by Chris in 2009.",
+        "vi": "Thành viên S.T.A.R.S., chuyên gia mở khóa. Sống sót qua cả Sự cố Dinh thự lẫn cuộc truy đuổi của Nemesis. Bị Wesker bắt và kiểm soát tâm trí trong nhiều năm trước khi được Chris giải cứu năm 2009."
+      },
+      "stats": {
+        "firstAppearance": "RE1 (1998)",
+        "affiliation": "S.T.A.R.S. → BSAA",
+        "status": {
+          "en": "Active",
+          "vi": "Còn hoạt động"
+        },
+        "keyTraits": {
+          "en": "Lockpicking, Tactical mind, Resilience",
+          "vi": "Mở khóa, Tư duy chiến thuật, Bền bỉ"
+        }
+      },
+      "appearances": [
+        "re1",
+        "re3",
+        "re5",
+        "revelations1"
+      ],
+      "era": "umbrella-era"
+    },
+    {
+      "id": "claire-redfield",
+      "name": "Claire Redfield",
+      "role": "protagonist",
+      "group": "heroes",
+      "avatar": "",
+      "color": "#DC2626",
+      "bio": {
+        "en": "Chris's younger sister. A civilian college student who arrives in Raccoon City searching for her brother. Becomes a resourceful fighter and protective figure, especially for Sherry Birkin. Later works for TerraSave NGO.",
+        "vi": "Em gái của Chris. Sinh viên đại học đến Raccoon City tìm anh trai. Trở thành chiến binh tháo vát và người bảo vệ, đặc biệt với Sherry Birkin. Sau này làm việc cho tổ chức phi chính phủ TerraSave."
+      },
+      "stats": {
+        "firstAppearance": "RE2 (1998)",
+        "affiliation": "TerraSave",
+        "status": {
+          "en": "Active",
+          "vi": "Còn hoạt động"
+        },
+        "keyTraits": {
+          "en": "Compassion, Bravery, Protective instinct",
+          "vi": "Lòng trắc ẩn, Dũng cảm, Bản năng bảo vệ"
+        }
+      },
+      "appearances": [
+        "re2",
+        "code-veronica",
+        "revelations2"
+      ],
+      "era": "umbrella-era"
+    },
+    {
+      "id": "ethan-winters",
+      "name": "Ethan Winters",
+      "role": "protagonist",
+      "group": "heroes",
+      "avatar": "",
+      "color": "#6D28D9",
+      "bio": {
+        "en": "An ordinary civilian engineer with no combat training. Driven entirely by love for his family. Killed by Jack Baker's hammer but sustained by the Mold — effectively undead throughout RE7 and Village. Sacrifices himself to destroy the Megamycete and save his daughter Rose.",
+        "vi": "Một kỹ sư dân thường không có huấn luyện chiến đấu. Hành động hoàn toàn vì tình yêu gia đình. Bị búa của Jack Baker giết nhưng được Mold duy trì sự sống — thực chất là không chết suốt RE7 và Village. Hy sinh bản thân để phá hủy Megamycete và cứu con gái Rose."
+      },
+      "stats": {
+        "firstAppearance": "RE7 (2017)",
+        "affiliation": {
+          "en": "None (Civilian)",
+          "vi": "Không (Dân thường)"
+        },
+        "status": {
+          "en": "Deceased (Sacrificed)",
+          "vi": "Đã chết (Hy sinh)"
+        },
+        "keyTraits": {
+          "en": "Family devotion, Stubbornness, Mold regeneration",
+          "vi": "Tận tụy với gia đình, Bướng bỉnh, Tái sinh nhờ Mold"
+        }
+      },
+      "appearances": [
+        "re7",
+        "re-village"
+      ],
+      "era": "winters-saga"
+    },
+    {
+      "id": "ada-wong",
+      "name": "Ada Wong",
+      "role": "anti-hero",
+      "group": "neutral",
+      "avatar": "",
+      "color": "#E11D48",
+      "bio": {
+        "en": "Freelance spy working for mysterious clients including Wesker. Morally ambiguous throughout the series — she completes her missions but repeatedly saves Leon when she doesn't need to. Her true loyalties remain unknown.",
+        "vi": "Gián điệp tự do làm việc cho các khách hàng bí ẩn bao gồm Wesker. Đạo đức mập mờ suốt series — cô hoàn thành nhiệm vụ nhưng liên tục cứu Leon khi không cần thiết. Lòng trung thành thật sự vẫn là bí ẩn."
+      },
+      "stats": {
+        "firstAppearance": "RE2 (1998)",
+        "affiliation": {
+          "en": "Independent / Various clients",
+          "vi": "Độc lập / Nhiều khách hàng"
+        },
+        "status": {
+          "en": "Active",
+          "vi": "Còn hoạt động"
+        },
+        "keyTraits": {
+          "en": "Espionage, Deception, Grapple gun mastery",
+          "vi": "Gián điệp, Ngụy trang, Thành thạo súng móc"
+        }
+      },
+      "appearances": [
+        "re2",
+        "re4",
+        "re6"
+      ],
+      "era": "umbrella-era"
+    },
+    {
+      "id": "albert-wesker",
+      "name": "Albert Wesker",
+      "role": "antagonist",
+      "group": "villains",
+      "avatar": "",
+      "color": "#1F2937",
+      "bio": {
+        "en": "The franchise's primary antagonist. Begins as S.T.A.R.S. captain, secretly working for Umbrella. Gains superhuman abilities from a prototype virus. Plans to purge humanity with Uroboros. Killed by Chris and Sheva in a volcano eruption in 2009.",
+        "vi": "Kẻ phản diện chính của cả series. Bắt đầu là đội trưởng S.T.A.R.S., bí mật làm việc cho Umbrella. Có được siêu năng lực từ virus nguyên mẫu. Âm mưu thanh lọc nhân loại bằng Uroboros. Bị Chris và Sheva tiêu diệt trong núi lửa phun trào năm 2009."
+      },
+      "stats": {
+        "firstAppearance": "RE1 (1998)",
+        "affiliation": {
+          "en": "Umbrella → Tricell → Independent",
+          "vi": "Umbrella → Tricell → Độc lập"
+        },
+        "status": {
+          "en": "Deceased",
+          "vi": "Đã chết"
+        },
+        "keyTraits": {
+          "en": "Genius intellect, Superhuman speed, Megalomania",
+          "vi": "Trí tuệ thiên tài, Tốc độ siêu phàm, Cuồng vọng"
+        }
+      },
+      "appearances": [
+        "re1",
+        "code-veronica",
+        "re4",
+        "re5"
+      ],
+      "era": "umbrella-era"
+    },
+    {
+      "id": "mother-miranda",
+      "name": "Mother Miranda",
+      "role": "antagonist",
+      "group": "villains",
+      "avatar": "",
+      "color": "#78350F",
+      "bio": {
+        "en": "Village elder and cult leader. Lost her daughter Eva to the Spanish Flu in 1919 and spent a century trying to resurrect her using the Megamycete. She is the origin of all Progenitor virus research — Spencer studied under her. Killed by Chris in 2021.",
+        "vi": "Trưởng lão và giáo chủ của ngôi làng. Mất con gái Eva vì Cúm Tây Ban Nha năm 1919 và dành cả thế kỷ cố gắng hồi sinh con bằng Megamycete. Bà là nguồn gốc của mọi nghiên cứu virus Progenitor — Spencer từng học dưới trướng bà. Bị Chris tiêu diệt năm 2021."
+      },
+      "stats": {
+        "firstAppearance": "RE Village (2021)",
+        "affiliation": {
+          "en": "The Village / Megamycete",
+          "vi": "Ngôi Làng / Megamycete"
+        },
+        "status": {
+          "en": "Deceased",
+          "vi": "Đã chết"
+        },
+        "keyTraits": {
+          "en": "Shapeshifting, Mold mastery, Century-long obsession",
+          "vi": "Biến hình, Thống trị Mold, Nỗi ám ảnh trăm năm"
+        }
+      },
+      "appearances": [
+        "re-village"
+      ],
+      "era": "winters-saga"
+    },
+    {
+      "id": "sherry-birkin",
+      "name": "Sherry Birkin",
+      "role": "supporting",
+      "group": "heroes",
+      "avatar": "",
+      "color": "#F59E0B",
+      "bio": {
+        "en": "Daughter of G-Virus creator William Birkin. Protected by Claire and Leon during the Raccoon City incident as a child. Carries G-Virus antibodies, giving her regenerative abilities. Grows up to become a DSO agent.",
+        "vi": "Con gái của William Birkin, người tạo ra G-Virus. Được Claire và Leon bảo vệ trong sự kiện Raccoon City khi còn nhỏ. Mang kháng thể G-Virus, cho khả năng tái sinh. Lớn lên trở thành đặc vụ DSO."
+      },
+      "stats": {
+        "firstAppearance": "RE2 (1998)",
+        "affiliation": "DSO",
+        "status": {
+          "en": "Active",
+          "vi": "Còn hoạt động"
+        },
+        "keyTraits": {
+          "en": "Regeneration, Determined, G-Virus immunity",
+          "vi": "Tái sinh, Quyết tâm, Miễn nhiễm G-Virus"
+        }
+      },
+      "appearances": [
+        "re2",
+        "re6"
+      ],
+      "era": "umbrella-era"
+    },
+    {
+      "id": "william-birkin",
+      "name": "William Birkin",
+      "role": "antagonist",
+      "group": "villains",
+      "avatar": "",
+      "color": "#7C2D12",
+      "bio": {
+        "en": "Umbrella's chief virologist and creator of the G-Virus. After being shot by Umbrella's own soldiers, he self-injects the G-Virus and mutates into progressively more grotesque forms throughout RE2. His rampage indirectly causes the Raccoon City outbreak.",
+        "vi": "Trưởng nhóm virus học của Umbrella và người tạo ra G-Virus. Sau khi bị lính Umbrella bắn, ông tự tiêm G-Virus và biến dị thành những hình dạng ngày càng quái dị suốt RE2. Cuộc điên cuồng của ông gián tiếp gây ra dịch bệnh Raccoon City."
+      },
+      "stats": {
+        "firstAppearance": "RE2 (1998)",
+        "affiliation": "Umbrella Corporation",
+        "status": {
+          "en": "Deceased",
+          "vi": "Đã chết"
+        },
+        "keyTraits": {
+          "en": "Virology genius, G-Virus mutations, Tragic fall",
+          "vi": "Thiên tài virus học, Đột biến G-Virus, Sự sụp đổ bi kịch"
+        }
+      },
+      "appearances": [
+        "re2"
+      ],
+      "era": "umbrella-era"
+    },
+    {
+      "id": "oswell-spencer",
+      "name": "Oswell E. Spencer",
+      "role": "antagonist",
+      "group": "villains",
+      "avatar": "",
+      "color": "#4A1942",
+      "bio": {
+        "en": "Co-founder of Umbrella Corporation. Sought to engineer human evolution through bioweapons — his philosophy spawned the entire series' conflicts. Studied under Mother Miranda. Killed by his own creation, Wesker.",
+        "vi": "Đồng sáng lập Umbrella Corporation. Muốn tạo ra tiến hóa nhân loại qua vũ khí sinh học — triết lý của ông sinh ra mọi xung đột trong series. Từng học dưới trướng Mother Miranda. Bị chính đứa con tinh thần Wesker giết."
+      },
+      "stats": {
+        "firstAppearance": "RE5 (2009, mentioned earlier)",
+        "affiliation": "Umbrella Corporation",
+        "status": {
+          "en": "Deceased",
+          "vi": "Đã chết"
+        },
+        "keyTraits": {
+          "en": "Visionary megalomaniac, Corporate power, Eugenics obsession",
+          "vi": "Kẻ cuồng vọng có tầm nhìn, Quyền lực tập đoàn, Ám ảnh ưu sinh"
+        }
+      },
+      "appearances": [
+        "re5"
+      ],
+      "era": "umbrella-era"
+    },
+    {
+      "id": "rose-winters",
+      "name": "Rose Winters",
+      "role": "protagonist",
+      "group": "heroes",
+      "avatar": "",
+      "color": "#A78BFA",
+      "bio": {
+        "en": "Daughter of Ethan and Mia Winters, born with Mold-based powers. As an infant, her essence was split into four flasks by Mother Miranda. 16 years after her father's sacrifice, she confronts and defeats a Miranda fragment within the Megamycete.",
+        "vi": "Con gái của Ethan và Mia Winters, sinh ra với sức mạnh từ Mold. Khi còn bé, linh hồn cô bị Mother Miranda chia thành bốn lọ. 16 năm sau sự hy sinh của cha, cô đối đầu và đánh bại mảnh Miranda trong Megamycete."
+      },
+      "stats": {
+        "firstAppearance": "RE Village (2021)",
+        "affiliation": {
+          "en": "None",
+          "vi": "Không"
+        },
+        "status": {
+          "en": "Active",
+          "vi": "Còn hoạt động"
+        },
+        "keyTraits": {
+          "en": "Mold powers, Father's legacy, New generation",
+          "vi": "Sức mạnh Mold, Di sản của cha, Thế hệ mới"
+        }
+      },
+      "appearances": [
+        "re-village"
+      ],
+      "era": "new-generation"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "chris-redfield",
+      "target": "claire-redfield",
+      "type": "family",
+      "label": {
+        "en": "Siblings",
+        "vi": "Anh em ruột"
+      }
+    },
+    {
+      "source": "chris-redfield",
+      "target": "jill-valentine",
+      "type": "ally",
+      "label": {
+        "en": "Partners / S.T.A.R.S. teammates",
+        "vi": "Đồng đội S.T.A.R.S."
+      }
+    },
+    {
+      "source": "chris-redfield",
+      "target": "albert-wesker",
+      "type": "enemy",
+      "label": {
+        "en": "Nemesis (15 years)",
+        "vi": "Kẻ thù truyền kiếp (15 năm)"
+      }
+    },
+    {
+      "source": "chris-redfield",
+      "target": "ethan-winters",
+      "type": "ally",
+      "label": {
+        "en": "Ally in Village",
+        "vi": "Đồng minh trong Village"
+      }
+    },
+    {
+      "source": "leon-kennedy",
+      "target": "ada-wong",
+      "type": "romantic",
+      "label": {
+        "en": "Complicated romance",
+        "vi": "Mối tình phức tạp"
+      }
+    },
+    {
+      "source": "leon-kennedy",
+      "target": "claire-redfield",
+      "type": "ally",
+      "label": {
+        "en": "Raccoon City survivors",
+        "vi": "Đồng hành sống sót Raccoon City"
+      }
+    },
+    {
+      "source": "leon-kennedy",
+      "target": "sherry-birkin",
+      "type": "ally",
+      "label": {
+        "en": "Protector → Colleagues",
+        "vi": "Người bảo vệ → Đồng nghiệp"
+      }
+    },
+    {
+      "source": "claire-redfield",
+      "target": "sherry-birkin",
+      "type": "ally",
+      "label": {
+        "en": "Protector / Surrogate family",
+        "vi": "Người bảo vệ / Gia đình thay thế"
+      }
+    },
+    {
+      "source": "ethan-winters",
+      "target": "rose-winters",
+      "type": "family",
+      "label": {
+        "en": "Father → Daughter",
+        "vi": "Cha → Con gái"
+      }
+    },
+    {
+      "source": "ethan-winters",
+      "target": "mother-miranda",
+      "type": "enemy",
+      "label": {
+        "en": "Final enemy",
+        "vi": "Kẻ thù cuối cùng"
+      }
+    },
+    {
+      "source": "albert-wesker",
+      "target": "oswell-spencer",
+      "type": "enemy",
+      "label": {
+        "en": "Creation kills creator",
+        "vi": "Tạo vật giết người tạo ra"
+      }
+    },
+    {
+      "source": "albert-wesker",
+      "target": "ada-wong",
+      "type": "professional",
+      "label": {
+        "en": "Employer → Agent",
+        "vi": "Chủ thuê → Đặc vụ"
+      }
+    },
+    {
+      "source": "oswell-spencer",
+      "target": "mother-miranda",
+      "type": "professional",
+      "label": {
+        "en": "Student → Teacher",
+        "vi": "Học trò → Thầy"
+      }
+    },
+    {
+      "source": "william-birkin",
+      "target": "sherry-birkin",
+      "type": "family",
+      "label": {
+        "en": "Father → Daughter",
+        "vi": "Cha → Con gái"
+      }
+    },
+    {
+      "source": "william-birkin",
+      "target": "albert-wesker",
+      "type": "professional",
+      "label": {
+        "en": "Research partners",
+        "vi": "Đồng nghiệp nghiên cứu"
+      }
+    },
+    {
+      "source": "mother-miranda",
+      "target": "rose-winters",
+      "type": "enemy",
+      "label": {
+        "en": "Wants Rose as vessel for Eva",
+        "vi": "Muốn Rose làm vật chứa cho Eva"
+      }
+    },
+    {
+      "source": "jill-valentine",
+      "target": "albert-wesker",
+      "type": "enemy",
+      "label": {
+        "en": "Captor (mind control)",
+        "vi": "Bị bắt giữ (kiểm soát tâm trí)"
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "mansion-incident",
+      "name": {
+        "en": "Spencer Mansion Incident",
+        "vi": "Sự Cố Dinh Thự Spencer"
+      },
+      "date": "July 24, 1998",
+      "era": "umbrella-era",
+      "game": "RE1",
+      "description": {
+        "en": "S.T.A.R.S. Alpha Team investigates the Arklay Mountains. Wesker revealed as Umbrella mole. Tyrant is unleashed. Mansion self-destructs.",
+        "vi": "Đội S.T.A.R.S. Alpha điều tra dãy núi Arklay. Wesker bị lộ là gián điệp của Umbrella. Tyrant được thả ra. Dinh thự tự hủy."
+      },
+      "characters": [
+        "chris-redfield",
+        "jill-valentine",
+        "albert-wesker"
+      ],
+      "location": "Spencer Mansion, Arklay Mountains"
+    },
+    {
+      "id": "raccoon-city",
+      "name": {
+        "en": "Raccoon City Outbreak & Destruction",
+        "vi": "Dịch Bệnh & Hủy Diệt Raccoon City"
+      },
+      "date": "Sept 29 – Oct 1, 1998",
+      "era": "umbrella-era",
+      "game": "RE2 / RE3",
+      "description": {
+        "en": "T-Virus contaminates the water supply. Leon and Claire navigate the RPD. Jill is pursued by Nemesis. The city is destroyed by a nuclear missile.",
+        "vi": "T-Virus nhiễm vào nguồn nước. Leon và Claire tìm đường qua sở cảnh sát. Jill bị Nemesis truy đuổi. Thành phố bị phá hủy bằng tên lửa hạt nhân."
+      },
+      "characters": [
+        "leon-kennedy",
+        "claire-redfield",
+        "jill-valentine",
+        "william-birkin",
+        "sherry-birkin",
+        "ada-wong"
+      ],
+      "location": "Raccoon City"
+    },
+    {
+      "id": "los-plagas",
+      "name": {
+        "en": "Los Illuminados / Las Plagas Incident",
+        "vi": "Sự Kiện Los Illuminados / Las Plagas"
+      },
+      "date": "Autumn 2004",
+      "era": "post-umbrella",
+      "game": "RE4",
+      "description": {
+        "en": "Leon rescues Ashley Graham from the Los Illuminados cult in rural Spain. Saddler plans to infect world leaders with Las Plagas parasites.",
+        "vi": "Leon giải cứu Ashley Graham khỏi giáo phái Los Illuminados ở vùng nông thôn Tây Ban Nha. Saddler âm mưu nhiễm ký sinh trùng Las Plagas vào các lãnh đạo thế giới."
+      },
+      "characters": [
+        "leon-kennedy",
+        "ada-wong"
+      ],
+      "location": "Rural Spain"
+    },
+    {
+      "id": "uroboros",
+      "name": {
+        "en": "Uroboros Crisis / Wesker's Death",
+        "vi": "Khủng Hoảng Uroboros / Cái Chết Của Wesker"
+      },
+      "date": "2009",
+      "era": "post-umbrella",
+      "game": "RE5",
+      "description": {
+        "en": "Chris and Sheva confront Wesker's plan to release Uroboros globally. Jill is rescued from mind control. Wesker is killed in a volcanic eruption.",
+        "vi": "Chris và Sheva đối đầu kế hoạch phát tán Uroboros toàn cầu của Wesker. Jill được giải cứu khỏi kiểm soát tâm trí. Wesker bị tiêu diệt trong núi lửa phun trào."
+      },
+      "characters": [
+        "chris-redfield",
+        "jill-valentine",
+        "albert-wesker"
+      ],
+      "location": "Kijuju, West Africa"
+    },
+    {
+      "id": "baker-plantation",
+      "name": {
+        "en": "Baker Plantation / Eveline Incident",
+        "vi": "Sự Kiện Trang Trại Baker / Eveline"
+      },
+      "date": "2017",
+      "era": "winters-saga",
+      "game": "RE7",
+      "description": {
+        "en": "Ethan searches for his wife Mia at the Baker plantation in Louisiana. The family is infected by Eveline through the Mold. Ethan is killed early but sustained by the Mold.",
+        "vi": "Ethan tìm vợ Mia tại trang trại Baker ở Louisiana. Gia đình Baker bị Eveline nhiễm Mold. Ethan bị giết sớm nhưng được Mold duy trì sự sống."
+      },
+      "characters": [
+        "ethan-winters"
+      ],
+      "location": "Dulvey, Louisiana"
+    },
+    {
+      "id": "village-miranda",
+      "name": {
+        "en": "Village / Mother Miranda's Fall",
+        "vi": "Ngôi Làng / Sự Sụp Đổ Của Mother Miranda"
+      },
+      "date": "2021",
+      "era": "winters-saga",
+      "game": "RE Village",
+      "description": {
+        "en": "Rose is abducted and her essence split into four flasks. Ethan fights the Four Lords and Mother Miranda. He sacrifices himself to destroy the Megamycete. 16 years later, Rose defeats Miranda's remnant.",
+        "vi": "Rose bị bắt cóc và linh hồn bị chia thành bốn lọ. Ethan chiến đấu với Tứ Lãnh Chúa và Mother Miranda. Anh hy sinh để phá hủy Megamycete. 16 năm sau, Rose đánh bại tàn dư của Miranda."
+      },
+      "characters": [
+        "ethan-winters",
+        "rose-winters",
+        "chris-redfield",
+        "mother-miranda"
+      ],
+      "location": "Eastern European Village"
+    }
+  ],
+  "locations": [
+    {
+      "id": "spencer-mansion",
+      "name": {
+        "en": "Spencer Mansion",
+        "vi": "Dinh Thự Spencer"
+      },
+      "era": "umbrella-era"
+    },
+    {
+      "id": "raccoon-city",
+      "name": {
+        "en": "Raccoon City",
+        "vi": "Raccoon City"
+      },
+      "era": "umbrella-era"
+    },
+    {
+      "id": "rural-spain",
+      "name": {
+        "en": "Rural Spain",
+        "vi": "Vùng Nông Thôn Tây Ban Nha"
+      },
+      "era": "post-umbrella"
+    },
+    {
+      "id": "kijuju",
+      "name": {
+        "en": "Kijuju, West Africa",
+        "vi": "Kijuju, Tây Phi"
+      },
+      "era": "post-umbrella"
+    },
+    {
+      "id": "dulvey",
+      "name": {
+        "en": "Dulvey, Louisiana",
+        "vi": "Dulvey, Louisiana"
+      },
+      "era": "winters-saga"
+    },
+    {
+      "id": "the-village",
+      "name": {
+        "en": "The Village (Eastern Europe)",
+        "vi": "Ngôi Làng (Đông Âu)"
+      },
+      "era": "winters-saga"
+    }
+  ]
+}

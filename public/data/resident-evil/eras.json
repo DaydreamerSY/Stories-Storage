@@ -1,0 +1,178 @@
+[
+  {
+    "id": "umbrella-era",
+    "name": {
+      "en": "The Umbrella Era",
+      "vi": "Thời Đại Umbrella"
+    },
+    "timeRange": "1919–2003",
+    "color": "#8B0000",
+    "games": [
+      "RE0",
+      "RE1",
+      "RE2",
+      "RE3",
+      "Code Veronica"
+    ],
+    "inGameTimespan": "1998–1999",
+    "overview": {
+      "en": "The franchise's founding era — corporate horror where one company's ambition poisons an entire city. The Raccoon City nuclear strike is the defining atrocity: over 100,000 civilians erased to cover up a corporation's crimes.",
+      "vi": "Era khai mở của franchise — kinh dị thể chế nơi tham vọng của một công ty đầu độc cả một thành phố. Vụ tấn công hạt nhân Raccoon City là tội ác định hình: hơn 100.000 thường dân bị xóa sổ để che đậy tội lỗi của một tập đoàn."
+    },
+    "themes": {
+      "en": "Corporate malfeasance as the root of horror. Umbrella Corporation, founded in 1968, secretly weaponized the Progenitor Virus into the T-Virus, building a global pharmaceutical empire on a foundation of bioweapon research. The era's central tragedy is the Raccoon City outbreak: a single corporation's greed and reckless experimentation results in the death of over 100,000 civilians, culminating in the U.S. government authorizing a nuclear strike to erase the city in October 1998.",
+      "vi": "Sự tham nhũng của thể chế doanh nghiệp là nguồn gốc của nỗi kinh hoàng. Umbrella Corporation, thành lập năm 1968, bí mật vũ khí hóa Progenitor Virus thành T-Virus, xây dựng đế chế dược phẩm toàn cầu trên nền tảng nghiên cứu B.O.W. (Vũ khí sinh học hữu cơ). Bi kịch trung tâm của era này là vụ dịch bệnh bùng phát tại Raccoon City: lòng tham và sự thử nghiệm bất cẩn của một tập đoàn dẫn đến cái chết của hơn 100.000 thường dân, kết thúc bằng lệnh của chính phủ Mỹ phóng tên lửa hạt nhân xóa sổ thành phố vào tháng 10/1998."
+    },
+    "narrativeTechniques": {
+      "en": "Linear, single-protagonist survival horror with heavy environmental storytelling. Players discover the conspiracy through physical documents — diaries, research reports, incident logs — scattered throughout locations. The world is essentially a crime scene, and the player is the detective. Code Veronica introduces a divided protagonist structure (Claire first half → Chris second half), allowing two perspectives on the same crisis. Gothic architecture and atmospheric dread reinforce the sense of dark secrets long buried.",
+      "vi": "Cấu trúc survival horror tuyến tính, nhân vật chính đơn lẻ, kể chuyện nặng qua môi trường. Người chơi khám phá âm mưu thông qua các tài liệu vật lý — nhật ký, báo cáo nghiên cứu, nhật ký sự kiện — rải rác khắp các địa điểm. Thế giới về bản chất là một hiện trường vụ án, người chơi là thám tử. Code Veronica giới thiệu cấu trúc nhân vật chính chia đôi (nửa đầu là Claire → nửa sau là Chris), cho phép hai góc nhìn về cùng một cuộc khủng hoảng. Kiến trúc gothic và bầu không khí u ám củng cố cảm giác về những bí mật đen tối bị chôn vùi từ lâu."
+    },
+    "antagonistStructure": {
+      "en": "Umbrella Corporation is a faceless institutional villain. Individual antagonists (Wesker, Birkin) act as extensions of the system before pursuing personal agendas. The T-Virus and its mutations are the true 'monster' — a product of human ambition.",
+      "vi": "Umbrella Corporation là kẻ phản diện thể chế vô danh. Các phản diện cá nhân (Wesker, Birkin) hoạt động như những cánh tay nối dài của hệ thống trước khi theo đuổi tham vọng riêng. T-Virus và các đột biến của nó mới là 'quái vật' thực sự — sản phẩm của tham vọng con người."
+    },
+    "transition": {
+      "en": "Umbrella's downfall begins with Raccoon City and ends with its 2004 bankruptcy following global exposure. The technology, however, survives — sold on the black market, the seeds of every future crisis are planted here.",
+      "vi": "Sự sụp đổ của Umbrella bắt đầu từ Raccoon City và kết thúc bằng vụ phá sản năm 2004 sau khi bị phơi bày toàn cầu. Tuy nhiên, công nghệ vẫn tồn tại — được bán trên thị trường chợ đen, hạt mầm của mọi cuộc khủng hoảng tương lai được gieo từ đây."
+    }
+  },
+  {
+    "id": "post-umbrella",
+    "name": {
+      "en": "Post-Umbrella / Bioterrorism Era",
+      "vi": "Thời Đại Hậu Umbrella / Khủng Bố Sinh Học"
+    },
+    "timeRange": "2004–2009",
+    "color": "#CC5500",
+    "games": [
+      "RE4",
+      "RE5"
+    ],
+    "inGameTimespan": "2004–2009",
+    "overview": {
+      "en": "Without Umbrella, bioweapon tech fragments across black markets, cults, and rogue scientists. The threat expands from a single city to rural Europe and sub-Saharan Africa — while Wesker works his 15-year plan in the background.",
+      "vi": "Không có Umbrella, công nghệ B.O.W. phân mảnh ra khắp chợ đen, giáo phái, và các nhà khoa học lưu manh. Mối đe dọa mở rộng từ một thành phố đến vùng nông thôn châu Âu và châu Phi — trong khi Wesker âm thầm thực thi kế hoạch 15 năm của hắn."
+    },
+    "themes": {
+      "en": "Institutional collapse creates a power vacuum. Without Umbrella, bioweapon research fragments across black-market networks, cults, and rogue scientists. The era shifts from corporate conspiracy to ideological extremism — religious cults (Los Illuminados), African warlords, and rogue operatives weaponizing parasitic organisms rather than viruses. The threat is no longer contained to a single city; it spreads to rural Europe and sub-Saharan Africa.",
+      "vi": "Sự sụp đổ thể chế tạo ra khoảng trống quyền lực. Không có Umbrella, nghiên cứu B.O.W. phân mảnh ra khắp các mạng lưới chợ đen, giáo phái, và các nhà khoa học lưu manh. Era này chuyển dịch từ âm mưu doanh nghiệp sang chủ nghĩa cực đoan tư tưởng — các giáo phái tôn giáo (Los Illuminados), các lãnh chúa châu Phi, và các đặc vụ phản bội vũ khí hóa các sinh vật ký sinh trùng thay vì virus. Mối đe dọa không còn bị giới hạn trong một thành phố; nó lan rộng sang vùng nông thôn châu Âu và châu Phi."
+    },
+    "narrativeTechniques": {
+      "en": "Mission-based action narrative replaces survivor-discovery structure. Protagonists are now trained government agents (Leon as DSO operative, Chris as BSAA commander) with explicit objectives rather than accidental witnesses. Las Plagas parasites introduce mind control as a narrative mechanic — enemies are not mindless zombies but coordinated, cultist-controlled hosts. RE5 expands scope to show global bioterror infrastructure, closing the Wesker arc with his death in a volcano.",
+      "vi": "Cấu trúc tường thuật dựa trên nhiệm vụ hành động thay thế cấu trúc nhân vật sống sót khám phá. Nhân vật chính giờ là đặc vụ chính phủ được huấn luyện (Leon là đặc vụ thực địa của DSO, Chris là chỉ huy BSAA) với mục tiêu rõ ràng thay vì những nhân chứng tình cờ. Las Plagas giới thiệu kiểm soát tâm trí như một cơ chế tường thuật — kẻ thù không phải zombie vô tri mà là các vật chủ có phối hợp, bị kiểm soát bởi giáo phái. RE5 mở rộng phạm vi để phơi bày hạ tầng khủng bố sinh học toàn cầu, kết thúc arc của Wesker bằng cái chết của hắn trong miệng núi lửa."
+    },
+    "antagonistStructure": {
+      "en": "Wesker becomes the overarching personal villain — a singular, 15-year nemesis who connects RE1 through RE5. Individual cult leaders (Saddler, Excella) serve as local antagonists within his larger scheme. The era closes with Wesker's death and the severing of the franchise's most persistent villain thread.",
+      "vi": "Wesker trở thành kẻ phản diện cá nhân bao trùm — một kẻ thù đơn độc kéo dài 15 năm kết nối RE1 đến RE5. Các giáo chủ địa phương (Saddler, Excella) phục vụ như phản diện tại chỗ trong kế hoạch lớn hơn của hắn. Era kết thúc với cái chết của Wesker và sự cắt đứt sợi chỉ phản diện dai dẳng nhất của franchise."
+    },
+    "transition": {
+      "en": "Bioweapon research continues proliferating. RE5's post-credits and RE6's setup show that the global bioterror infrastructure Umbrella seeded has metastasized beyond any single organization's control.",
+      "vi": "Nghiên cứu B.O.W. tiếp tục phổ biến. Sau credits RE5 và setup của RE6 cho thấy hạ tầng khủng bố sinh học toàn cầu mà Umbrella gieo mầm đã biến tướng ra ngoài tầm kiểm soát của bất kỳ tổ chức nào."
+    }
+  },
+  {
+    "id": "global-crisis",
+    "name": {
+      "en": "Global Crisis Era",
+      "vi": "Thời Đại Khủng Hoảng Toàn Cầu"
+    },
+    "timeRange": "2012–2013",
+    "color": "#B45309",
+    "games": [
+      "RE6",
+      "Revelations 1 & 2"
+    ],
+    "inGameTimespan": "2012–2013",
+    "overview": {
+      "en": "Bioterrorism is now institutional — governments, militaries, and intelligence agencies entangled in bioweapon politics. Epidemics as geopolitical tools. The franchise's broadest and most polarizing execution.",
+      "vi": "Khủng bố sinh học đã trở thành vấn đề thể chế — chính phủ, quân đội, và cơ quan tình báo bị cuốn vào chính trị B.O.W. Các đại dịch như công cụ địa chính trị. Thực thi rộng lớn nhất và gây tranh cãi nhất của franchise."
+    },
+    "themes": {
+      "en": "Bioterrorism has gone institutional — governments, militaries, and intelligence agencies are now entangled in bioweapon politics. The C-Virus enables large-scale weaponization of civilian populations. The BSAA, once a hopeful counter-force, becomes mired in its own failures: thousands of civilians killed in counter-bioterrorism operations, institutional inadequacy exposed.",
+      "vi": "Khủng bố sinh học đã trở thành vấn đề thể chế — chính phủ, quân đội, và cơ quan tình báo giờ bị cuốn vào chính trị B.O.W. C-Virus cho phép vũ khí hóa dân thường quy mô lớn. BSAA, từng là lực lượng chống khủng bố sinh học đầy hy vọng, lún sâu vào những thất bại của chính mình: hàng nghìn thường dân thiệt mạng trong các chiến dịch chống khủng bố sinh học, sự bất lực thể chế bị phơi bày."
+    },
+    "narrativeTechniques": {
+      "en": "Multi-protagonist, intersecting campaign structure (Chris, Leon, Jake, Ada in parallel storylines that converge). Globe-trotting scale — Eastern Europe, China, North America simultaneously. The narrative sprawl reflects the franchise's broadest ambition and most polarizing execution. Epidemics are now used as geopolitical tools; the story operates at the level of military campaigns and intelligence operations rather than personal survival.",
+      "vi": "Cấu trúc chiến dịch đa nhân vật chính, giao thoa nhau (Chris, Leon, Jake, Ada trong các nhánh cốt truyện song song hội tụ lại). Phạm vi xuyên toàn cầu — Đông Âu, Trung Quốc, Bắc Mỹ cùng lúc. Sự phân tán tường thuật phản ánh tham vọng rộng lớn nhất và cách thực thi gây tranh cãi nhất của franchise. Các đại dịch giờ được dùng như công cụ địa chính trị; câu chuyện vận hành ở tầm các chiến dịch quân sự và chiến dịch tình báo thay vì sự sống còn cá nhân."
+    },
+    "antagonistStructure": {
+      "en": "Neo-Umbrella operates as an ideological successor. Derek Simmons as shadow government power. Ada Wong as perpetual wildcard. No single villain dominates — the era's antagonist is the system itself: a world too far gone to contain bioweapon proliferation.",
+      "vi": "Neo-Umbrella hoạt động như kẻ thừa kế tư tưởng. Derek Simmons là thế lực ngầm chính phủ. Ada Wong là quân bài khó đoán vĩnh cửu. Không có kẻ phản diện đơn lẻ nào thống trị — kẻ phản diện của era này chính là hệ thống: một thế giới đã bị tha hóa quá sâu để ngăn chặn sự phổ biến B.O.W."
+    },
+    "transition": {
+      "en": "The global crisis model reaches its limit. RE6's narrative sprawl and institutional scale left the franchise exhausted. RE7 represents a deliberate retreat — from global to personal, from action to horror, from third-person to first-person.",
+      "vi": "Mô hình khủng hoảng toàn cầu đạt đến giới hạn. Sự phân tán tường thuật và quy mô thể chế của RE6 khiến franchise kiệt sức. RE7 là sự rút lui có chủ đích — từ toàn cầu về cá nhân, từ hành động về kinh dị, từ góc nhìn thứ ba về góc nhìn thứ nhất."
+    }
+  },
+  {
+    "id": "winters-saga",
+    "name": {
+      "en": "The Winters Saga",
+      "vi": "Câu Chuyện Nhà Winters"
+    },
+    "timeRange": "2017–2021",
+    "color": "#1A3A5C",
+    "games": [
+      "RE7: Biohazard",
+      "RE Village"
+    ],
+    "inGameTimespan": "2017–2021",
+    "overview": {
+      "en": "A return to intimate horror — but existential rather than corporate. Ethan Winters: a man who discovers he died before either story began, yet fights and sacrifices for his family anyway. The emotional core is family, grief, and what it means to remain human when your humanity is chemically constructed.",
+      "vi": "Sự quay trở lại với kinh dị thầm lặng — nhưng hiện sinh thay vì thể chế. Ethan Winters: một người đàn ông phát hiện ra anh đã chết trước khi cả hai câu chuyện bắt đầu, nhưng vẫn chiến đấu và hy sinh vì gia đình. Trọng tâm cảm xúc là gia đình, nỗi đau mất mát, và ý nghĩa của việc giữ lại bản chất con người."
+    },
+    "themes": {
+      "en": "A return to intimate horror — but the horror is now existential rather than corporate. The Mold (Megamycete) is a psychotropic organism capable of regeneration, mind control, and identity dissolution. The era's central tragedy is Ethan Winters: a man who discovers, across two games, that he died before either story began — his body rebuilt by Mold after Jack Baker killed him with a sledgehammer — yet he fights and sacrifices for his wife and daughter anyway. The emotional core is family, grief, and what it means to remain human when your humanity is chemically constructed.",
+      "vi": "Sự quay trở lại với kinh dị thầm lặng — nhưng nỗi kinh hoàng giờ là hiện sinh thay vì thể chế. Mold (Megamycete — một loại nấm khổng lồ) là sinh vật tâm thần có khả năng tái sinh, kiểm soát tâm trí, và làm tan rã danh tính. Bi kịch trung tâm của era này là Ethan Winters: một người đàn ông phát hiện ra, qua hai game, rằng anh ta đã chết trước khi cả hai câu chuyện bắt đầu — cơ thể anh được Mold tái tạo sau khi Jack Baker giết bằng búa — nhưng anh vẫn chiến đấu và hy sinh vì vợ và con gái. Trọng tâm cảm xúc là gia đình, nỗi đau mất mát, và ý nghĩa của việc giữ lại bản chất con người khi nhân tính của bạn được tạo ra bằng hóa học."
+    },
+    "narrativeTechniques": {
+      "en": "First-person perspective — the most significant structural departure in franchise history. Confined, atmospheric locations (Baker plantation, Romanian mountain village) replace global battlefields. Found-footage elements in RE7 (VHS tapes revealing past events) add fragmented discovery reminiscent of the original era, but filtered through psychological horror. Mother Miranda's motivation — a century of grief over her dead daughter Eva — mirrors Ethan's arc as a parent, creating unusual antagonist empathy.",
+      "vi": "Góc nhìn thứ nhất — sự thay đổi cấu trúc quan trọng nhất trong lịch sử franchise. Các địa điểm hẹp, đậm chất khí quyển (đồn điền Baker, ngôi làng trên núi Romania) thay thế các chiến trường toàn cầu. Các yếu tố phim tìm thấy trong RE7 (các băng VHS tiết lộ sự kiện quá khứ) thêm vào sự khám phá phân mảnh gợi nhớ era đầu tiên, nhưng được lọc qua lăng kính kinh dị tâm lý. Động lực của Mother Miranda — một thế kỷ đau buồn vì người con gái Eva đã mất — phản chiếu arc của Ethan như một người cha, tạo ra sự đồng cảm bất thường với kẻ phản diện."
+    },
+    "antagonistStructure": {
+      "en": "Mother Miranda as cult leader and scientific obsessive, predating Umbrella itself (Spencer learned from Miranda, not the reverse). Eveline as a child-weapon who weaponizes loneliness. The Four Lords as tragic extensions of Miranda's experiments. BSAA itself becomes an ambiguous institutional threat in RE Village — Chris's unsanctioned operation blurs heroic and antagonist lines.",
+      "vi": "Mother Miranda là giáo chủ và nhà khoa học ám ảnh, xuất hiện trước cả Umbrella (Spencer học từ Miranda, không phải ngược lại). Eveline là vũ khí dạng trẻ em vũ khí hóa sự cô đơn. Tứ Lãnh Chúa (The Four Lords) là những phần mở rộng bi thảm của các thí nghiệm Miranda. Chính BSAA trở thành mối đe dọa thể chế mơ hồ trong RE Village — chiến dịch không được phép của Chris làm nhòa ranh giới anh hùng và phản diện."
+    },
+    "transition": {
+      "en": "Ethan sacrifices himself to destroy the Megamycete and save Rosemary. His death is final this time — no mold reconstruction possible. The Winters saga closes; Rose carries mold-derived powers into the next generation.",
+      "vi": "Ethan hy sinh để phá hủy Megamycete và cứu Rosemary. Cái chết của anh là vĩnh viễn lần này — không còn có thể tái tạo bằng Mold. Hành trình của Winters khép lại; Rose mang trong mình sức mạnh từ Mold bước vào thế hệ tiếp theo."
+    }
+  },
+  {
+    "id": "new-generation",
+    "name": {
+      "en": "New Generation",
+      "vi": "Thế Hệ Mới"
+    },
+    "timeRange": "2026+",
+    "color": "#2E8B57",
+    "games": [
+      "RE Requiem"
+    ],
+    "inGameTimespan": "2036 (16 years after Village)",
+    "overview": {
+      "en": "Rose Winters carries Mold-derived powers inherited from her father's sacrifice into a new era. The second generation takes the stage.",
+      "vi": "Rose Winters mang sức mạnh từ Mold thừa hưởng từ sự hy sinh của cha vào kỷ nguyên mới. Thế hệ thứ hai bước lên sân khấu."
+    },
+    "themes": {
+      "en": "Legacy and the next generation. Rose inherits both Ethan's humanity and the Mold's power — the question is which defines her. The era opens what happens when bioweapon heritage is born into, not infected into, a person.",
+      "vi": "Di sản và thế hệ kế tiếp. Rose thừa hưởng cả nhân tính của Ethan lẫn sức mạnh của Mold — câu hỏi là điều nào định nghĩa cô. Era này mở ra câu hỏi về điều gì xảy ra khi di sản B.O.W. được sinh ra cùng người, không phải lây nhiễm vào."
+    },
+    "narrativeTechniques": {
+      "en": "New protagonist taking the stage — Rose as a powered civilian, not a trained soldier. The franchise's first true second-generation protagonist.",
+      "vi": "Nhân vật chính mới bước lên — Rose là dân thường có sức mạnh, không phải chiến binh được huấn luyện. Nhân vật chính thế hệ thứ hai đầu tiên thực sự của franchise."
+    },
+    "antagonistStructure": {
+      "en": "Unknown as of 2026 — to be filled by chunk S4-REQUIEM.",
+      "vi": "Chưa rõ tính đến 2026 — sẽ được điền bởi chunk S4-REQUIEM."
+    },
+    "transition": {
+      "en": "Ongoing — the new generation era is just beginning.",
+      "vi": "Đang diễn ra — era thế hệ mới mới chỉ bắt đầu."
+    },
+    "description": {
+      "en": "The post-Winters generation begins with Rose Winters (Shadows of Rose DLC, 2037) and expands with Grace Ashcroft and an older Leon Kennedy (RE Requiem, 2028). This era returns to the franchise's Umbrella roots — the ruins of Raccoon City, Spencer's final secret (Elpis), and the persistent threat of The Connections. The discovery of Elpis (a universal antiviral) potentially changes the bioweapon paradigm, while the post-credits threat to BSAA signals a new institutional conflict. The era's defining theme: the past refuses to stay buried — 30 years later, Raccoon City's consequences still kill.",
+      "vi": "Thế hệ hậu Winters bắt đầu với Rose Winters (Shadows of Rose DLC, 2037) và mở rộng với Grace Ashcroft và Leon Kennedy già hơn (RE Requiem, 2028). Kỷ nguyên này quay về gốc rễ Umbrella — tàn tích Raccoon City, bí mật cuối Spencer (Elpis), và mối đe dọa dai dẳng The Connections. Phát hiện Elpis (kháng virus phổ quát) có thể thay đổi paradigm B.O.W., trong khi post-credits đe dọa BSAA báo hiệu xung đột thể chế mới. Chủ đề định hình: quá khứ không chịu nằm yên — 30 năm sau, hậu quả Raccoon City vẫn giết chóc."
+    }
+  }
+]

@@ -1,0 +1,727 @@
+[
+  {
+    "id": "mansion-incident",
+    "name": {
+      "en": "Spencer Mansion Incident",
+      "vi": "Sự Cố Dinh Thự Spencer"
+    },
+    "date": "July 23–25, 1998",
+    "era": "umbrella-era",
+    "game": "RE1",
+    "description": {
+      "en": "S.T.A.R.S. Alpha Team investigates the Arklay Mountains. Wesker revealed as Umbrella mole. Tyrant is unleashed. Mansion self-destructs.",
+      "vi": "Đội S.T.A.R.S. Alpha điều tra dãy núi Arklay. Wesker bị lộ là gián điệp của Umbrella. Tyrant được thả ra. Dinh thự tự hủy."
+    },
+    "storyBeats": {
+      "en": [
+        "May 1998: T-Virus ε strain containment breach at the underground Umbrella lab beneath Spencer Mansion. All staff infected. Facility goes dark.",
+        "July 23: S.T.A.R.S. Bravo Team (Enrico Marini, Rebecca Chambers, Kenneth Sullivan, Forest Speyer, Richard Aiken) dispatched to investigate Arklay Mountain killings. Helicopter crashes. Team is scattered and decimated.",
+        "July 24: Alpha Team (Wesker, Barry, Chris, Jill) sent to find Bravo Team. Joseph Frost killed by Cerberus on landing. Pilot Brad Vickers abandons the team. Survivors flee to the mansion.",
+        "Inside the mansion: Survivors investigate room by room, uncovering evidence of Umbrella's illegal B.O.W. research — zombie staff, Hunters, Plant 42, Neptune. Lisa Trevor (decades-long human test subject, now an immortal mutant) reveals the human cost behind every Umbrella experiment.",
+        "Deep in the tunnels: Enrico Marini found mortally wounded, warns that S.T.A.R.S. was set up. Shot dead by an unseen gunman before he can name the traitor.",
+        "Underground lab: Wesker is revealed as Umbrella's mole. He orchestrated both Bravo and Alpha Teams' deployment to generate live B.O.W. combat data. He had also compiled Umbrella's complete research data to sell to a rival corporation — a double betrayal. Barry Burton was coerced (Wesker threatened his family).",
+        "Lab lowest level: Wesker activates the T-002 Tyrant — Umbrella's apex B.O.W. The Tyrant impales Wesker with its claw arm. Unknown to others, Wesker had pre-injected himself with a prototype virus — he survives with superhuman abilities.",
+        "Chris/Jill defeats the Tyrant. Rebecca Chambers triggers the self-destruct sequence. On the rooftop helipad, the Tyrant mutates and attacks again. Brad Vickers returns and air-drops an M202A1 rocket launcher. The Tyrant is destroyed.",
+        "Survivors escape: Chris Redfield, Jill Valentine, Barry Burton, Rebecca Chambers, Brad Vickers. Mansion and underground lab completely destroyed.",
+        "Aftermath: Survivors' reports suppressed by RPD leadership (compromised by Umbrella). S.T.A.R.S. disbanded. Wesker escapes, presumed dead. Two months later: Raccoon City outbreak begins."
+      ],
+      "vi": [
+        "Tháng 5/1998: T-Virus dòng ε thoát khỏi kiểm soát tại phòng lab ngầm Umbrella bên dưới Dinh thự Spencer. Toàn bộ nhân viên bị nhiễm. Cơ sở mất liên lạc.",
+        "23/7: Bravo Team S.T.A.R.S. (Enrico Marini, Rebecca Chambers, Kenneth Sullivan, Forest Speyer, Richard Aiken) được cử đi điều tra các vụ giết người ở dãy núi Arklay. Trực thăng rơi. Cả đội bị phân tán và gần như bị xóa sổ.",
+        "24/7: Alpha Team (Wesker, Barry, Chris, Jill) được cử đi tìm Bravo Team. Joseph Frost bị Cerberus giết ngay khi đổ bộ. Phi công Brad Vickers bỏ trốn. Những người sống sót chạy vào dinh thự.",
+        "Bên trong dinh thự: Những người sống sót điều tra từng phòng, phát hiện bằng chứng về nghiên cứu B.O.W. bất hợp pháp của Umbrella — nhân viên zombie, Hunters, Plant 42, Neptune. Lisa Trevor (nạn nhân thí nghiệm người suốt nhiều thập kỷ, giờ là thực thể bất tử biến dạng) phơi bày cái giá con người đằng sau mỗi thí nghiệm của Umbrella.",
+        "Sâu trong đường hầm: Enrico Marini được tìm thấy bị thương chí mạng, cảnh báo rằng S.T.A.R.S. bị lừa vào bẫy. Bị bắn chết bởi tay súng vô danh trước khi kịp nêu tên kẻ phản bội.",
+        "Phòng lab ngầm: Wesker bị lộ là nội gián của Umbrella. Hắn đã sắp đặt cả Bravo Team lẫn Alpha Team bị triển khai vào để thu thập dữ liệu chiến đấu B.O.W. thực địa. Hắn cũng đã sao chép toàn bộ dữ liệu nghiên cứu của Umbrella để bán cho tập đoàn đối thủ — phản bội đôi. Barry Burton bị ép buộc (Wesker đe dọa gia đình anh).",
+        "Tầng thấp nhất của lab: Wesker kích hoạt T-002 Tyrant — B.O.W. đỉnh cao của Umbrella. Tyrant đâm xuyên bụng Wesker bằng móng vuốt. Điều những người khác không biết: Wesker đã tự tiêm virus nguyên mẫu từ trước — hắn sống sót với năng lực siêu nhân.",
+        "Chris/Jill đánh bại Tyrant. Rebecca Chambers kích hoạt hệ thống tự hủy. Trên sân thượng trực thăng, Tyrant tiếp tục đột biến và tấn công lần nữa. Brad Vickers quay lại và thả xuống khẩu M202A1 rocket launcher. Tyrant bị tiêu diệt.",
+        "Người sống sót tẩu thoát: Chris Redfield, Jill Valentine, Barry Burton, Rebecca Chambers, Brad Vickers. Dinh thự và phòng lab ngầm bị phá hủy hoàn toàn.",
+        "Hậu quả: Báo cáo của những người sống sót bị chôn vùi bởi lãnh đạo RPD (đã bị Umbrella mua chuộc). S.T.A.R.S. bị giải tán. Wesker trốn thoát, được coi là đã chết. Hai tháng sau: Dịch bệnh Raccoon City bắt đầu."
+      ]
+    },
+    "characters": [
+      "chris-redfield",
+      "jill-valentine",
+      "albert-wesker",
+      "barry-burton",
+      "rebecca-chambers",
+      "brad-vickers",
+      "enrico-marini",
+      "lisa-trevor"
+    ],
+    "location": "Spencer Mansion, Arklay Mountains",
+    "chunk": "S1-RE1"
+  },
+  {
+    "id": "raccoon-city",
+    "name": {
+      "en": "Raccoon City Outbreak & Destruction",
+      "vi": "Dịch Bệnh & Hủy Diệt Raccoon City"
+    },
+    "date": "Sept 27 – Oct 1, 1998",
+    "era": "umbrella-era",
+    "game": "RE2 / RE3",
+    "description": {
+      "en": "T-Virus contaminates the city water supply. Leon and Claire navigate the RPD. Jill is pursued by Nemesis. William Birkin self-injects G-Virus and mutates. The city is destroyed by a nuclear missile on October 1.",
+      "vi": "T-Virus nhiễm vào nguồn nước thành phố. Leon và Claire tìm đường qua sở cảnh sát. Jill bị Nemesis truy đuổi. William Birkin tự tiêm G-Virus và đột biến. Thành phố bị phá hủy bằng tên lửa hạt nhân vào ngày 1/10."
+    },
+    "storyBeats": {
+      "en": [
+        "Sept 27 (RE3): T-Virus has spread from Umbrella's Arklay facility into Raccoon City's water supply via infected animals and waste. 100,000+ civilians zombified. Umbrella deploys the UBCS (mercenary cleanup force) and the Nemesis-T Type — a T-103 Tyrant enhanced with the Nemesis parasite, programmed to eliminate all surviving S.T.A.R.S. members.",
+        "Jill Valentine attempts to escape the city. She encounters Brad Vickers (pilot who abandoned the team in RE1), now bitten; he warns of Nemesis before being killed by it. Jill teams with UBCS mercenaries Carlos Oliveira and Mikhail Victor.",
+        "On a city tram, Nemesis attacks. Mikhail Victor sacrifices himself — detonates a grenade to knock Nemesis off the tram. Jill reaches the Clock Tower and fights Nemesis; rescue helicopter shot down. Nemesis infects Jill with T-Virus. She collapses.",
+        "Inside UBCS, a hidden traitor operates: Nicholai Ginovaef — a 'monitor' secretly selling B.O.W. combat data to an outside contractor. Structural echo of Wesker in RE1: the internal betrayer monetizing catastrophe.",
+        "Sept 29 (RE2): Leon S. Kennedy (rookie RPD cop, literal first day on the job) and Claire Redfield (college student searching for her brother Chris) arrive separately. They meet briefly at a gas station and are separated in an explosion.",
+        "William Birkin — Umbrella's top G-Virus researcher — was shot by HUNK's extraction team sent to seize his research by force. Dying, he injected himself with the G-Virus and massacred the team. The dying agents spread T-Virus through the city sewers via rats. Birkin's self-injection is the direct cause of Raccoon City's destruction.",
+        "Leon meets Ada Wong (spy for an Umbrella rival, posing as a woman looking for her boyfriend). Claire finds Sherry Birkin hiding in the RPD. Annette Birkin reveals Ada's identity; shoots Ada, who falls seemingly to her death. William implants Sherry with a G-Virus embryo — using his own daughter as a host.",
+        "Leon and Claire reach NEST (Umbrella's underground G-Virus lab). Claire synthesizes an antibody cure for Sherry. Facility self-destructs. They escape by train; T-103 'Mr. X' is destroyed on board. William Birkin in G-5 final form attacks the train and is destroyed in the explosion.",
+        "Ada Wong survived. An unseen figure retrieves a G-Virus sample from the wreckage and escapes — her organization, its purpose, and the sample's destination remain unknown until RE6.",
+        "Oct 1 (RE3 conclusion): Carlos cures Jill with the vaccine. Jill confronts Nicholai — he escapes by helicopter with his data. Jill destroys the fully-mutated Nemesis using a particle cannon. Barry Burton arrives by helicopter to extract Jill and Carlos.",
+        "23:59, October 1, 1998: The US government authorizes a thermobaric missile strike on Raccoon City. 100,000+ civilians dead. The city is incinerated — as much to erase evidence of Umbrella's crimes as to stop the outbreak. Umbrella's public reputation begins to fracture, but the corporation survives legally for six more years."
+      ],
+      "vi": [
+        "27/9 (RE3): T-Virus đã lan từ cơ sở Arklay của Umbrella vào hệ thống cấp nước Raccoon City qua động vật bị nhiễm và chất thải. Hơn 100.000 thường dân bị zombie hóa. Umbrella triển khai UBCS (lực lượng lính đánh thuê dọn dẹp) và Nemesis-T Type — một Tyrant T-103 được nâng cấp với ký sinh trùng Nemesis, được lập trình để tiêu diệt tất cả thành viên S.T.A.R.S. còn sống sót.",
+        "Jill Valentine cố thoát khỏi thành phố. Cô gặp Brad Vickers (phi công đã bỏ rơi cả đội trong RE1), giờ đã bị cắn; anh cảnh báo về Nemesis trước khi bị nó giết. Jill hợp tác với lính đánh thuê UBCS Carlos Oliveira và Mikhail Victor.",
+        "Trên một chuyến tàu điện của thành phố, Nemesis tấn công. Mikhail Victor hy sinh — kích nổ lựu đạn để hất Nemesis ra khỏi tàu. Jill đến Tháp Đồng Hồ và chiến đấu với Nemesis; trực thăng cứu hộ bị bắn hạ. Nemesis lây nhiễm T-Virus cho Jill. Cô ngã xuất bất tỉnh.",
+        "Bên trong UBCS, một kẻ phản bội ẩn đang hoạt động: Nicholai Ginovaef — một 'giám sát' bí mật bán dữ liệu chiến đấu B.O.W. cho nhà thầu bên ngoài. Hình ảnh phản chiếu của Wesker trong RE1: kẻ phản bội nội bộ kiếm tiền từ thảm họa.",
+        "29/9 (RE2): Leon S. Kennedy (cảnh sát tập sự RPD trong ngày đầu tiên đi làm theo đúng nghĩa đen) và Claire Redfield (sinh viên đại học tìm anh trai Chris) đến riêng lẻ. Họ gặp nhau ngắn ngủi tại trạm xăng và bị chia cắt trong một vụ nổ.",
+        "William Birkin — nhà nghiên cứu G-Virus hàng đầu của Umbrella — bị bắn bởi đội thu hồi của HUNK được cử đến lấy nghiên cứu của ông bằng vũ lực. Hấp hối, ông tự tiêm G-Virus và tàn sát cả đội. Các đặc vụ hấp hối lây lan T-Virus qua cống rãnh thành phố qua chuột. Việc Birkin tự tiêm là nguyên nhân trực tiếp dẫn đến sự hủy diệt Raccoon City.",
+        "Leon gặp Ada Wong (gián điệp cho đối thủ của Umbrella, giả vờ là người phụ nữ tìm bạn trai). Claire tìm thấy Sherry Birkin đang trốn trong trụ sở RPD. Annette Birkin tiết lộ danh tính Ada; bắn Ada, người ngã xuống dường như đã chết. William cấy vào Sherry một phôi G-Virus — dùng chính con gái mình làm vật chủ.",
+        "Leon và Claire đến NEST (phòng lab G-Virus ngầm của Umbrella). Claire tổng hợp kháng thể chữa lành cho Sherry. Cơ sở tự hủy. Họ tẩu thoát bằng tàu hỏa; T-103 'Mr. X' bị tiêu diệt trên tàu. William Birkin trong dạng G-5 cuối cùng tấn công đoàn tàu và bị tiêu diệt trong vụ nổ.",
+        "Ada Wong sống sót. Một nhân vật vô danh thu hồi mẫu G-Virus từ đống đổ nát và thoát ra — tổ chức của cô, mục đích, và điểm đến của mẫu vật vẫn chưa được biết cho đến RE6.",
+        "1/10 (kết thúc RE3): Carlos chữa khỏi Jill bằng vaccine. Jill đối đầu Nicholai — hắn thoát bằng trực thăng cùng dữ liệu của mình. Jill tiêu diệt Nemesis đã đột biến hoàn toàn bằng khẩu pháo hạt nhỏ. Barry Burton đến bằng trực thăng để di tản Jill và Carlos.",
+        "23:59, 1/10/1998: Chính phủ Mỹ cho phép tấn công tên lửa hạt nhân vào Raccoon City. Hơn 100.000 thường dân chết. Thành phố bị thiêu rụi — không kém phần để xóa bằng chứng tội ác của Umbrella như để ngăn chặn dịch bùng phát. Danh tiếng của Umbrella bắt đầu rạn nứt, nhưng tập đoàn vẫn thoát khỏi pháp lý thêm sáu năm."
+      ]
+    },
+    "characters": [
+      "leon-kennedy",
+      "claire-redfield",
+      "jill-valentine",
+      "william-birkin",
+      "sherry-birkin",
+      "ada-wong",
+      "carlos-oliveira",
+      "annette-birkin",
+      "nicholai-ginovaef",
+      "barry-burton",
+      "brad-vickers"
+    ],
+    "location": "Raccoon City",
+    "chunk": "S1-RE2RE3"
+  },
+  {
+    "id": "los-plagas",
+    "name": {
+      "en": "Los Illuminados / Las Plagas Incident",
+      "vi": "Sự Kiện Los Illuminados / Las Plagas"
+    },
+    "date": "Autumn 2004",
+    "era": "post-umbrella",
+    "game": "RE4",
+    "description": {
+      "en": "Leon rescues Ashley Graham from the Los Illuminados cult in rural Spain. Saddler plans to infect US officials with Las Plagas parasites as political puppets. Wesker's organization operates in the shadows, targeting the dominant-strain Plaga sample.",
+      "vi": "Leon giải cứu Ashley Graham khỏi giáo phái Los Illuminados ở nông thôn Tây Ban Nha. Saddler âm mưu lây nhiễm Las Plagas vào các quan chức Mỹ như con rối chính trị. Tổ chức của Wesker hoạt động trong bóng tối, nhắm vào mẫu Plaga dòng trội."
+    },
+    "storyBeats": {
+      "en": [
+        "2004: Umbrella has gone bankrupt. Leon S. Kennedy, now a DSO government agent, is sent solo to rural Spain to rescue Ashley Graham (US President's daughter), kidnapped by Los Illuminados — a fanatical cult led by Osmund Saddler.",
+        "The villagers are Ganados: infected with Las Plagas, ancient parasites excavated by Saddler. Unlike T-Virus, Las Plagas does not zombify — it controls. Hosts retain intelligence, coordination, and weaponry. Bioterrorism as organized mind-control rather than mass infection.",
+        "Leon is captured by village chief Bitores Mendez and injected with a Plaga egg. He is imprisoned alongside Luis Sera — former Los Illuminados researcher turned defector — who gives Leon suppression pills and tells him of a surgical removal machine on the island compound.",
+        "Leon rescues Ashley from the village church. Saddler reveals the plan: both Leon and Ashley carry Plagas. If Ashley returns to the White House, she will spread the parasite to US supreme court justices, generals, and officials — turning American power into Saddler's puppet regime.",
+        "In Ramón Salazar's castle, two hidden actors operate: Jack Krauser (Leon's former partner from 2002, officially dead, now working for Saddler and covertly for Wesker) and Ada Wong (working for Wesker's organization, tasked with recovering a dominant-strain Plaga sample).",
+        "Luis Sera is killed by Saddler — impaled by a parasitic tentacle while attempting to deliver a dominant-strain sample to Leon. His final act: passing Leon the suppression pills. The sample is reclaimed by Saddler. Ashley is recaptured and moved to Saddler's island military compound.",
+        "On the island: Leon defeats Krauser (who uses a Plaga-mutated arm). Leon and Ashley use Luis's surgical removal machine — both Plagas successfully extracted. Saddler's leverage is gone.",
+        "Final confrontation: Saddler captures Ashley one last time. Ada helps Leon escape, then tosses him a rocket launcher from a helicopter. Leon kills Saddler. Ada retrieves a dominant-strain Plaga sample from Saddler's body — Wesker's true objective. She leaves Leon jet ski keys. The island explodes.",
+        "Survivors: Leon Kennedy, Ashley Graham. Ada Wong escapes by helicopter with the Plaga sample. (Original 2005: sample delivered to Wesker. Remake 2023: Ada discovers Wesker's Uroboros plan, abandons him, sample not delivered.)",
+        "Aftermath: Wesker, via The Organization, now has Las Plagas research — feeding his Uroboros project (T-Virus + Plagas hybrid), which comes to fruition in RE5 (2009). The bioterrorism threat has shifted from viral mass-casualty events to targeted biological control of political systems."
+      ],
+      "vi": [
+        "2004: Umbrella đã phá sản. Leon S. Kennedy, giờ là đặc vụ DSO, được cử một mình đến nông thôn Tây Ban Nha để giải cứu Ashley Graham (con gái Tổng thống Mỹ), bị bắt cóc bởi Los Illuminados — giáo phái cuồng tín do Osmund Saddler lãnh đạo.",
+        "Dân làng là Ganados: bị nhiễm Las Plagas, những ký sinh trùng cổ đại được Saddler đào lên. Khác với T-Virus, Las Plagas không zombie hóa — nó kiểm soát. Vật chủ giữ được trí tuệ, sự phối hợp, và vũ khí. Khủng bố sinh học như kiểm soát tâm trí có tổ chức thay vì lây nhiễm hàng loạt.",
+        "Leon bị trưởng làng Bitores Mendez bắt và tiêm một quả trứng Plaga. Anh bị giam cùng Luis Sera — nhà nghiên cứu cũ của Los Illuminados đã quay mặt — người đưa cho Leon thuốc ức chế và nói về một cỗ máy phẫu thuật loại bỏ Plaga tại cơ sở đảo.",
+        "Leon giải cứu Ashley từ nhà thờ làng. Saddler tiết lộ kế hoạch: cả Leon lẫn Ashley đều mang Plagas. Nếu Ashley trở về Nhà Trắng, cô sẽ lây lan ký sinh trùng đến các thẩm phán Tòa án Tối cao, tướng lĩnh, và quan chức Mỹ — biến quyền lực Mỹ thành chính quyền con rối của Saddler.",
+        "Trong lâu đài của Ramón Salazar, hai nhân vật ẩn đang hoạt động: Jack Krauser (đồng đội cũ của Leon từ 2002, chính thức đã chết, giờ làm việc cho Saddler và bí mật cho Wesker) và Ada Wong (làm việc cho tổ chức của Wesker, được giao nhiệm vụ thu hồi mẫu Plaga dòng trội).",
+        "Luis Sera bị Saddler giết — bị đâm xuyên bằng xúc tu ký sinh khi cố giao mẫu dòng trội cho Leon. Hành động cuối cùng của anh: trao cho Leon thuốc ức chế. Mẫu vật bị Saddler lấy lại. Ashley bị bắt lại và chuyển đến cơ sở quân sự đảo của Saddler.",
+        "Trên đảo: Leon đánh bại Krauser (người dùng cánh tay đột biến Plaga). Leon và Ashley dùng cỗ máy phẫu thuật của Luis — cả hai Plagas được loại bỏ thành công. Đòn bẩy của Saddler đã biến mất.",
+        "Trận cuối: Saddler bắt Ashley lần cuối. Ada giúp Leon thoát, rồi ném cho anh một rocket launcher từ trực thăng. Leon giết Saddler. Ada thu hồi mẫu Plaga dòng trội từ xác Saddler — mục tiêu thực sự của Wesker. Cô để lại chìa khóa mô tô nước cho Leon. Đảo phát nổ.",
+        "Người sống sót: Leon Kennedy, Ashley Graham. Ada Wong thoát bằng trực thăng cùng mẫu Plaga. (Gốc 2005: mẫu vật giao cho Wesker. Remake 2023: Ada phát hiện kế hoạch Uroboros của Wesker, bỏ rơi hắn, không giao mẫu vật.)",
+        "Hậu quả: Wesker, qua The Organization, giờ có nghiên cứu Las Plagas — nuôi dưỡng dự án Uroboros (lai ghép T-Virus + Plagas), sẽ đơm hoa kết trái trong RE5 (2009). Mối đe dọa khủng bố sinh học đã chuyển từ các sự kiện thương vong hàng loạt do virus sang kiểm soát sinh học có chủ đích đối với các hệ thống chính trị."
+      ]
+    },
+    "characters": [
+      "leon-kennedy",
+      "ashley-graham",
+      "osmund-saddler",
+      "luis-sera",
+      "jack-krauser",
+      "ramon-salazar",
+      "ada-wong",
+      "bitores-mendez"
+    ],
+    "location": "Rural Spain — Village, Castle, Island Military Compound",
+    "chunk": "S1-RE4"
+  },
+  {
+    "id": "uroboros",
+    "name": {
+      "en": "Uroboros Crisis / Wesker's Death",
+      "vi": "Khủng Hoảng Uroboros / Cái Chết Của Wesker"
+    },
+    "date": "March 2009",
+    "era": "post-umbrella",
+    "game": "RE5",
+    "description": {
+      "en": "Chris and Sheva confront Wesker's plan to release Uroboros globally via missile. Jill Valentine, thought dead for three years, is rescued from Wesker's mind-control device. Wesker is killed in a volcanic caldera — ending the 15-year villain chain that began at Spencer Mansion.",
+      "vi": "Chris và Sheva đối đầu kế hoạch phát tán Uroboros toàn cầu bằng tên lửa của Wesker. Jill Valentine, bị coi là đã chết suốt ba năm, được giải cứu khỏi thiết bị kiểm soát tâm trí của Wesker. Wesker bị tiêu diệt trong miệng núi lửa — khép lại chuỗi phản diện 15 năm khởi đầu từ Dinh Thự Spencer."
+    },
+    "storyBeats": {
+      "en": [
+        "Background: By 2009 Wesker has spent a decade building Uroboros — a hybrid bioweapon combining Progenitor Virus lineage with Las Plagas control mechanisms. Uroboros does not simply infect; it curates. Hosts who fail the genetic compatibility test are consumed by tendrils; only the 'worthy' survive and mutate. Wesker plans to disperse Uroboros globally via stratospheric missile — a forced evolutionary event.",
+        "Operation runs out of Kijuju, West Africa, built around a former Tricell pharmaceutical facility. Tricell — a corporation that absorbed much of Umbrella's former research staff — acts as Wesker's cover and partial sponsor, with his agent Excella Gionne as local director.",
+        "Act 1 — Kijuju: Chris Redfield, now a senior BSAA field agent, is sent to investigate Plaga-based bioweapons on the black market. His partner Jill Valentine has been missing and presumed dead since a 2006 mission against Wesker at the Spencer Estate. Chris is paired with Sheva Alomar, a BSAA West Africa operative. The locals are Majini — a refined, combat-optimized strain of Las Plagas that retains intelligence and coordination.",
+        "The arms dealer Ricardo Irving is a mid-level middleman; the real supply chain leads upward to Tricell. Chris and Sheva track him through the wetlands.",
+        "Act 2 — Marshlands & Oil Field: Inside Tricell's facility, Chris discovers Jill is alive. At Spencer Estate in 2006, Wesker had thrown Jill off a cliff with himself to save his own life from Chris; she survived and was captured. Wesker has been using her as a human antibody source to stabilize his mutant physiology, and is now controlling her with a chest-mounted P30 device pumping a mind-control agent into her bloodstream.",
+        "Under Wesker's command, Jill fights Chris in a brutal close-combat sequence — the franchise's most personal confrontation to date. Chris and Sheva tear the P30 device from her chest. Jill Valentine is freed after three years of enslavement. She stays behind to recover as Chris and Sheva pursue Wesker.",
+        "Act 3 — Tanker & Volcano: An aerial tanker carrying the Uroboros missile payload is about to launch for global dispersal. Chris and Sheva board it. They confront Wesker — who has injected himself with a serum granting superhuman speed and strength, the endpoint of the prototype virus from RE1. Excella Gionne, dosed by Wesker with Uroboros, fails the compatibility test and mutates into a catastrophic mass — collateral damage from Wesker's experiments on his own allies.",
+        "The tanker crashes. The fight spills into an active volcanic caldera. Wesker, exposed to Uroboros at close range by Chris, is partially consumed by his own weapon. Chris and Sheva empty two rocket launchers into him from a rescue helicopter. Albert Wesker is killed in the magma — fifteen years after his first betrayal at the Spencer Mansion.",
+        "Survivors: Chris Redfield, Sheva Alomar, Jill Valentine. Killed: Albert Wesker, Excella Gionne, Ricardo Irving.",
+        "Aftermath: The Wesker arc closes — ending the first long villain chain (Spencer → Wesker). Tricell is exposed and collapses. Yet Uroboros research, Plaga samples, and defected Umbrella scientists are already loose — any resourced actor can now become the next threat. This sets up the 'Global Crisis' era (RE6, Revelations). Uroboros establishes the franchise's eugenic-villain blueprint that Mother Miranda will later continue in Village."
+      ],
+      "vi": [
+        "Bối cảnh: Tới 2009, Wesker đã dành một thập kỷ xây dựng Uroboros — một B.O.W. lai ghép kết hợp dòng Progenitor Virus với cơ chế kiểm soát của Las Plagas. Uroboros không chỉ lây nhiễm; nó tuyển chọn. Vật chủ không vượt qua bài kiểm tra tương thích gen sẽ bị xúc tu nuốt chửng; chỉ những ai 'xứng đáng' mới sống sót và đột biến. Wesker lên kế hoạch phát tán Uroboros toàn cầu bằng tên lửa tầng bình lưu — một sự kiện tiến hóa ép buộc.",
+        "Chiến dịch vận hành từ Kijuju, Tây Phi, xây quanh cơ sở dược phẩm cũ của Tricell. Tricell — tập đoàn đã thu nhận phần lớn đội ngũ nghiên cứu cũ của Umbrella — là vỏ bọc và một phần nhà tài trợ cho Wesker, với đặc vụ Excella Gionne làm giám đốc địa phương.",
+        "Hồi 1 — Kijuju: Chris Redfield, giờ là đặc vụ thực địa cấp cao của BSAA, được cử đi điều tra vũ khí sinh học Plaga trên chợ đen. Đồng đội của anh là Jill Valentine đã mất tích và được coi là đã chết từ nhiệm vụ chống Wesker tại Dinh Thự Spencer năm 2006. Chris được ghép cặp với Sheva Alomar, đặc vụ BSAA khu vực Tây Phi. Dân địa phương là Majini — một dòng Las Plagas đã tinh chế và tối ưu hóa cho chiến đấu, giữ được trí tuệ và phối hợp.",
+        "Gã buôn vũ khí Ricardo Irving chỉ là trung gian cấp giữa; chuỗi cung ứng thực sự dẫn lên Tricell. Chris và Sheva truy dấu hắn qua vùng đầm lầy.",
+        "Hồi 2 — Đầm Lầy & Giàn Khoan Dầu: Bên trong cơ sở Tricell, Chris phát hiện Jill vẫn còn sống. Năm 2006 tại Dinh Thự Spencer, Wesker đã kéo Jill cùng ngã xuống vực để tự cứu mạng mình khỏi Chris; cô sống sót và bị bắt. Wesker đã dùng cô làm nguồn kháng thể sống để ổn định thể chất đột biến của mình, và giờ đang kiểm soát cô bằng thiết bị P30 gắn trên ngực — liên tục bơm chất kiểm soát tâm trí vào máu cô.",
+        "Dưới lệnh Wesker, Jill chiến đấu với Chris trong một phân cảnh cận chiến tàn bạo — cuộc đối đầu mang tính cá nhân nhất trong cả franchise tới thời điểm này. Chris và Sheva xé thiết bị P30 khỏi ngực cô. Jill Valentine được giải phóng sau ba năm nô lệ. Cô ở lại hồi phục trong khi Chris và Sheva truy đuổi Wesker.",
+        "Hồi 3 — Tàu Chở & Núi Lửa: Một chiếc tàu bay chở đầu đạn tên lửa Uroboros sắp phóng để phát tán toàn cầu. Chris và Sheva lên được tàu. Họ đối đầu trực tiếp với Wesker — hắn đã tự tiêm huyết thanh mang lại tốc độ và sức mạnh siêu nhân, điểm cuối của virus nguyên mẫu từ RE1. Excella Gionne, bị Wesker cho dùng Uroboros, không vượt qua bài kiểm tra tương thích và đột biến thành khối thảm họa khổng lồ — thiệt hại phụ từ thí nghiệm của Wesker lên chính đồng minh mình.",
+        "Tàu chở dầu rơi. Trận chiến lan vào một miệng núi lửa đang hoạt động. Wesker, bị Chris cho tiếp xúc Uroboros ở cự ly gần, bị chính vũ khí của mình nuốt chửng một phần. Chris và Sheva xả hết hai khẩu rocket launcher vào hắn từ trực thăng cứu hộ. Albert Wesker chính thức chết trong dòng magma — mười lăm năm sau lần phản bội đầu tiên tại Dinh Thự Spencer.",
+        "Người sống sót: Chris Redfield, Sheva Alomar, Jill Valentine. Bị tiêu diệt: Albert Wesker, Excella Gionne, Ricardo Irving.",
+        "Hậu quả: Vòng cung Wesker khép lại — kết thúc chuỗi phản diện dài đầu tiên (Spencer → Wesker). Tricell bị phơi bày và sụp đổ. Tuy nhiên nghiên cứu Uroboros, mẫu Plaga, và các nhà khoa học Umbrella đào tẩu đã thoát ra ngoài — bất kỳ ai có nguồn lực đều có thể trở thành mối đe dọa tiếp theo. Đây là nền móng cho era 'Global Crisis' (RE6, Revelations). Uroboros thiết lập bản thiết kế phản diện ưu sinh mà Mother Miranda sẽ tiếp tục trong Village."
+      ]
+    },
+    "characters": [
+      "chris-redfield",
+      "sheva-alomar",
+      "jill-valentine",
+      "albert-wesker",
+      "excella-gionne",
+      "ricardo-irving"
+    ],
+    "location": "Kijuju, West Africa",
+    "chunk": "S1-RE5"
+  },
+  {
+    "id": "baker-plantation",
+    "name": {
+      "en": "Baker Plantation / Eveline Incident",
+      "vi": "Sự Kiện Trang Trại Baker / Eveline"
+    },
+    "date": "July 2017",
+    "era": "winters-saga",
+    "game": "RE7",
+    "description": {
+      "en": "Civilian Ethan Winters searches for his missing wife Mia at the Baker plantation in Dulvey, Louisiana. The family has been infected by the bioweapon child Eveline through the Mold. Ethan is killed early in the event but sustained by the Mold without knowing it — a retroactive reveal from Village.",
+      "vi": "Dân thường Ethan Winters đi tìm vợ mất tích Mia tại trang trại Baker ở Dulvey, Louisiana. Gia đình Baker đã bị vũ khí sinh học trẻ em Eveline lây nhiễm qua Mold. Ethan bị giết sớm trong sự kiện nhưng được Mold duy trì sự sống mà không hay biết — một tiết lộ hồi tố từ Village."
+    },
+    "storyBeats": {
+      "en": [
+        "Background: Franchise performs a deliberate scale-down after RE6. RE7 uses first-person, a single location, a civilian protagonist, and found-footage aesthetic. The new protagonist is Ethan Winters — a systems engineer from Houston, Texas — whose wife Mia vanished three years earlier while working as a 'babysitter' for a contractor she is not legally allowed to name. A video message from Mia ('Come find me') sends him to the Baker plantation outside Dulvey, Louisiana.",
+        "Act 1 — Guest House & Main House: Ethan finds Mia barricaded in the guest house basement. Mia attacks him with psychotic violence; she severs his left hand with a chainsaw before Ethan kills her (temporarily — the Mold will not let go). Jack Baker, the family patriarch, drags Ethan into the main house. Ethan meets the rest of the family: Marguerite Baker, Lucas Baker, and 'Granny.' They seat him at a dinner table and try to feed him viscera. He is being treated as a new family member.",
+        "Ethan escapes. Jack hunts him through the house with supernatural regenerative ability. Ethan fights him with pistols, shotguns, household tools; Jack repeatedly comes back. A piece of Ethan's severed hand is reattached to his arm with Mold — black biological staples — and simply works. This is the first sign that the world's rules have changed.",
+        "Act 2 — Outbuildings: Ethan fights and kills Marguerite, who transforms into an insect-hive monstrosity. In the Old House he finds a videotape recorded by Clancy Jarvis, a cameraman who came with a ghost-hunting crew. Clancy's tape reveals that Lucas is more self-aware than the others — the family's Mold infection didn't fully control him; he collaborates with it, designing death-trap game shows for his 'guests.' Ethan survives Lucas's traps and kills him. Throughout, there are photos and voice recordings of a little girl in a yellow dress glimpsed in hallways. She is the key.",
+        "Act 3 — Wrecked Tanker: Ethan finds a salt-mine dock with a wrecked freighter. Its medical archives reveal Mia's hidden backstory: Mia was an agent of The Connections — a bioterror broker. She was escorting a bioweapon prototype: E-001 'Eveline,' an artificially grown child capable of spreading the Mold and infecting hosts into a hive mind under her emotional control. During transit, Eveline escaped containment; the freighter ran aground near Dulvey in 2014. Eveline reached the Baker property and infected Jack, Marguerite, then Lucas. Eveline sees the Bakers as her family, Mia as her mother, and now wants Ethan as her father.",
+        "Ethan recovers a serum that can kill the Mold host. He faces a choice: save Mia or save Zoe Baker (Jack and Marguerite's uninfected daughter). Whichever he doesn't save dies on-screen. Canon later confirms the Mia route as the official continuity path into Village.",
+        "Eveline attempts to make Ethan her father through hallucination and emotional manipulation. Ethan injects her with a growth-acceleration compound (E-Necrotoxin), forcing her to age into her true form — a decayed, bedridden old woman. He executes her with a handgun and an experimental 'Albert-01' pistol delivered by a late-arriving extraction unit led by Chris Redfield. Ethan and Mia are extracted. The Baker plantation is sealed.",
+        "Survivors: Ethan Winters (technically already dead), Mia Winters, Zoe Baker (if saved). Killed: Jack Baker, Marguerite Baker, Lucas Baker, Eveline, Clancy Jarvis.",
+        "Retroactive reveal (Village, 2021): Ethan has been dead since Jack first killed him during the main-house chase. The Mold rebuilt his tissue and has sustained him ever since. His severed hand reattaching with Mold staples was literal reality. Ethan's entire RE7 experience is a corpse functioning because a fungus is running it. Neither Ethan nor the player knows this on first playthrough — it is the franchise's deepest retroactive body horror.",
+        "Significance: Genre reset anchoring the franchise back in horror after 5/6's action drift. Mold introduced as a new B.O.W. paradigm (fungal, networked, resurrection-capable) — the first major paradigm shift since Las Plagas. Story pivots from institutional horror (Umbrella, Wesker) to domestic/gothic horror — victims are a family, villain is a little girl, weapon is love weaponized as possession. Ethan as deliberately blank protagonist makes the player-character merger tighter. Every element seeded here pays off catastrophically in Village."
+      ],
+      "vi": [
+        "Bối cảnh: Franchise cố ý thu nhỏ quy mô sau RE6. RE7 dùng góc nhìn thứ nhất, một địa điểm duy nhất, nhân vật chính dân sự, và thẩm mỹ phim tìm thấy (found-footage). Nhân vật chính mới là Ethan Winters — kỹ sư hệ thống từ Houston, Texas — có vợ Mia đã biến mất ba năm trước khi làm 'người giữ trẻ' cho một nhà thầu mà cô không được phép nêu tên theo luật. Tin nhắn video từ Mia ('Đến tìm em') đưa anh đến trang trại Baker ngoài Dulvey, Louisiana.",
+        "Hồi 1 — Nhà Khách & Nhà Chính: Ethan tìm thấy Mia chắn cửa trong tầng hầm nhà khách. Mia tấn công anh với bạo lực cuồng loạn; cô chặt đứt tay trái anh bằng cưa máy trước khi anh giết cô (tạm thời — Mold sẽ không buông tha). Jack Baker, gia trưởng, kéo Ethan vào nhà chính. Ethan gặp phần còn lại của gia đình: Marguerite Baker, Lucas Baker, và 'Granny.' Họ bắt anh ngồi vào bàn ăn và ép anh ăn nội tạng. Anh đang bị coi như thành viên mới của gia đình.",
+        "Ethan trốn thoát. Jack truy lùng anh khắp nhà với khả năng tái sinh siêu nhiên. Ethan chống trả bằng súng lục, súng shotgun, dụng cụ gia đình; Jack liên tục sống dậy. Một mảnh bàn tay bị cắt đứt của Ethan được gắn lại vào cánh tay bằng Mold — những mũi khâu sinh học đen — và nó đơn giản là hoạt động. Đây là dấu hiệu đầu tiên cho thấy luật chơi của thế giới đã thay đổi.",
+        "Hồi 2 — Công Trình Phụ: Ethan chiến đấu và giết Marguerite, người biến thành quái thú tổ ong côn trùng. Trong Nhà Cũ, anh tìm thấy cuộn băng do Clancy Jarvis ghi lại — tay quay phim đến cùng đội săn ma. Băng của Clancy tiết lộ Lucas có nhận thức hơn những người còn lại — Mold không hoàn toàn kiểm soát anh ta; anh ta hợp tác với nó, thiết kế các trò chơi bẫy tử thần cho 'khách.' Ethan sống sót qua các bẫy của Lucas và giết anh ta. Xuyên suốt, có các ảnh và ghi âm của một bé gái mặc váy vàng xuất hiện trong hành lang. Cô bé là chìa khóa.",
+        "Hồi 3 — Tàu Chở Đổ Nát: Ethan tìm thấy bến mỏ muối với một tàu chở hàng đổ nát. Kho lưu trữ y tế của tàu tiết lộ câu chuyện ẩn giấu của Mia: Mia là đặc vụ của The Connections — một nhà môi giới khủng bố sinh học. Cô đang hộ tống một vũ khí sinh học nguyên mẫu: E-001 'Eveline,' một đứa trẻ được nuôi cấy nhân tạo có khả năng phát tán Mold và lây nhiễm vật chủ vào một tâm trí bầy đàn dưới sự kiểm soát cảm xúc của cô bé. Trong quá trình vận chuyển, Eveline thoát khỏi ngăn chứa; tàu chở mắc cạn gần Dulvey năm 2014. Eveline đến trang trại Baker và lây nhiễm Jack, rồi Marguerite, rồi Lucas. Eveline coi gia đình Baker là gia đình mình, Mia là mẹ, và giờ muốn Ethan làm cha.",
+        "Ethan tìm được một huyết thanh có thể giết vật chủ Mold. Anh đối mặt với lựa chọn: cứu Mia hay cứu Zoe Baker (con gái chưa bị nhiễm của Jack và Marguerite). Người anh không cứu sẽ chết ngay trên màn hình. Canon sau này xác nhận nhánh Mia là con đường chính thức dẫn vào Village.",
+        "Eveline cố biến Ethan thành cha mình qua ảo giác và thao túng cảm xúc. Ethan tiêm cho cô bé một hợp chất đẩy nhanh tăng trưởng (E-Necrotoxin), ép cô bé già đi đến hình dạng thực — một bà cụ mục rữa nằm liệt giường. Anh xử tử cô bé bằng súng lục và một khẩu súng thí nghiệm 'Albert-01' được giao bởi đội di tản đến muộn do Chris Redfield dẫn đầu. Ethan và Mia được di tản. Trang trại Baker bị niêm phong.",
+        "Người sống sót: Ethan Winters (về mặt kỹ thuật đã chết), Mia Winters, Zoe Baker (nếu được cứu). Bị tiêu diệt: Jack Baker, Marguerite Baker, Lucas Baker, Eveline, Clancy Jarvis.",
+        "Tiết lộ hồi tố (Village, 2021): Ethan đã chết kể từ lần đầu Jack giết anh trong cuộc truy đuổi ở nhà chính. Mold đã tái tạo mô của anh và duy trì anh kể từ đó. Việc bàn tay cắt đứt của anh gắn lại bằng mũi khâu Mold là thực tế theo đúng nghĩa đen. Toàn bộ trải nghiệm RE7 của Ethan là một cái xác hoạt động vì một loại nấm đang vận hành nó. Cả Ethan lẫn người chơi đều không biết điều này trong lượt chơi đầu tiên — đây là mảnh kinh dị thể xác hồi tố sâu sắc nhất của franchise.",
+        "Ý nghĩa: Reset thể loại, neo franchise trở lại kinh dị sau sự trôi dạt sang action của phần 5/6. Mold được giới thiệu như một paradigm B.O.W. mới (dạng nấm, kết nối mạng lưới, có khả năng tái sinh) — bước ngoặt paradigm lớn đầu tiên kể từ Las Plagas. Câu chuyện xoay từ kinh dị thể chế (Umbrella, Wesker) sang kinh dị gia đình/gothic — nạn nhân là một gia đình, kẻ phản diện là một bé gái, vũ khí là tình yêu bị vũ khí hóa thành sự chiếm hữu. Ethan như nhân vật chính trống có chủ ý khiến sự hợp nhất nhân vật-người chơi chặt chẽ hơn. Mọi yếu tố được gieo ở đây sẽ trả giá thảm khốc trong Village."
+      ]
+    },
+    "characters": [
+      "ethan-winters",
+      "mia-winters",
+      "jack-baker",
+      "marguerite-baker",
+      "lucas-baker",
+      "zoe-baker",
+      "eveline",
+      "chris-redfield"
+    ],
+    "location": "Dulvey, Louisiana (Baker Plantation)",
+    "chunk": "S1-RE7"
+  },
+  {
+    "id": "village-miranda",
+    "name": {
+      "en": "Village / Mother Miranda's Fall & Ethan's Sacrifice",
+      "vi": "Ngôi Làng / Sự Sụp Đổ Của Mother Miranda & Sự Hy Sinh Của Ethan"
+    },
+    "date": "2021 (main) + 2037 (Shadows of Rose DLC)",
+    "era": "winters-saga",
+    "game": "RE Village",
+    "description": {
+      "en": "Three years after Dulvey, Rose is abducted and her bio-essence split into four flasks distributed to Mother Miranda's Four Lords. Ethan fights through the village to recover them, learns he has been dead since 2017, and sacrifices himself to destroy the Megamycete — Miranda's power source and his own. 16 years later, teenage Rose defeats Miranda's lingering essence. The Winters saga closes.",
+      "vi": "Ba năm sau Dulvey, Rose bị bắt cóc và linh hồn sinh học bị chia thành bốn lọ phát cho Tứ Lãnh Chúa của Mother Miranda. Ethan chiến đấu xuyên qua ngôi làng để thu hồi chúng, biết mình đã chết từ 2017, và hy sinh để phá hủy Megamycete — nguồn sức mạnh của Miranda và của chính anh. 16 năm sau, Rose thiếu niên đánh bại tàn dư ý thức của Miranda. Winters-saga khép lại."
+    },
+    "storyBeats": {
+      "en": [
+        "Background: Three years after Dulvey, Ethan and Mia Winters live in an anonymous European safe house provided by the BSAA with their daughter Rose, born after RE7 and carrying an unusual presence — silent, serious, the Mold in Ethan's body did not leave, it gave Rose something.",
+        "Opening twist (false): Chris Redfield and an armed team burst into the Winters house, shoot Mia on sight, and abduct Rose. Ethan is knocked out and loaded into a truck. The truck crashes. Ethan wakes in a forest overlooking a medieval-style eastern European village. For most of the game the player believes Chris has betrayed the family. This is a deliberate misdirection.",
+        "Act 1 — Village under Mother Miranda: The village is ruled by Mother Miranda — a woman who discovered the Megamycete, a colossal fungal organism beneath the village, a century ago. The Megamycete is the true origin of the Mold that Spencer later commoditized into the Progenitor Virus and therefore the entire Umbrella franchise. Miranda predates Spencer; she is the root of the root. A century ago Miranda's daughter Eva died. Miranda has spent that century searching for a child whose genetic profile makes her body a vessel for Eva's return. Rose — born from a Mold-sustained father and a Connections operative mother — is finally that vessel.",
+        "Miranda's ritual: Rose has been split into four crystalline flasks and distributed to her Four Lords (each Cadou-mutated) for 'preparation.' Ethan must recover all four.",
+        "The Four Lords: (1) Alcina Dimitrescu at Castle Dimitrescu — Gothic vampire horror with three insect-swarm daughters. (2) Donna Beneviento at House Beneviento — psychological horror, hallucinogenic pheromones, the marionette Angie; pure dread, no combat. (3) Salvatore Moreau at the Reservoir — a pitiable fish-man, weakest Lord, treated with contempt by the others, killed almost casually. (4) Karl Heisenberg at the Factory — anti-Miranda iconoclast, builds mechanized Soldats, offers Ethan an alliance to overthrow Miranda that still requires using Rose as a component; Ethan refuses; Heisenberg is killed with a tank weapon Chris provided. Ethan kills all four Lords.",
+        "Act 2 — Mia reveal: The 'Mia' Chris shot at the start was Mother Miranda in flesh-mask disguise, who had infiltrated the Winters household at least a day earlier to abduct Rose on a ritual-chosen date. The real Mia had been kidnapped and held in Heisenberg's factory. Chris's operation was a legitimate BSAA strike on Miranda using Mia's intelligence — not a betrayal. Ethan and Chris converge on Miranda.",
+        "Act 3 — The Ritual and Ethan's Death (this time permanent): With all four flasks gathered, Miranda performs the ritual at the Megamycete's core. Ethan is thrown into the Mold pit; Miranda reunites the flasks with the central Rose essence and nearly succeeds in transferring Eva's consciousness into Rose. Chris arrives with explosive charges.",
+        "Ethan, pulled from the Mold by his own regenerative connection to it, finally learns the truth: he has been dead since Jack killed him in the Dulvey main house in 2017. The Mold was what kept him walking for four years. Rose's existence was possible only because Ethan was never a living father — he was a fungal vessel the Megamycete used to produce a new generation.",
+        "Ethan defeats Miranda with Chris's support. Rose is recovered intact. Ethan carries her to Chris's evacuation helicopter, places her inside, and turns back to manually detonate the explosives at the Megamycete's base. Ethan Winters dies in the blast — this time permanently, because the Megamycete sustaining him is destroyed in the same explosion. Chris and Rose fly out as the village burns.",
+        "Shadows of Rose DLC (2037): Rose is now a teenager trained by the BSAA to control her inherited Mold powers. A sample of Megamycete has regenerated, carrying Miranda's latent consciousness. Rose enters the fungal consciousness-space and defeats Miranda's remnant. She chooses to suppress her powers and live a normal life. At the cemetery she speaks to Ethan's headstone and leaves with Leon S. Kennedy (her protective detail). The Winters arc closes.",
+        "Survivors: Chris Redfield, Rose Winters, Mia Winters, Leon S. Kennedy (DLC). Killed: Ethan Winters (permanent), Mother Miranda, Alcina Dimitrescu, Donna Beneviento, Salvatore Moreau, Karl Heisenberg.",
+        "Significance: Village retcons Mother Miranda — not Spencer — as the franchise's true point of origin, recontextualizing every previous game as a shadow cast by a grieving mother's century-long obsession. The Winters saga is a two-game tragic arc about fatherhood surviving identity dissolution. Village fuses four horror registers (Gothic, psychological, aquatic, industrial) back-to-back. Miranda is the franchise's first maternal villain — grief weaponized into bio-imperialism, echoing Eveline and closing the 'child bioweapon' loop. Rose's existence as a human-Mold hybrid who controls fungal biology consciously sets up the New Generation era (RE Requiem, 2026+)."
+      ],
+      "vi": [
+        "Bối cảnh: Ba năm sau Dulvey, Ethan và Mia Winters sống trong một nhà an toàn châu Âu vô danh do BSAA cung cấp cùng con gái Rose, sinh sau RE7 và mang một sự hiện diện bất thường — im lặng, nghiêm túc, Mold trong cơ thể Ethan không rời đi, nó đã trao cho Rose một thứ gì đó.",
+        "Cú twist mở đầu (giả): Chris Redfield cùng đội vũ trang đột nhập vào nhà Winters, bắn Mia ngay tại chỗ, và bắt cóc Rose. Ethan bị đánh bất tỉnh và bị nhồi lên xe tải. Xe đâm. Ethan tỉnh dậy trong một khu rừng nhìn xuống một ngôi làng kiểu trung cổ ở Đông Âu. Suốt phần lớn game, người chơi tin Chris đã phản bội gia đình. Đây là một sự đánh lạc hướng có chủ ý.",
+        "Hồi 1 — Ngôi Làng Dưới Quyền Mother Miranda: Ngôi làng được cai trị bởi Mother Miranda — một người phụ nữ đã phát hiện Megamycete, một sinh vật nấm khổng lồ bên dưới ngôi làng, cách đây một thế kỷ. Megamycete là nguồn gốc thực sự của Mold mà Spencer sau này thương mại hóa thành Progenitor Virus và do đó toàn bộ franchise Umbrella. Miranda có trước Spencer; bà là gốc rễ của gốc rễ. Một thế kỷ trước, con gái Eva của Miranda đã chết. Miranda đã dành cả thế kỷ đó tìm một đứa trẻ có hồ sơ gen biến cơ thể thành vật chứa cho sự trở lại của Eva. Rose — sinh từ một người cha được Mold duy trì và một người mẹ là đặc vụ Connections — cuối cùng chính là vật chứa đó.",
+        "Nghi lễ của Miranda: Rose đã bị chia thành bốn lọ pha lê và phát cho Tứ Lãnh Chúa (mỗi người bị Cadou đột biến) để 'chuẩn bị.' Ethan phải thu hồi cả bốn.",
+        "Tứ Lãnh Chúa: (1) Alcina Dimitrescu tại Castle Dimitrescu — kinh dị ma cà rồng Gothic với ba cô con gái bầy côn trùng. (2) Donna Beneviento tại House Beneviento — kinh dị tâm lý, pheromone ảo giác, con rối Angie; sự khiếp sợ thuần túy, không chiến đấu. (3) Salvatore Moreau tại Hồ Chứa — một người cá đáng thương, Lãnh Chúa yếu nhất, bị những người khác khinh thường, bị giết gần như thờ ơ. (4) Karl Heisenberg tại Nhà Máy — kẻ phá cách chống Miranda, chế tạo Soldats cơ khí hóa, đề nghị Ethan liên minh để lật đổ Miranda nhưng vẫn cần dùng Rose như linh kiện; Ethan từ chối; Heisenberg bị giết bằng vũ khí xe tăng do Chris cung cấp. Ethan giết cả bốn Lãnh Chúa.",
+        "Hồi 2 — Tiết Lộ Về Mia: 'Mia' mà Chris bắn ở đầu game là Mother Miranda đội mặt nạ thịt, đã xâm nhập nhà Winters ít nhất một ngày trước đó để bắt Rose vào ngày được chọn cho nghi lễ. Mia thật đã bị bắt cóc và giam trong nhà máy của Heisenberg. Chiến dịch của Chris là một cuộc tấn công BSAA chính đáng vào Miranda dựa trên tình báo của Mia — không phải phản bội. Ethan và Chris hội tụ tấn công Miranda.",
+        "Hồi 3 — Nghi Lễ Và Cái Chết Của Ethan (lần này vĩnh viễn): Với cả bốn lọ được thu thập, Miranda thực hiện nghi lễ tại lõi Megamycete. Ethan bị ném vào hố Mold; Miranda tái hợp các lọ với linh hồn trung tâm của Rose và gần như thành công chuyển giao ý thức của Eva vào Rose. Chris đến với các khối thuốc nổ.",
+        "Ethan, được kéo ra khỏi Mold bằng chính kết nối tái sinh của mình với nó, cuối cùng biết sự thật: anh đã chết từ khi Jack giết anh trong nhà chính Dulvey năm 2017. Mold là thứ đã duy trì anh đi lại suốt bốn năm. Sự tồn tại của Rose chỉ có thể vì Ethan chưa bao giờ là một người cha sống — anh là một vật chứa nấm mà Megamycete dùng để sản xuất một thế hệ mới.",
+        "Ethan đánh bại Miranda với sự hỗ trợ của Chris. Rose được cứu nguyên vẹn. Ethan bế cô bé tới trực thăng di tản của Chris, đặt cô bé vào trong, và quay trở lại tự kích hoạt thuốc nổ tại gốc Megamycete. Ethan Winters chết trong vụ nổ — lần này vĩnh viễn, vì Megamycete đang duy trì anh cũng bị phá hủy trong cùng vụ nổ. Chris và Rose bay đi khi ngôi làng cháy phía sau.",
+        "Shadows of Rose DLC (2037): Rose giờ là thiếu niên được BSAA huấn luyện để kiểm soát năng lực Mold di truyền. Một mẫu Megamycete đã tái sinh, mang theo ý thức ngủ của Miranda. Rose bước vào không gian ý thức nấm và đánh bại tàn dư của Miranda. Cô chọn ức chế năng lực và sống một cuộc sống bình thường. Tại nghĩa trang cô nói chuyện với bia mộ Ethan và rời đi cùng Leon S. Kennedy (đội bảo vệ của cô). Vòng cung Winters khép lại.",
+        "Người sống sót: Chris Redfield, Rose Winters, Mia Winters, Leon S. Kennedy (DLC). Bị tiêu diệt: Ethan Winters (vĩnh viễn), Mother Miranda, Alcina Dimitrescu, Donna Beneviento, Salvatore Moreau, Karl Heisenberg.",
+        "Ý nghĩa: Village retcon Mother Miranda — không phải Spencer — là điểm khởi nguồn thực sự của franchise, đặt lại bối cảnh mọi game trước như một cái bóng của sự ám ảnh một thế kỷ của một người mẹ đau buồn. Winters-saga là một vòng cung bi kịch hai game về tình phụ tử sống sót qua sự tan rã danh tính. Village hợp nhất bốn thanh ghi kinh dị (Gothic, tâm lý, dưới nước, công nghiệp) liên tiếp. Miranda là phản diện mẫu tử đầu tiên của franchise — sự đau buồn được vũ khí hóa thành đế quốc sinh học, vọng lại Eveline và khép vòng 'vũ khí sinh học trẻ em.' Sự tồn tại của Rose như một lai ghép người-Mold điều khiển sinh học nấm một cách ý thức tạo nền móng cho kỷ nguyên New Generation (RE Requiem, 2026+)."
+      ]
+    },
+    "characters": [
+      "ethan-winters",
+      "mia-winters",
+      "rose-winters",
+      "chris-redfield",
+      "mother-miranda",
+      "alcina-dimitrescu",
+      "donna-beneviento",
+      "salvatore-moreau",
+      "karl-heisenberg",
+      "leon-kennedy"
+    ],
+    "location": "Eastern European Village (Castle Dimitrescu, House Beneviento, Reservoir, Heisenberg Factory, Megamycete Core)",
+    "chunk": "S1-VILLAGE"
+  },
+  {
+    "id": "miranda-discovers-megamycete",
+    "name": {
+      "en": "Miranda Discovers the Megamycete",
+      "vi": "Miranda Phát Hiện Megamycete"
+    },
+    "date": "~1920s",
+    "era": "umbrella-era",
+    "game": "RE Village (backstory)",
+    "description": {
+      "en": "After the death of her daughter Eva during the Spanish Flu pandemic, Mother Miranda discovers a colossal fungal superorganism (the Megamycete) beneath an eastern European village. She begins experimenting with the Mold, seeking a way to resurrect Eva. Her research will eventually inspire Spencer's Progenitor Virus — making Miranda the franchise's true point of origin.",
+      "vi": "Sau cái chết của con gái Eva trong đại dịch cúm Tây Ban Nha, Mother Miranda phát hiện siêu sinh vật nấm khổng lồ (Megamycete) bên dưới ngôi làng Đông Âu. Bà bắt đầu thí nghiệm Mold, tìm cách hồi sinh Eva. Nghiên cứu của bà cuối cùng truyền cảm hứng cho Progenitor Virus của Spencer — khiến Miranda là điểm khởi nguồn thực sự franchise."
+    },
+    "characters": [
+      "mother-miranda"
+    ],
+    "location": "The Village (Eastern Europe)",
+    "chunk": "S3-TIMELINE"
+  },
+  {
+    "id": "progenitor-discovery",
+    "name": {
+      "en": "Discovery of the Progenitor Virus",
+      "vi": "Phát Hiện Progenitor Virus"
+    },
+    "date": "1966",
+    "era": "umbrella-era",
+    "game": "RE5 (backstory)",
+    "description": {
+      "en": "Oswell Spencer, Edward Ashford, and James Marcus discover the Stairway of the Sun flower in West Africa — source of the Progenitor Virus. Spencer had studied under Miranda and learned of her Mold research, which directed him to the flower. This discovery is the single origin point of every synthetic bioweapon in the franchise.",
+      "vi": "Oswell Spencer, Edward Ashford, và James Marcus phát hiện hoa Stairway of the Sun ở Tây Phi — nguồn Progenitor Virus. Spencer đã học dưới Miranda và biết nghiên cứu Mold, dẫn ông đến loài hoa. Khám phá này là điểm khởi nguồn duy nhất mọi B.O.W. tổng hợp trong franchise."
+    },
+    "characters": [
+      "oswell-spencer"
+    ],
+    "location": "West Africa",
+    "chunk": "S3-TIMELINE"
+  },
+  {
+    "id": "umbrella-founded",
+    "name": {
+      "en": "Umbrella Corporation Founded",
+      "vi": "Umbrella Corporation Được Sáng Lập"
+    },
+    "date": "1968",
+    "era": "umbrella-era",
+    "game": "RE (backstory)",
+    "description": {
+      "en": "Spencer, Ashford, and Marcus establish Umbrella Corporation — publicly pharmaceutical, secretly bioweapon research. Marcus leads T-Virus research. Edward Ashford dies in a suspicious lab accident shortly after. Spencer will eventually betray and eliminate all co-founders.",
+      "vi": "Spencer, Ashford, và Marcus thành lập Umbrella Corporation — bề ngoài dược phẩm, bí mật nghiên cứu B.O.W. Marcus dẫn đầu nghiên cứu T-Virus. Edward Ashford chết trong tai nạn phòng lab đáng ngờ ngay sau. Spencer cuối cùng sẽ phản bội và loại bỏ mọi đồng sáng lập."
+    },
+    "characters": [
+      "oswell-spencer"
+    ],
+    "location": "Global (HQ undisclosed)",
+    "chunk": "S3-TIMELINE"
+  },
+  {
+    "id": "t-virus-created",
+    "name": {
+      "en": "T-Virus Created",
+      "vi": "T-Virus Được Tạo Ra"
+    },
+    "date": "1978",
+    "era": "umbrella-era",
+    "game": "RE0 (backstory)",
+    "description": {
+      "en": "James Marcus develops the T-Virus by combining Progenitor with leech DNA. Spencer orders Marcus assassinated; Wesker and Birkin (young researchers) execute the hit. Marcus's leeches will later resurrect him (RE0, 1998).",
+      "vi": "James Marcus phát triển T-Virus bằng kết hợp Progenitor với DNA đỉa. Spencer ra lệnh ám sát Marcus; Wesker và Birkin (nghiên cứu sinh trẻ) thực hiện. Đỉa Marcus sẽ hồi sinh ông sau (RE0, 1998)."
+    },
+    "characters": [
+      "albert-wesker",
+      "william-birkin"
+    ],
+    "location": "Arklay Training Facility",
+    "chunk": "S3-TIMELINE"
+  },
+  {
+    "id": "alexia-cryosleep",
+    "name": {
+      "en": "Alexia Ashford Enters Cryosleep",
+      "vi": "Alexia Ashford Bước Vào Giấc Ngủ Đông"
+    },
+    "date": "1983",
+    "era": "umbrella-era",
+    "game": "Code Veronica (backstory)",
+    "description": {
+      "en": "Twelve-year-old prodigy Alexia Ashford creates T-Veronica by combining Progenitor with queen ant DNA and ancient plant virus. She self-injects and enters 15-year cryogenic incubation. She will awaken in 1998 with full bioweapon powers.",
+      "vi": "Thần đồng 12 tuổi Alexia Ashford tạo T-Veronica bằng kết hợp Progenitor với DNA kiến chúa và virus thực vật cổ đại. Cô tự tiêm và bước vào 15 năm ủ đông lạnh. Cô sẽ tỉnh dậy năm 1998 với toàn bộ sức mạnh B.O.W."
+    },
+    "characters": [
+      "alexia-ashford"
+    ],
+    "location": "Umbrella Antarctic Base",
+    "chunk": "S3-TIMELINE"
+  },
+  {
+    "id": "ecliptic-express",
+    "name": {
+      "en": "Ecliptic Express / Training Facility Incident",
+      "vi": "Sự Cố Ecliptic Express / Cơ Sở Huấn Luyện"
+    },
+    "date": "July 23, 1998",
+    "era": "umbrella-era",
+    "game": "RE0",
+    "description": {
+      "en": "Resurrected James Marcus attacks the Ecliptic Express. Rebecca Chambers teams with fugitive Billy Coen to survive. They destroy Marcus's leech-mutated form. Rebecca lets Billy escape, reports him dead. Occurs hours before the Mansion Incident.",
+      "vi": "James Marcus hồi sinh tấn công Ecliptic Express. Rebecca Chambers hợp tác với tù nhân trốn Billy Coen để sống sót. Họ tiêu diệt dạng đột biến đỉa Marcus. Rebecca để Billy trốn, báo anh đã chết. Xảy ra vài giờ trước Sự cố Dinh thự."
+    },
+    "characters": [
+      "rebecca-chambers",
+      "billy-coen",
+      "james-marcus"
+    ],
+    "location": "Ecliptic Express / Arklay Training Facility",
+    "chunk": "S4-SIDE",
+    "storyBeats": {
+      "en": [
+        "July 23, 1998 — hours before the Mansion Incident. S.T.A.R.S. Bravo Team dispatched to investigate Arklay Mountain killings. Helicopter crashes in the forest.",
+        "Rebecca Chambers (18, field medic, youngest Bravo member) finds the Ecliptic Express — an Umbrella executive train stopped in the forest. All passengers dead or zombified. Attacked by leeches controlled by a resurrected James Marcus.",
+        "On the train, Rebecca encounters Billy Coen — a former Marine sentenced to death for massacring 23 people in Africa. Billy claims innocence (framed by his CO covering up an illegal operation). They form an uneasy alliance.",
+        "James Marcus — assassinated by Spencer's order in 1978 (executed by young Wesker and Birkin) — has been resurrected by his T-Virus-enhanced leeches over 20 years. His consciousness transferred into a leech-colony body. Goal: revenge against Umbrella.",
+        "Rebecca and Billy fight through the derailed train and the abandoned Umbrella Training Facility (Marcus's former research center). They discover evidence of Marcus's original T-Virus research and Spencer's betrayal of his co-founders.",
+        "Marcus transforms into a massive leech-monster Queen form. Rebecca and Billy destroy him using industrial equipment and sunlight (leeches are photosensitive). Training Facility destroyed.",
+        "Rebecca lets Billy go free — files her report listing him as deceased. Billy disappears. Rebecca proceeds to Spencer Mansion, where she joins RE1's events.",
+        "Significance: Reveals the full founding triangle of Umbrella (Spencer–Marcus–Ashford) and establishes that Spencer eliminated co-founders to monopolize bioweapon research."
+      ],
+      "vi": [
+        "23/7/1998 — vài giờ trước Sự cố Dinh thự. Bravo Team S.T.A.R.S. được cử điều tra vụ giết người dãy núi Arklay. Trực thăng rơi trong rừng.",
+        "Rebecca Chambers (18 tuổi, y tá chiến trường, thành viên trẻ nhất Bravo) tìm thấy Ecliptic Express — tàu hỏa hạng sang Umbrella dừng trong rừng. Mọi hành khách chết hoặc zombie hóa. Bị đỉa do James Marcus hồi sinh điều khiển tấn công.",
+        "Trên tàu, Rebecca gặp Billy Coen — cựu lính thủy đánh bộ bị kết án tử hình vì thảm sát 23 người ở châu Phi. Billy kêu oan (bị sĩ quan chỉ huy đổ tội che giấu chiến dịch bất hợp pháp). Họ lập liên minh bất đắc dĩ.",
+        "James Marcus — bị ám sát theo lệnh Spencer 1978 (Wesker và Birkin trẻ thực hiện) — được đỉa T-Virus hồi sinh qua 20 năm. Ý thức chuyển vào thể đỉa tập hợp. Mục tiêu: trả thù Umbrella.",
+        "Rebecca và Billy chiến đấu qua tàu trật bánh và Cơ sở Huấn luyện Umbrella bỏ hoang (trung tâm nghiên cứu cũ Marcus). Phát hiện bằng chứng nghiên cứu T-Virus gốc Marcus và phản bội Spencer.",
+        "Marcus biến thành dạng đỉa quái vật Queen khổng lồ. Rebecca và Billy tiêu diệt bằng thiết bị công nghiệp và ánh nắng (đỉa nhạy sáng). Cơ sở Huấn luyện phá hủy.",
+        "Rebecca để Billy tự do — báo cáo ghi anh đã chết. Billy biến mất. Rebecca tiến đến Dinh thự Spencer, hội ngộ sự kiện RE1.",
+        "Ý nghĩa: Tiết lộ đầy đủ tam giác sáng lập Umbrella (Spencer–Marcus–Ashford) và xác lập Spencer loại bỏ đồng sáng lập để độc quyền nghiên cứu B.O.W."
+      ]
+    }
+  },
+  {
+    "id": "rockfort-antarctic",
+    "name": {
+      "en": "Rockfort Island / Antarctic Incident",
+      "vi": "Sự Cố Đảo Rockfort / Nam Cực"
+    },
+    "date": "December 1998",
+    "era": "umbrella-era",
+    "game": "Code Veronica",
+    "description": {
+      "en": "Claire Redfield is captured and imprisoned on Rockfort Island. Attack triggers outbreak. Claire escapes with Steve Burnside to Antarctic Base. Alexia Ashford awakens with T-Veronica powers. Steve is forcibly infected and dies. Chris kills Alexia. Wesker claims T-Veronica samples, bridging to his Uroboros project.",
+      "vi": "Claire Redfield bị bắt giam trên đảo Rockfort. Tấn công kích hoạt dịch bùng phát. Claire trốn cùng Steve Burnside đến căn cứ Nam Cực. Alexia Ashford tỉnh dậy với sức mạnh T-Veronica. Steve bị tiêm cưỡng bức và chết. Chris giết Alexia. Wesker chiếm mẫu T-Veronica, cầu nối dự án Uroboros."
+    },
+    "characters": [
+      "claire-redfield",
+      "chris-redfield",
+      "albert-wesker",
+      "steve-burnside",
+      "alexia-ashford",
+      "alfred-ashford"
+    ],
+    "location": "Rockfort Island / Umbrella Antarctic Base",
+    "chunk": "S4-SIDE",
+    "storyBeats": {
+      "en": [
+        "December 1998 — three months after Raccoon City. Claire Redfield infiltrates an Umbrella facility in Paris, is captured and imprisoned on Rockfort Island — an Umbrella prison and military compound in the South Pacific.",
+        "An attack on the island (orchestrated by Wesker's forces seeking T-Veronica data) triggers a T-Virus outbreak. Claire escapes and teams with Steve Burnside — a teenage prisoner whose father was an executed Umbrella employee.",
+        "Claire and Steve navigate through prison, military complex, and hidden labs. Alfred Ashford (Alexia's twin brother) runs the facility while suffering dissociative identity disorder — impersonating his absent sister. Alfred activates self-destruct and flees with Claire and Steve to Umbrella's Antarctic Base.",
+        "At the Antarctic Base, Alexia Ashford awakens from 15-year cryogenic incubation with full T-Veronica powers — flammable blood, insect swarm generation, hive-mind control.",
+        "Albert Wesker infiltrates both locations seeking T-Veronica research. He has superhuman abilities from the prototype virus. Wesker kills Alfred Ashford.",
+        "Alexia forcibly injects Steve Burnside with T-Veronica. Without 15-year incubation, Steve mutates uncontrollably into a massive axe-wielding monster. He attacks Claire but regains enough consciousness to stop himself, confessing his love before dying.",
+        "Chris Redfield arrives, alerted by Claire's distress message. Chris fights and destroys Alexia in her fully mutated T-Veronica form using a linear launcher.",
+        "Wesker claims Steve's body (containing T-Veronica samples) and escapes. Chris and Claire reunite and evacuate as the Antarctic base self-destructs.",
+        "Aftermath: Wesker possesses T-Veronica data, feeding his Uroboros project. Ashford family line extinguished. Claire transitions to humanitarian work with TerraSave. Steve's death is the franchise's first truly tragic personal loss for a protagonist."
+      ],
+      "vi": [
+        "Tháng 12/1998 — ba tháng sau Raccoon City. Claire Redfield xâm nhập cơ sở Umbrella ở Paris, bị bắt và giam trên đảo Rockfort — nhà tù và cơ sở quân sự Umbrella ở Nam Thái Bình Dương.",
+        "Tấn công đảo (do lực lượng Wesker tổ chức tìm dữ liệu T-Veronica) kích hoạt dịch T-Virus. Claire trốn cùng Steve Burnside — thiếu niên tù nhân có cha là nhân viên Umbrella bị xử tử.",
+        "Claire và Steve đi qua nhà tù, khu quân sự, lab ẩn. Alfred Ashford (anh em sinh đôi Alexia) điều hành cơ sở với rối loạn phân ly — giả dạng Alexia. Alfred kích hoạt tự hủy, chạy cùng Claire và Steve đến Căn cứ Nam Cực Umbrella.",
+        "Tại Căn cứ Nam Cực, Alexia Ashford tỉnh dậy từ 15 năm ủ đông với toàn bộ sức mạnh T-Veronica — máu dễ cháy, bầy côn trùng, kiểm soát tâm trí bầy đàn.",
+        "Albert Wesker xâm nhập cả hai địa điểm tìm nghiên cứu T-Veronica. Hắn có năng lực siêu nhân từ virus nguyên mẫu. Wesker giết Alfred Ashford.",
+        "Alexia cưỡng ép tiêm T-Veronica vào Steve. Không qua 15 năm ủ bệnh, Steve đột biến mất kiểm soát thành quái vật rìu khổng lồ. Anh tấn công Claire nhưng lấy lại ý thức, thú nhận tình yêu trước khi chết.",
+        "Chris Redfield đến, được báo bởi tin nhắn Claire. Chris chiến đấu và tiêu diệt Alexia đột biến hoàn toàn bằng linear launcher.",
+        "Wesker chiếm xác Steve (chứa mẫu T-Veronica) và thoát. Chris và Claire tái hợp, sơ tán khi căn cứ tự hủy.",
+        "Hậu quả: Wesker có dữ liệu T-Veronica cho dự án Uroboros. Gia tộc Ashford bị dập tắt. Claire chuyển sang nhân đạo với TerraSave. Cái chết Steve là mất mát cá nhân bi kịch đầu tiên franchise."
+      ]
+    }
+  },
+  {
+    "id": "umbrella-bankrupt",
+    "name": {
+      "en": "Umbrella Corporation Bankruptcy",
+      "vi": "Umbrella Corporation Phá Sản"
+    },
+    "date": "2003",
+    "era": "umbrella-era",
+    "game": "RE4 (backstory)",
+    "description": {
+      "en": "Following global investigations triggered by Raccoon City, Umbrella is found guilty and files for bankruptcy. Scientists, data, and samples scatter into the black market. Former staff absorbed by Tricell, The Connections, and other entities. The corporation's death democratizes bioterrorism.",
+      "vi": "Sau điều tra toàn cầu do Raccoon City, Umbrella bị tuyên có tội và nộp đơn phá sản. Nhà khoa học, dữ liệu, mẫu vật phân tán vào chợ đen. Nhân viên cũ bị hấp thụ bởi Tricell, The Connections. Cái chết tập đoàn dân chủ hóa khủng bố sinh học."
+    },
+    "characters": [],
+    "location": "Global",
+    "chunk": "S3-TIMELINE"
+  },
+  {
+    "id": "spencer-estate-confrontation",
+    "name": {
+      "en": "Spencer Estate Confrontation",
+      "vi": "Đối Đầu Tại Dinh Thự Spencer"
+    },
+    "date": "2006",
+    "era": "post-umbrella",
+    "game": "RE5 (backstory)",
+    "description": {
+      "en": "Chris and Jill track Spencer to his European estate. Wesker arrived first, killed Spencer after learning about the Wesker Children project. In the fight, Jill tackles Wesker through a cliff-side window. Both fall; Jill is captured and held in cryogenic stasis for three years as Wesker's antibody source and P30 mind-control weapon.",
+      "vi": "Chris và Jill truy tìm Spencer đến dinh thự Châu Âu. Wesker đến trước, giết Spencer sau khi biết dự án Wesker Children. Trong trận chiến, Jill lao Wesker qua cửa sổ vách đá. Cả hai rơi; Jill bị bắt giam đông lạnh ba năm làm nguồn kháng thể và vũ khí kiểm soát tâm trí P30."
+    },
+    "characters": [
+      "chris-redfield",
+      "jill-valentine",
+      "albert-wesker",
+      "oswell-spencer"
+    ],
+    "location": "Spencer Estate, Europe",
+    "chunk": "S3-TIMELINE"
+  },
+  {
+    "id": "c-virus-global-attacks",
+    "name": {
+      "en": "C-Virus Global Bioterror Attacks",
+      "vi": "Tấn Công Khủng Bố Sinh Học C-Virus Toàn Cầu"
+    },
+    "date": "2012–2013",
+    "era": "global-crisis",
+    "game": "RE6",
+    "description": {
+      "en": "Simultaneous C-Virus attacks hit Tall Oaks (USA), Lanshiang (China), and eastern Europe. Leon investigates Tall Oaks; Chris leads BSAA in Lanshiang; Jake Muller (Wesker's son, carries C-Virus antibodies) is paired with Sherry Birkin for vaccine development. Carla Radames (Ada Wong clone) engineered the virus under Derek Simmons. Demonstrates bioterrorism has become systemic in the post-Umbrella world.",
+      "vi": "Tấn công C-Virus đồng thời tại Tall Oaks (Mỹ), Lanshiang (Trung Quốc), và Đông Âu. Leon điều tra Tall Oaks; Chris dẫn BSAA tại Lanshiang; Jake Muller (con trai Wesker, mang kháng thể C-Virus) ghép cặp Sherry Birkin phát triển vắc-xin. Carla Radames (bản sao Ada Wong) thiết kế virus dưới Derek Simmons. Chứng minh khủng bố sinh học đã mang tính hệ thống hậu Umbrella."
+    },
+    "characters": [
+      "leon-kennedy",
+      "chris-redfield",
+      "sherry-birkin",
+      "ada-wong",
+      "jake-muller",
+      "carla-radames",
+      "piers-nivans",
+      "helena-harper"
+    ],
+    "location": "Tall Oaks (USA), Lanshiang (China), Eastern Europe",
+    "chunk": "S4-SIDE",
+    "storyBeats": {
+      "en": [
+        "June 2013 — C-Virus attack hits Tall Oaks, USA. The US President, about to publicly reveal the truth about Raccoon City, is infected and turns. Leon S. Kennedy shoots the zombified President — his own boss. Leon and Secret Service agent Helena Harper pursue Derek Simmons, National Security Advisor who orchestrated the attack.",
+        "In Lanshiang, China, BSAA captain Chris Redfield leads counter-bioterror operations against J'avo (C-Virus adaptive mutants). Chris suffers PTSD and alcohol-induced amnesia after losing his entire squad. Partner Piers Nivans helps him recover and fight.",
+        "In eastern Europe, Jake Muller — mercenary and biological son of Albert Wesker (unknown to him) — is paired with DSO agent Sherry Birkin. Jake's blood contains natural C-Virus antibodies, essential for a global vaccine. They are pursued relentlessly by Ustanak, a Plaga-based B.O.W.",
+        "Three campaigns converge in Lanshiang. Carla Radames — a scientist forcibly transformed into a physical Ada Wong clone by Simmons (who was obsessed with Ada) — is revealed as C-Virus creator. Carla betrayed Simmons, orchestrating global attacks as revenge for destroying her identity.",
+        "Real Ada Wong operates independently, destroying Carla's submarine lab and C-Virus production facility. Leon kills Simmons (who mutates through multiple C-Virus forms). Chris and Piers destroy Carla's final weapon; Piers sacrifices himself by injecting C-Virus to save Chris — ejects Chris from sinking facility and dies.",
+        "Jake discovers he is Wesker's son. He and Sherry defeat Ustanak. Jake provides blood for a vaccine stopping global C-Virus spread. He refuses payment, taking only $50 — symbolically rejecting his father's legacy.",
+        "Aftermath: C-Virus crisis proves bioterrorism is systemic and democratized post-Umbrella. Chris remains with BSAA. Leon continues DSO. Jake disappears. The franchise's darkest statement: destroying Umbrella and killing Wesker didn't end bioterrorism — it scattered the knowledge everywhere."
+      ],
+      "vi": [
+        "Tháng 6/2013 — tấn công C-Virus tại Tall Oaks, Mỹ. Tổng thống Mỹ sắp công khai sự thật Raccoon City, bị nhiễm và biến đổi. Leon S. Kennedy bắn Tổng thống zombie hóa — chính sếp mình. Leon và đặc vụ Helena Harper truy đuổi Derek Simmons, Cố vấn An ninh Quốc gia dàn dựng vụ tấn công.",
+        "Tại Lanshiang, Trung Quốc, đội trưởng BSAA Chris Redfield dẫn đầu chống J'avo (đột biến thích ứng C-Virus). Chris chịu PTSD và mất trí nhớ do rượu sau mất toàn bộ đội. Đồng đội Piers Nivans giúp phục hồi và chiến đấu.",
+        "Tại Đông Âu, Jake Muller — lính đánh thuê, con trai ruột Albert Wesker (anh không biết) — ghép cặp đặc vụ DSO Sherry Birkin. Máu Jake chứa kháng thể C-Virus tự nhiên, thiết yếu cho vắc-xin toàn cầu. Bị Ustanak — B.O.W. dựa trên Plaga — truy đuổi không ngừng.",
+        "Ba chiến dịch hội tụ Lanshiang. Carla Radames — nhà khoa học bị Simmons (ám ảnh Ada) cưỡng ép biến thành bản sao Ada Wong — bị tiết lộ là người tạo C-Virus. Carla phản bội Simmons, dàn dựng tấn công toàn cầu trả thù.",
+        "Ada Wong thật hoạt động độc lập, phá hủy lab tàu ngầm Carla và cơ sở sản xuất C-Virus. Leon giết Simmons (đột biến qua nhiều dạng C-Virus). Chris và Piers phá vũ khí cuối Carla; Piers hy sinh tự tiêm C-Virus cứu Chris — đẩy Chris ra khỏi cơ sở đang chìm và chết.",
+        "Jake phát hiện là con trai Wesker. Anh và Sherry đánh bại Ustanak. Jake cho máu vắc-xin ngăn C-Virus toàn cầu. Từ chối tiền, chỉ lấy $50 — biểu tượng từ chối di sản cha.",
+        "Hậu quả: Khủng hoảng C-Virus chứng minh khủng bố sinh học mang tính hệ thống hậu Umbrella. Chris ở lại BSAA. Leon tiếp tục DSO. Jake biến mất. Tuyên bố đen tối nhất franchise: phá hủy Umbrella và giết Wesker không ngăn khủng bố sinh học — phân tán tri thức khắp nơi."
+      ]
+    }
+  },
+  {
+    "id": "eveline-escapes-baker-infected",
+    "name": {
+      "en": "Eveline Escapes; Baker Family Infected",
+      "vi": "Eveline Thoát; Gia Đình Baker Bị Nhiễm"
+    },
+    "date": "2014",
+    "era": "winters-saga",
+    "game": "RE7 (backstory)",
+    "description": {
+      "en": "The freighter Annabelle (operated by The Connections, carrying E-001 'Eveline' escorted by Mia Winters) runs aground near Dulvey, Louisiana. Eveline escapes, reaches the Baker plantation, and infects Jack, Marguerite, then Lucas with the Mold. For three years, the Bakers kidnap and kill under Eveline's hive-mind control. Direct cause of RE7.",
+      "vi": "Tàu Annabelle (do The Connections vận hành, chở E-001 'Eveline' được Mia Winters hộ tống) mắc cạn gần Dulvey, Louisiana. Eveline thoát, đến trang trại Baker, lây nhiễm Mold cho Jack, Marguerite, rồi Lucas. Suốt ba năm, gia đình Baker bắt cóc và giết dưới kiểm soát tâm trí bầy đàn Eveline. Nguyên nhân trực tiếp RE7."
+    },
+    "characters": [
+      "eveline",
+      "mia-winters",
+      "jack-baker"
+    ],
+    "location": "Dulvey, Louisiana",
+    "chunk": "S3-TIMELINE"
+  },
+  {
+    "id": "shadows-of-rose",
+    "name": {
+      "en": "Shadows of Rose",
+      "vi": "Shadows of Rose"
+    },
+    "date": "2037",
+    "era": "new-generation",
+    "game": "RE Village DLC",
+    "description": {
+      "en": "Sixteen years after Ethan's sacrifice, teenage Rose Winters (BSAA-trained) enters a regenerated Megamycete's consciousness-space to purge her inherited Mold powers. She confronts and defeats Miranda's lingering consciousness. Rose chooses to suppress her powers and live normally. At Ethan's cemetery, Leon S. Kennedy arrives as her protective detail. The Winters saga closes.",
+      "vi": "Mười sáu năm sau sự hy sinh Ethan, Rose Winters thiếu niên (được BSAA huấn luyện) bước vào không gian ý thức Megamycete tái sinh để thanh lọc năng lực Mold di truyền. Cô đối đầu và đánh bại ý thức tồn dư Miranda. Rose chọn ức chế năng lực và sống bình thường. Tại nghĩa trang Ethan, Leon S. Kennedy đến với tư cách đội bảo vệ. Winters-saga khép lại."
+    },
+    "characters": [
+      "rose-winters",
+      "leon-kennedy",
+      "mother-miranda"
+    ],
+    "location": "Megamycete consciousness-space / Cemetery",
+    "chunk": "S3-TIMELINE"
+  },
+  {
+    "id": "queen-zenobia",
+    "name": {
+      "en": "Queen Zenobia / FBC Conspiracy",
+      "vi": "Queen Zenobia / Âm Mưu FBC"
+    },
+    "date": "2005",
+    "era": "post-umbrella",
+    "game": "Revelations",
+    "description": {
+      "en": "Jill Valentine and Parker Luciani investigate the abandoned cruise ship Queen Zenobia, infested with T-Abyss virus mutants created by bioterrorist group Veltro. The investigation exposes FBC director Morgan Lansdale's conspiracy — he orchestrated the 2004 Terragrigia Panic and is manipulating events for power. Chris and Jill reunite and expose Lansdale.",
+      "vi": "Jill Valentine và Parker Luciani điều tra tàu du lịch bỏ hoang Queen Zenobia, nhiễm đột biến T-Abyss do nhóm khủng bố Veltro tạo. Điều tra phơi bày âm mưu giám đốc FBC Morgan Lansdale — ông ta dàn dựng Terragrigia Panic 2004 và thao túng sự kiện. Chris và Jill tái hợp và phơi bày Lansdale."
+    },
+    "characters": [
+      "jill-valentine",
+      "chris-redfield",
+      "parker-luciani"
+    ],
+    "location": "Queen Zenobia (Mediterranean Sea)",
+    "chunk": "S4-SIDE"
+  },
+  {
+    "id": "sein-island",
+    "name": {
+      "en": "Sein Island / Alex Wesker's Experiment",
+      "vi": "Đảo Sein / Thí Nghiệm Alex Wesker"
+    },
+    "date": "2011",
+    "era": "post-umbrella",
+    "game": "Revelations 2",
+    "description": {
+      "en": "Claire Redfield and Moira Burton (Barry's daughter) are abducted and imprisoned on Sein Island by Alex Wesker — a female product of Spencer's Wesker Children project. Alex conducts consciousness-transfer experiments using a fear-based virus. Claire and Barry Burton destroy Alex's mutated form. Post-credits: Alex's consciousness persists within orphan girl Natalia Korda.",
+      "vi": "Claire Redfield và Moira Burton (con gái Barry) bị bắt cóc và giam trên đảo Sein bởi Alex Wesker — sản phẩm nữ từ dự án Wesker Children của Spencer. Alex thí nghiệm chuyển giao ý thức bằng virus dựa trên nỗi sợ. Claire và Barry Burton tiêu diệt dạng đột biến Alex. Post-credits: ý thức Alex tồn tại trong bé gái mồ côi Natalia Korda."
+    },
+    "characters": [
+      "claire-redfield",
+      "barry-burton",
+      "alex-wesker",
+      "moira-burton"
+    ],
+    "location": "Sein Island",
+    "chunk": "S4-SIDE"
+  },
+  {
+    "id": "re-requiem",
+    "name": {
+      "en": "Elpis / Return to Raccoon City",
+      "vi": "Elpis / Trở Lại Raccoon City"
+    },
+    "date": "October 2028",
+    "era": "new-generation",
+    "game": "RE Requiem",
+    "description": {
+      "en": "FBI analyst Grace Ashcroft (adopted daughter of Alyssa Ashcroft) and DSO agent Leon S. Kennedy investigate late-onset T-Virus infections killing Raccoon City survivors 30 years later. They are led to ex-Umbrella scientist Victor Gideon and Connections agent Zeno, who seek the Elpis project — Spencer's ultimate creation locked beneath the Raccoon City ruins. Grace discovers Elpis is a universal antiviral, not a weapon. In the canonical 'Hope' ending, Elpis cures T-Virus infections; Chris Redfield dispatches BSAA rescue. Post-credits hint at a new threat targeting BSAA.",
+      "vi": "Nhà phân tích FBI Grace Ashcroft (con nuôi Alyssa Ashcroft) và đặc vụ DSO Leon S. Kennedy điều tra nhiễm T-Virus khởi phát muộn giết người sống sót Raccoon City sau 30 năm. Họ bị dẫn đến nhà khoa học cựu Umbrella Victor Gideon và đặc vụ Connections Zeno, tìm kiếm dự án Elpis — sáng tạo tối thượng Spencer khóa bên dưới tàn tích Raccoon City. Grace phát hiện Elpis là kháng virus phổ quát, không phải vũ khí. Trong ending canonical 'Hope,' Elpis chữa nhiễm T-Virus; Chris Redfield phái BSAA giải cứu. Post-credits gợi ý mối đe dọa mới nhắm BSAA."
+    },
+    "storyBeats": {
+      "en": [
+        "October 2028 — 30 years after Raccoon City's destruction. FBI analyst Grace Ashcroft is assigned to investigate mysterious deaths of Raccoon City survivors from late-onset T-Virus reactivation. Grace is the adopted daughter of Alyssa Ashcroft (RE Outbreak protagonist), murdered at the abandoned Wrenwood Hotel eight years prior.",
+        "At the Wrenwood Hotel, Grace finds evidence of years-long surveillance on her and recovers her mother's data disk before being abducted by ex-Umbrella scientist Victor Gideon. DSO agents Leon Kennedy and Sherry Birkin — also showing symptoms — arrive too late. Sherry tracks Gideon to Rhodes Hill Chronic Care Center.",
+        "At Rhodes Hill, the entire staff and patients are T-Virus zombified. Gideon locks down the building, separating Leon and Grace. Grace frees Emily, a young blind captive. Both discover Gideon's obsession: the 'Elpis' project — allegedly a T-Virus consciousness transfer method, with Grace as the key.",
+        "Emily is mortally wounded during escape, her T-Virus infection mutates her into a monster. Leon subdues her. A distraught Grace leaves with Gideon and his benefactor Zeno — a Connections representative resembling Albert Wesker.",
+        "Zeno shuts down DSO's investigation using government connections. Leon and Sherry go rogue. Leon follows Grace to the ruins of Raccoon City. Gideon falls into a ravine (apparently killed). Zeno takes Grace to ARK — a secret Umbrella facility beneath the Raccoon City Orphanage, now controlled by The Connections.",
+        "Zeno reveals Spencer created Elpis as Umbrella's ultimate weapon, locked behind a password only Grace knows. Leon rescues Grace; they're separated as Leon's infection worsens. Grace views her mother's disk: Alyssa's interviews with Spencer, who expresses regret for creating T-Virus and reveals he adopted infant Grace. The password is 'Hope.'",
+        "Hope ending (likely canonical): Grace enters the correct password — Elpis is not a weapon but a universal antiviral nullifying all viruses. Zeno injects Elpis, neutralizing his viral enhancements. Grace cures Leon. Gideon returns, kills Zeno, mutates. Leon kills mutated Gideon. Chris Redfield's BSAA squad rescues Leon and Grace.",
+        "Post-credits: Grace adopts Emily (cured by Elpis, eyesight restored). Sherry is cured. In ARK's wreckage, two unknown soldiers report neutralizing BSAA forces and retrieving their 'objective' — an ominous setup for the franchise's next chapter."
+      ],
+      "vi": [
+        "Tháng 10/2028 — 30 năm sau hủy diệt Raccoon City. Nhà phân tích FBI Grace Ashcroft điều tra cái chết bí ẩn người sống sót Raccoon City do T-Virus khởi phát muộn tái hoạt. Grace là con nuôi Alyssa Ashcroft (nhân vật chính RE Outbreak), bị sát hại tại Wrenwood Hotel bỏ hoang tám năm trước.",
+        "Tại Wrenwood Hotel, Grace tìm bằng chứng bị theo dõi nhiều năm và thu đĩa dữ liệu mẹ trước khi bị nhà khoa học cựu Umbrella Victor Gideon bắt cóc. Đặc vụ DSO Leon Kennedy và Sherry Birkin — cũng xuất hiện triệu chứng — đến muộn. Sherry truy Gideon đến Trung tâm Rhodes Hill.",
+        "Tại Rhodes Hill, toàn bộ nhân viên và bệnh nhân bị T-Virus zombie hóa. Gideon phong tỏa, chia cắt Leon và Grace. Grace giải phóng Emily, bé gái mù bị giam. Cả hai phát hiện ám ảnh Gideon: dự án 'Elpis' — phương pháp chuyển giao ý thức T-Virus, với Grace là chìa khóa.",
+        "Emily bị thương chí mạng khi thoát, T-Virus đột biến cô thành quái vật. Leon khống chế. Grace suy sụp rời cùng Gideon và người bảo trợ Zeno — đại diện Connections ngoại hình giống Albert Wesker.",
+        "Zeno dùng quan hệ chính phủ đóng điều tra DSO. Leon và Sherry hoạt động ngoài vòng luật. Leon theo Grace đến tàn tích Raccoon City. Gideon rơi khe núi (dường như chết). Zeno đưa Grace đến ARK — cơ sở Umbrella bí mật dưới Viện Mồ Côi Raccoon City, The Connections kiểm soát.",
+        "Zeno tiết lộ Spencer tạo Elpis như vũ khí tối thượng, khóa sau mật khẩu chỉ Grace biết. Leon giải cứu Grace; bị chia cắt khi Leon xấu đi. Grace xem đĩa mẹ: phỏng vấn Alyssa với Spencer hối hận tạo T-Virus, tiết lộ nhận nuôi Grace. Mật khẩu là 'Hope.'",
+        "Ending Hy vọng (có thể canonical): Grace nhập đúng — Elpis không phải vũ khí mà kháng virus phổ quát vô hiệu mọi virus. Zeno tự tiêm Elpis, trung hòa nâng cấp virus. Grace chữa Leon. Gideon quay lại, giết Zeno, đột biến. Leon giết Gideon. BSAA Chris Redfield giải cứu.",
+        "Post-credits: Grace nhận nuôi Emily (Elpis chữa, phục hồi thị lực). Sherry được chữa. Trong đổ nát ARK, hai binh sĩ lạ báo đã vô hiệu BSAA và sẽ thu hồi 'mục tiêu' — setup cho chương tiếp theo franchise."
+      ]
+    },
+    "characters": [
+      "leon-kennedy",
+      "grace-ashcroft",
+      "sherry-birkin",
+      "victor-gideon",
+      "zeno",
+      "chris-redfield",
+      "emily"
+    ],
+    "location": "Wrenwood Hotel, Rhodes Hill Care Center, Raccoon City Ruins (ARK facility)",
+    "chunk": "S4-REQUIEM"
+  }
+]

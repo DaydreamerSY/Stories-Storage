@@ -1,0 +1,57 @@
+{
+  "app": {
+    "title": "Story Wiki",
+    "subtitle": "Phân Tích Cốt Truyện Tương Tác",
+    "search": "Tìm nhân vật, sự kiện, địa điểm...",
+    "loading": "Đang tải dữ liệu..."
+  },
+  "nav": {
+    "graph": "Bản Đồ Quan Hệ",
+    "timeline": "Dòng Thời Gian",
+    "story": "Cốt Truyện",
+    "characters": "Nhân Vật",
+    "events": "Sự Kiện",
+    "locations": "Địa Điểm"
+  },
+  "graph": {
+    "title": "Bản Đồ Quan Hệ Nhân Vật",
+    "zoomIn": "Phóng To",
+    "zoomOut": "Thu Nhỏ",
+    "fitView": "Vừa Khung",
+    "filterByEra": "Lọc Theo Thời Kỳ",
+    "allEras": "Tất Cả",
+    "showRelationships": "Hiện Quan Hệ"
+  },
+  "panel": {
+    "biography": "Tiểu Sử",
+    "stats": "Thông Tin",
+    "appearances": "Xuất Hiện Trong",
+    "relationships": "Các Mối Quan Hệ",
+    "firstAppearance": "Lần Đầu Xuất Hiện",
+    "affiliation": "Tổ Chức",
+    "status": "Tình Trạng",
+    "keyTraits": "Đặc Điểm Nổi Bật",
+    "close": "Đóng"
+  },
+  "filters": {
+    "all": "Tất Cả",
+    "heroes": "Anh Hùng",
+    "villains": "Phản Diện",
+    "neutral": "Trung Lập",
+    "protagonist": "Nhân Vật Chính",
+    "antagonist": "Phản Diện",
+    "supporting": "Nhân Vật Phụ",
+    "antiHero": "Phản Anh Hùng"
+  },
+  "relationship": {
+    "family": "Gia Đình",
+    "ally": "Đồng Minh",
+    "enemy": "Kẻ Thù",
+    "romantic": "Tình Cảm",
+    "professional": "Công Việc"
+  },
+  "language": {
+    "en": "English",
+    "vi": "Tiếng Việt"
+  }
+}

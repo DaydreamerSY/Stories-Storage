@@ -1,0 +1,452 @@
+{
+  "id": "resident-evil",
+  "title": {
+    "en": "Resident Evil - Complete Story",
+    "vi": "Resident Evil - Toàn Bộ Cốt Truyện"
+  },
+  "description": {
+    "en": "The complete story spanning from 1919 to 2026, covering bioweapon conspiracies, corporate corruption, and humanity's fight for survival.",
+    "vi": "Toàn bộ câu chuyện trải dài từ 1919 đến 2026, bao gồm âm mưu vũ khí sinh học, tham nhũng tập đoàn, và cuộc chiến sinh tồn của nhân loại."
+  },
+  "coverImage": "",
+  "tags": [
+    "horror",
+    "survival",
+    "bioweapon",
+    "action"
+  ],
+  "progenitorChain": {
+    "en": "Every bioweapon in the franchise traces to a single origin: a natural virus found in a West African flower, discovered by Oswell Spencer in 1966. Spencer weaponized it as the Progenitor Virus → T-Virus. The chain flows: T-Virus → G-Virus → T-Veronica → Las Plagas (parallel evolution) → Uroboros → C-Virus → The Mold → Elanthropus. Each era's threat is, at root, a mutation or derivative of one man's original ambition. This single thread connects all four eras and gives the franchise its thematic coherence: the consequences of one act of hubris, unfolding across a century.",
+    "vi": "Mọi B.O.W. trong franchise đều bắt nguồn từ một điểm duy nhất: một loại virus tự nhiên tìm thấy trong một loài hoa ở Tây Phi, được Oswell Spencer phát hiện năm 1966. Spencer vũ khí hóa nó thành Progenitor Virus → T-Virus. Chuỗi lan rộng: T-Virus → G-Virus → T-Veronica → Las Plagas (tiến hóa song song) → Uroboros → C-Virus → Mold → Elanthropus. Mối đe dọa của mỗi era, về bản chất, là một đột biến hoặc dẫn xuất từ tham vọng ban đầu của một người. Sợi chỉ duy nhất này kết nối cả bốn era và tạo ra sự mạch lạc thematic của franchise: hậu quả của một hành động ngạo mạn, trải dài qua một thế kỷ."
+  },
+  "lore": {
+    "viruses": [
+      {
+        "id": "progenitor-virus",
+        "name": {
+          "en": "Progenitor Virus",
+          "vi": "Progenitor Virus"
+        },
+        "origin": {
+          "en": "Natural retrovirus from Stairway of the Sun flower, West Africa (discovered 1966)",
+          "vi": "Retrovirus tự nhiên từ hoa Stairway of the Sun, Tây Phi (phát hiện 1966)"
+        },
+        "creators": [
+          "oswell-spencer",
+          "edward-ashford",
+          "james-marcus"
+        ],
+        "era": "umbrella-era",
+        "description": {
+          "en": "The ancestral bioweapon — a natural retrovirus found in the Stairway of the Sun flower (Sonnentreppe) in West Africa. Discovered jointly by Oswell Spencer, Edward Ashford, and James Marcus circa 1966. Progenitor does not weaponize effectively on its own: mortality rate is near 100%, with only rare hosts surviving to gain enhanced regeneration and physical ability. Spencer founded Umbrella Corporation specifically to research and weaponize Progenitor derivatives. Every bioweapon in the franchise — T-Virus, G-Virus, Uroboros, and even the Mold (via Miranda's parallel research) — descends from Progenitor or its source flower. The virus is the single thread connecting all four eras.",
+          "vi": "Vũ khí sinh học tổ tiên — một retrovirus tự nhiên tìm thấy trong loài hoa Stairway of the Sun (Sonnentreppe) ở Tây Phi. Được phát hiện chung bởi Oswell Spencer, Edward Ashford, và James Marcus khoảng năm 1966. Progenitor Virus không thể vũ khí hóa hiệu quả một mình: tỷ lệ tử vong gần 100%, chỉ những vật chủ hiếm hoi mới sống sót và đạt được khả năng tái sinh cùng thể chất vượt trội. Spencer sáng lập Umbrella Corporation chỉ để nghiên cứu và vũ khí hóa các dẫn xuất Progenitor. Mọi B.O.W. trong franchise — T-Virus, G-Virus, Uroboros, và thậm chí Mold (qua nghiên cứu song song của Miranda) — đều bắt nguồn từ Progenitor hoặc loài hoa nguồn gốc. Virus này là sợi chỉ duy nhất kết nối cả bốn kỷ nguyên."
+        },
+        "effects": {
+          "en": "Near-100% mortality. Rare survivors gain enhanced regeneration and physical ability.",
+          "vi": "Tỷ lệ tử vong gần 100%. Vật chủ hiếm hoi sống sót đạt tái sinh và thể chất vượt trội."
+        },
+        "derivatives": [
+          "t-virus",
+          "g-virus",
+          "t-veronica",
+          "uroboros"
+        ]
+      },
+      {
+        "id": "t-virus",
+        "name": {
+          "en": "T-Virus (Tyrant Virus)",
+          "vi": "T-Virus (Tyrant Virus)"
+        },
+        "origin": {
+          "en": "Derived from Progenitor Virus using leech DNA by James Marcus (1978)",
+          "vi": "Dẫn xuất từ Progenitor Virus sử dụng DNA đỉa bởi James Marcus (1978)"
+        },
+        "creators": [
+          "james-marcus"
+        ],
+        "era": "umbrella-era",
+        "description": {
+          "en": "Umbrella's first mass-producible bioweapon. T-Virus kills the host's higher brain functions and reanimates the body as a zombie — undead, pain-immune, cannibalistic. Transmission: bodily fluids, water contamination, airborne in concentrated form. Spawns B.O.W. variants: Cerberus (dogs), Hunters (reptile-human hybrids), Lickers (advanced zombie mutation), Plant 42, Neptune (shark). The apex product is the Tyrant line — T-002 through T-103 (Mr. X). T-Virus caused the Raccoon City outbreak (1998): 100,000+ dead, city destroyed by US nuclear strike.",
+          "vi": "B.O.W. sản xuất hàng loạt đầu tiên của Umbrella. T-Virus tiêu diệt các chức năng não cao cấp của vật chủ và hồi sinh cơ thể thành zombie — xác sống, miễn đau, ăn thịt người. Đường lây: dịch cơ thể, nhiễm nguồn nước, lây qua không khí ở nồng độ cao. Tạo biến thể B.O.W.: Cerberus (chó), Hunters (lai bò sát-người), Lickers (đột biến zombie nâng cao), Plant 42, Neptune (cá mập). Sản phẩm đỉnh cao là dòng Tyrant — T-002 đến T-103 (Mr. X). T-Virus gây dịch bệnh Raccoon City (1998): hơn 100.000 chết, thành phố bị tên lửa hạt nhân Mỹ phá hủy."
+        },
+        "effects": {
+          "en": "Kills higher brain functions, reanimates body as zombie. Creates various B.O.W. mutations.",
+          "vi": "Tiêu diệt chức năng não cao cấp, hồi sinh cơ thể thành zombie. Tạo các đột biến B.O.W. đa dạng."
+        },
+        "derivatives": [
+          "g-virus"
+        ]
+      },
+      {
+        "id": "g-virus",
+        "name": {
+          "en": "G-Virus (Golgotha Virus)",
+          "vi": "G-Virus (Golgotha Virus)"
+        },
+        "origin": {
+          "en": "Created by William Birkin at Umbrella NEST lab, Raccoon City (~1988-1998)",
+          "vi": "Được tạo bởi William Birkin tại lab NEST Umbrella, Raccoon City (~1988-1998)"
+        },
+        "creators": [
+          "william-birkin"
+        ],
+        "era": "umbrella-era",
+        "description": {
+          "en": "An evolution-focused mutation of T-Virus research. G-Virus does not create zombies but triggers continuous, uncontrolled mutation — granting massive regeneration and progressive transformation through five G-stages. Hosts retain some intelligence initially but lose it as mutation progresses. G-Virus drives reproductive instinct: hosts seek genetically compatible targets to implant G-embryos. Birkin injected himself when mortally wounded (1998); his rampage spread T-Virus through sewers, directly causing the Raccoon City outbreak. He implanted his own daughter Sherry with a G-embryo (unconscious instinct). Claire synthesized an antibody, leaving Sherry with permanent G-Virus antibodies.",
+          "vi": "Một đột biến tập trung vào tiến hóa từ nghiên cứu T-Virus. G-Virus không tạo zombie mà kích hoạt đột biến liên tục, không kiểm soát — mang lại tái sinh cực mạnh và biến đổi tiến triển qua năm giai đoạn G. Vật chủ giữ được trí tuệ ban đầu nhưng mất dần khi đột biến tiến triển. G-Virus thúc đẩy bản năng sinh sản: vật chủ tìm mục tiêu tương thích gen để cấy phôi G. Birkin tự tiêm khi bị thương chí mạng (1998); cuộc tàn sát lây lan T-Virus qua cống rãnh, trực tiếp gây dịch Raccoon City. Ông cấy phôi G vào chính con gái Sherry (bản năng vô thức). Claire tổng hợp kháng thể, để lại cho Sherry kháng thể G-Virus vĩnh viễn."
+        },
+        "effects": {
+          "en": "Continuous uncontrolled mutation through 5 stages. Massive regeneration. Reproductive G-embryo implantation instinct.",
+          "vi": "Đột biến liên tục không kiểm soát qua 5 giai đoạn. Tái sinh cực mạnh. Bản năng cấy phôi G-Virus sinh sản."
+        },
+        "derivatives": []
+      },
+      {
+        "id": "t-veronica",
+        "name": {
+          "en": "T-Veronica Virus",
+          "vi": "T-Veronica Virus"
+        },
+        "origin": {
+          "en": "Created by Alexia Ashford at Umbrella Antarctic facility (1983)",
+          "vi": "Được tạo bởi Alexia Ashford tại cơ sở Nam Cực Umbrella (1983)"
+        },
+        "creators": [
+          "alexia-ashford"
+        ],
+        "era": "umbrella-era",
+        "description": {
+          "en": "Combines Progenitor Virus with queen ant DNA and an ancient plant virus. Grants insect-like bio-control: flammable blood, insect swarm generation, hive-mind command over infected hosts. Requires 15-year cryogenic incubation to bond properly — without it, causes uncontrolled mutation (Steve Burnside). Represents the Ashford family's aristocratic obsession with genetic superiority, prefiguring Wesker's eugenics ideology. Wesker sought T-Veronica research for his own projects after Code Veronica.",
+          "vi": "Kết hợp Progenitor Virus với DNA kiến chúa và virus thực vật cổ đại. Cho phép kiểm soát sinh học kiểu côn trùng: máu dễ cháy, tạo bầy côn trùng, ra lệnh tâm trí bầy đàn. Cần ủ đông lạnh 15 năm để liên kết đúng — không có sẽ gây đột biến mất kiểm soát (Steve Burnside). Đại diện sự ám ảnh ưu sinh quý tộc của gia tộc Ashford, báo trước tư tưởng ưu sinh của Wesker. Wesker tìm nghiên cứu T-Veronica cho dự án riêng sau Code Veronica."
+        },
+        "effects": {
+          "en": "Insect-like bio-control, flammable blood, hive-mind. Requires 15-year cryogenic incubation.",
+          "vi": "Kiểm soát sinh học côn trùng, máu dễ cháy, tâm trí bầy đàn. Cần ủ đông lạnh 15 năm."
+        },
+        "derivatives": [
+          "c-virus"
+        ]
+      },
+      {
+        "id": "las-plagas",
+        "name": {
+          "en": "Las Plagas",
+          "vi": "Las Plagas"
+        },
+        "origin": {
+          "en": "Ancient parasite excavated by Osmund Saddler from beneath a castle in rural Spain",
+          "vi": "Ký sinh trùng cổ đại được Osmund Saddler đào lên từ bên dưới lâu đài ở nông thôn Tây Ban Nha"
+        },
+        "creators": [
+          "osmund-saddler"
+        ],
+        "era": "post-umbrella",
+        "description": {
+          "en": "An ancient parasitic organism — NOT a virus. Attaches to the host's nervous system, enabling external mind control while preserving intelligence, motor skills, and coordination. Infected hosts (Ganados in RE4, Majini in RE5) can use weapons, set traps, and organize. Exists in multiple strains: subordinate (standard), dominant (grants controller immunity), Type 2/3 (combat-optimized, Kijuju). Wesker acquired Las Plagas through Ada Wong, integrating control mechanisms into Uroboros. Represents the franchise's shift from viral mass-casualty horror to organized bio-political control.",
+          "vi": "Một sinh vật ký sinh cổ đại — KHÔNG phải virus. Bám vào hệ thần kinh vật chủ, cho phép kiểm soát tâm trí từ bên ngoài trong khi giữ trí tuệ, kỹ năng vận động, và phối hợp. Vật chủ nhiễm (Ganados trong RE4, Majini trong RE5) dùng được vũ khí, đặt bẫy, và tổ chức. Tồn tại ở nhiều chủng: phụ thuộc (tiêu chuẩn), chủng trội (cho người kiểm soát miễn dịch), Type 2/3 (tối ưu chiến đấu, Kijuju). Wesker có Las Plagas qua Ada Wong, tích hợp cơ chế kiểm soát vào Uroboros. Đại diện bước chuyển franchise từ kinh dị thương vong hàng loạt sang kiểm soát sinh-chính trị."
+        },
+        "effects": {
+          "en": "Mind control with preserved intelligence. Hosts retain weapons, coordination, communication.",
+          "vi": "Kiểm soát tâm trí giữ nguyên trí tuệ. Vật chủ giữ vũ khí, phối hợp, giao tiếp."
+        },
+        "derivatives": [
+          "uroboros"
+        ]
+      },
+      {
+        "id": "uroboros",
+        "name": {
+          "en": "Uroboros",
+          "vi": "Uroboros"
+        },
+        "origin": {
+          "en": "Engineered by Albert Wesker — hybrid of Progenitor lineage + Las Plagas control + Jill's antibodies (2000s)",
+          "vi": "Được thiết kế bởi Albert Wesker — lai ghép dòng Progenitor + kiểm soát Las Plagas + kháng thể Jill (thập niên 2000)"
+        },
+        "creators": [
+          "albert-wesker"
+        ],
+        "era": "post-umbrella",
+        "description": {
+          "en": "Wesker's endgame weapon. Unlike all previous bioweapons, Uroboros curates rather than simply infects: hosts failing the genetic compatibility test are consumed by black tendrils; only the 'worthy' survive and evolve. Wesker planned global dispersal via stratospheric missile (Kijuju, 2009) — a forced evolutionary event to purge the 'unworthy' and create a new species under his control. The franchise's most explicitly eugenic weapon. Destroyed with Wesker in the volcanic caldera, but research persists on the black market.",
+          "vi": "Vũ khí cuối cùng của Wesker. Khác mọi B.O.W. trước đó, Uroboros tuyển chọn thay vì chỉ lây nhiễm: vật chủ không vượt qua kiểm tra tương thích gen bị xúc tu đen nuốt chửng; chỉ 'xứng đáng' mới sống sót và tiến hóa. Wesker kế hoạch phát tán toàn cầu bằng tên lửa tầng bình lưu (Kijuju, 2009) — sự kiện tiến hóa ép buộc thanh lọc 'không xứng đáng' và tạo loài mới dưới quyền. Vũ khí ưu sinh rõ ràng nhất franchise. Bị phá hủy cùng Wesker trong núi lửa, nhưng nghiên cứu tồn tại trên chợ đen."
+        },
+        "effects": {
+          "en": "Eugenic selection — incompatible hosts consumed, compatible hosts evolve. Black tendril manifestation.",
+          "vi": "Tuyển chọn ưu sinh — vật chủ không tương thích bị nuốt, tương thích tiến hóa. Biểu hiện xúc tu đen."
+        },
+        "derivatives": []
+      },
+      {
+        "id": "c-virus",
+        "name": {
+          "en": "C-Virus",
+          "vi": "C-Virus"
+        },
+        "origin": {
+          "en": "Engineered by Carla Radames under Derek Simmons's direction (2012)",
+          "vi": "Được thiết kế bởi Carla Radames dưới chỉ đạo Derek Simmons (2012)"
+        },
+        "creators": [
+          "carla-radames"
+        ],
+        "era": "global-crisis",
+        "description": {
+          "en": "The Global Crisis era's primary threat (RE6). Combines T-Veronica derivatives with an enhanced Progenitor strain. Creates J'avo — hosts who mutate adaptively in response to damage while retaining intelligence and combat ability. Can produce complete chrysalid mutations. Jake Muller (Wesker's son) carries natural antibodies — key to a global vaccine. Represents the democratization of bioterrorism: any funded actor can now produce B.O.W.s.",
+          "vi": "Mối đe dọa chính kỷ nguyên Global Crisis (RE6). Kết hợp dẫn xuất T-Veronica với chủng Progenitor nâng cao. Tạo J'avo — vật chủ đột biến thích ứng theo sát thương giữ trí tuệ và chiến đấu. Có thể tạo đột biến nhộng hoàn toàn. Jake Muller (con trai Wesker) mang kháng thể tự nhiên — chìa khóa vắc-xin toàn cầu. Đại diện dân chủ hóa khủng bố sinh học: bất kỳ tác nhân có tài chính nào đều sản xuất được B.O.W."
+        },
+        "effects": {
+          "en": "Adaptive mutation (J'avo), complete chrysalid transformation. Hosts retain intelligence.",
+          "vi": "Đột biến thích ứng (J'avo), biến đổi nhộng hoàn toàn. Vật chủ giữ trí tuệ."
+        },
+        "derivatives": []
+      },
+      {
+        "id": "mold",
+        "name": {
+          "en": "The Mold (Mutamycete / Megamycete)",
+          "vi": "Mold (Mutamycete / Megamycete)"
+        },
+        "origin": {
+          "en": "Naturally occurring fungal superorganism discovered by Mother Miranda (~1920s, eastern Europe)",
+          "vi": "Siêu sinh vật nấm tự nhiên được Mother Miranda phát hiện (~thập niên 1920, Đông Âu)"
+        },
+        "creators": [
+          "mother-miranda"
+        ],
+        "era": "winters-saga",
+        "description": {
+          "en": "The franchise's deepest-rooted bioweapon — predates Umbrella and all synthetic viruses. The Megamycete (central mass) functions as a networked consciousness, absorbing memories and biological data of consumed organisms. Miranda used it to create the Cadou parasite and her Four Lords. The Connections reverse-engineered it to create Eveline (E-001). The Mold can rebuild dead tissue (Ethan Winters was killed in RE7 and sustained for four years). Rose Winters, born from a Mold-sustained father, is the first conscious human-Mold hybrid who commands the weapon rather than being consumed by it.",
+          "vi": "B.O.W. gốc rễ sâu nhất franchise — có trước Umbrella và mọi virus tổng hợp. Megamycete (khối trung tâm) hoạt động như ý thức kết nối, hấp thụ ký ức và dữ liệu sinh học sinh vật tiêu thụ. Miranda dùng nó tạo ký sinh trùng Cadou và Tứ Lãnh Chúa. The Connections đảo ngược kỹ thuật tạo Eveline (E-001). Mold tái tạo được mô chết (Ethan Winters bị giết trong RE7 và được duy trì bốn năm). Rose Winters, sinh từ cha được Mold duy trì, là lai ghép người-Mold có ý thức đầu tiên chỉ huy vũ khí thay vì bị tiêu thụ."
+        },
+        "effects": {
+          "en": "Fungal infection, hive-mind control, tissue reconstruction/resurrection, memory absorption.",
+          "vi": "Nhiễm nấm, kiểm soát tâm trí bầy đàn, tái tạo mô/tái sinh, hấp thụ ký ức."
+        },
+        "derivatives": [
+          "cadou"
+        ]
+      },
+      {
+        "id": "cadou",
+        "name": {
+          "en": "Cadou",
+          "vi": "Cadou"
+        },
+        "origin": {
+          "en": "Created by Mother Miranda from the Mold/Megamycete",
+          "vi": "Được Mother Miranda tạo từ Mold/Megamycete"
+        },
+        "creators": [
+          "mother-miranda"
+        ],
+        "era": "winters-saga",
+        "description": {
+          "en": "A parasitic organism derived from the Mold. Miranda's tool for creating superhuman servants: implanted hosts mutate variably — compatible ones develop unique abilities (Dimitrescu's regeneration, Heisenberg's electromagnetic control, Beneviento's hallucinogenic pheromones, Moreau's aquatic form). Incompatible hosts become Lycans (feral wolf-like creatures). All Four Lords are Cadou experiments. Cadou is Miranda's handcrafted version of what Umbrella later industrialized: a Progenitor-derived mutation agent.",
+          "vi": "Sinh vật ký sinh dẫn xuất từ Mold. Công cụ Miranda tạo tôi tớ siêu nhân: vật chủ được cấy đột biến biến đổi — tương thích phát triển khả năng độc đáo (tái sinh của Dimitrescu, kiểm soát điện từ của Heisenberg, pheromone ảo giác Beneviento, dạng thủy sinh Moreau). Không tương thích trở thành Lycans (sinh vật hoang dã giống sói). Cả Tứ Lãnh Chúa đều là thí nghiệm Cadou. Cadou là phiên bản thủ công của Miranda cho cái Umbrella sau này công nghiệp hóa: chất gây đột biến dẫn xuất Progenitor."
+        },
+        "effects": {
+          "en": "Variable mutation per host genetics. Compatible: unique powers. Incompatible: Lycan transformation.",
+          "vi": "Đột biến biến đổi theo gen vật chủ. Tương thích: năng lực riêng. Không tương thích: biến đổi Lycan."
+        },
+        "derivatives": []
+      }
+    ],
+    "organizations": [
+      {
+        "id": "umbrella-corporation",
+        "name": {
+          "en": "Umbrella Corporation",
+          "vi": "Umbrella Corporation"
+        },
+        "type": "corporation",
+        "era": "umbrella-era",
+        "status": {
+          "en": "Dissolved (bankrupt 2003)",
+          "vi": "Giải thể (phá sản 2003)"
+        },
+        "description": {
+          "en": "The franchise's original antagonist institution. Founded 1968 by Spencer, Ashford, and Marcus — ostensibly pharmaceutical, secretly a bioweapon research front. Operated global underground labs conducting illegal B.O.W. experiments. Caused the Raccoon City disaster (1998) and dozens of smaller outbreaks. Survived legally until 2003, when global exposure led to bankruptcy. Its scattered scientists, data, and samples enabled every subsequent bioterror threat. Umbrella is the franchise's original sin.",
+          "vi": "Tổ chức phản diện gốc franchise. Sáng lập 1968 bởi Spencer, Ashford, và Marcus — bề ngoài dược phẩm, bí mật vỏ bọc nghiên cứu B.O.W. Vận hành lab ngầm toàn cầu thí nghiệm B.O.W. bất hợp pháp. Gây thảm họa Raccoon City (1998) và hàng chục vụ bùng phát nhỏ. Tồn tại hợp pháp đến 2003, khi phơi bày toàn cầu dẫn đến phá sản. Nhà khoa học, dữ liệu, mẫu vật phân tán tạo điều kiện mọi mối đe dọa sau. Umbrella là tội lỗi nguyên thủy franchise."
+        },
+        "keyMembers": [
+          "oswell-spencer",
+          "james-marcus",
+          "albert-wesker",
+          "william-birkin"
+        ]
+      },
+      {
+        "id": "stars",
+        "name": {
+          "en": "S.T.A.R.S. (Special Tactics and Rescue Service)",
+          "vi": "S.T.A.R.S. (Special Tactics and Rescue Service)"
+        },
+        "type": "law-enforcement",
+        "era": "umbrella-era",
+        "status": {
+          "en": "Disbanded (1998)",
+          "vi": "Giải tán (1998)"
+        },
+        "description": {
+          "en": "Elite unit within Raccoon City PD comprising Alpha and Bravo Teams. The franchise's original hero faction. Captain Wesker was secretly an Umbrella mole who used S.T.A.R.S. as live B.O.W. test subjects during the Mansion Incident. Survivors' reports were suppressed; S.T.A.R.S. disbanded. Its members became the founding core of anti-bioterrorism operations: Chris and Jill co-founded BSAA. S.T.A.R.S. is the betrayal point — where heroes learned institutions protect power, not people.",
+          "vi": "Đơn vị tinh nhuệ thuộc Sở Cảnh sát Raccoon City gồm Alpha và Bravo Team. Phe anh hùng gốc franchise. Đội trưởng Wesker bí mật là nội gián Umbrella dùng S.T.A.R.S. làm vật thí nghiệm B.O.W. sống trong Sự cố Dinh thự. Báo cáo bị chôn vùi; S.T.A.R.S. giải tán. Thành viên trở thành lõi sáng lập chống khủng bố sinh học: Chris và Jill đồng sáng lập BSAA. S.T.A.R.S. là điểm phản bội — nơi anh hùng nhận ra thể chế bảo vệ quyền lực, không phải con người."
+        },
+        "keyMembers": [
+          "chris-redfield",
+          "jill-valentine",
+          "albert-wesker",
+          "barry-burton",
+          "rebecca-chambers"
+        ]
+      },
+      {
+        "id": "bsaa",
+        "name": {
+          "en": "BSAA (Bioterrorism Security Assessment Alliance)",
+          "vi": "BSAA (Bioterrorism Security Assessment Alliance)"
+        },
+        "type": "international-organization",
+        "era": "post-umbrella",
+        "status": {
+          "en": "Active (compromised — deploying B.O.W. soldiers as of RE Village)",
+          "vi": "Còn hoạt động (đã tha hóa — triển khai binh sĩ B.O.W. từ RE Village)"
+        },
+        "description": {
+          "en": "International anti-bioterrorism organization founded 2003 after Umbrella's collapse, with Chris and Jill among founding operatives. Operates under UN authority with regional branches. The franchise's primary 'good' institution from RE5 through Village. RE Village revealed BSAA secretly deploys B.O.W. soldiers — betraying their anti-bioterrorism mandate. Chris discovered this, creating an unresolved institutional crisis. BSAA's corruption mirrors Umbrella's trajectory — the institution created to prevent abuse is now abusing, completing the cycle of institutional horror.",
+          "vi": "Tổ chức chống khủng bố sinh học quốc tế sáng lập 2003 sau sụp đổ Umbrella, Chris và Jill là đặc vụ sáng lập. Hoạt động dưới quyền LHQ với chi nhánh khu vực. Tổ chức 'thiện' chính từ RE5 đến Village. RE Village tiết lộ BSAA bí mật triển khai binh sĩ B.O.W. — phản bội sứ mệnh. Chris phát hiện, tạo khủng hoảng thể chế chưa giải quyết. Sự tha hóa BSAA phản chiếu quỹ đạo Umbrella — tổ chức ngăn lạm dụng giờ đang lạm dụng, hoàn thành vòng tuần hoàn kinh dị thể chế."
+        },
+        "keyMembers": [
+          "chris-redfield",
+          "jill-valentine",
+          "sheva-alomar"
+        ]
+      },
+      {
+        "id": "the-connections",
+        "name": {
+          "en": "The Connections",
+          "vi": "The Connections"
+        },
+        "type": "criminal-network",
+        "era": "winters-saga",
+        "status": {
+          "en": "Active (leadership unknown)",
+          "vi": "Còn hoạt động (lãnh đạo chưa rõ)"
+        },
+        "description": {
+          "en": "Shadowy bioterror broker that created Eveline (E-001) by reverse-engineering Miranda's Mold research. Contracted Mia Winters as Eveline's escort on the ship Annabelle. When Eveline escaped (2014), the Baker Plantation incident was an uncontrolled field test. Leadership, membership, and client list remain unknown. Represents the post-Umbrella bioterrorism model: anonymous brokers selling biological control to the highest bidder.",
+          "vi": "Tổ chức môi giới khủng bố sinh học bí ẩn tạo Eveline (E-001) bằng đảo ngược kỹ thuật nghiên cứu Mold của Miranda. Thuê Mia Winters hộ tống Eveline trên tàu Annabelle. Khi Eveline thoát (2014), sự cố Baker là thử nghiệm mất kiểm soát. Lãnh đạo, thành viên, danh sách khách hàng chưa rõ. Đại diện mô hình khủng bố sinh học hậu Umbrella: môi giới ẩn danh bán kiểm soát sinh học cho người trả giá cao nhất."
+        },
+        "keyMembers": [
+          "mia-winters"
+        ]
+      },
+      {
+        "id": "tricell",
+        "name": {
+          "en": "Tricell",
+          "vi": "Tricell"
+        },
+        "type": "corporation",
+        "era": "post-umbrella",
+        "status": {
+          "en": "Dissolved (dismantled after Kijuju, 2009)",
+          "vi": "Giải thể (bị dỡ bỏ sau Kijuju, 2009)"
+        },
+        "description": {
+          "en": "Pharmaceutical corporation that absorbed much of Umbrella's former staff after 2003. Not a direct successor but a shadow continuation — legitimate pharma divisions covering secret B.O.W. research. In RE5, Tricell's African division (Excella Gionne) provided cover and logistics for Wesker's Uroboros project. Dismantled after Wesker's death. Demonstrates the franchise's thesis: destroying one bioweapon corp scatters its people into new containers.",
+          "vi": "Tập đoàn dược hấp thụ phần lớn nhân viên cũ Umbrella sau 2003. Không kế thừa trực tiếp mà tiếp nối bóng tối — dược phẩm hợp pháp che đậy nghiên cứu B.O.W. bí mật. Trong RE5, bộ phận châu Phi Tricell (Excella Gionne) cung cấp vỏ bọc và hậu cần cho dự án Uroboros Wesker. Giải thể sau cái chết Wesker. Chứng minh luận đề franchise: phá hủy một tập đoàn B.O.W. chỉ phân tán con người vào vỏ chứa mới."
+        },
+        "keyMembers": [
+          "excella-gionne"
+        ]
+      },
+      {
+        "id": "terrasave",
+        "name": {
+          "en": "TerraSave",
+          "vi": "TerraSave"
+        },
+        "type": "ngo",
+        "era": "post-umbrella",
+        "status": {
+          "en": "Active",
+          "vi": "Còn hoạt động"
+        },
+        "description": {
+          "en": "Non-governmental humanitarian organization providing aid to bioterrorism victims. Claire Redfield became a prominent member after Raccoon City. Civilian counterpart to BSAA — handles refugees, orphans, medical treatment, public advocacy. In Revelations 2, targeted by Alex Wesker who abducted members including Claire and Moira Burton. Represents the franchise's acknowledgment that bioterrorism creates civilian trauma beyond military solutions.",
+          "vi": "Tổ chức nhân đạo phi chính phủ viện trợ nạn nhân khủng bố sinh học. Claire Redfield trở thành thành viên nổi bật sau Raccoon City. Đối trọng dân sự của BSAA — xử lý người tị nạn, trẻ mồ côi, điều trị y tế, vận động công chúng. Trong Revelations 2, bị Alex Wesker nhắm đến, bắt cóc thành viên gồm Claire và Moira Burton. Đại diện sự thừa nhận franchise rằng khủng bố sinh học tạo chấn thương dân sự vượt xa giải pháp quân sự."
+        },
+        "keyMembers": [
+          "claire-redfield"
+        ]
+      },
+      {
+        "id": "dso",
+        "name": {
+          "en": "DSO (Division of Security Operations)",
+          "vi": "DSO (Division of Security Operations)"
+        },
+        "type": "government-agency",
+        "era": "post-umbrella",
+        "status": {
+          "en": "Active",
+          "vi": "Còn hoạt động"
+        },
+        "description": {
+          "en": "US government intelligence agency specializing in bioterrorism. Leon Kennedy was recruited after Raccoon City, becoming a top field agent. Sherry Birkin also served as an agent (RE6). American counterpart to the international BSAA — handles domestic bioterror threats and VIP protection. Leon's RE4 mission (rescue Ashley Graham) was a DSO assignment. Represents how governments institutionalized bioterrorism response after Raccoon City.",
+          "vi": "Cơ quan tình báo chính phủ Mỹ chuyên khủng bố sinh học. Leon Kennedy được tuyển sau Raccoon City, thành đặc vụ hàng đầu. Sherry Birkin cũng là đặc vụ (RE6). Đối trọng Mỹ của BSAA quốc tế — xử lý mối đe dọa trong nước và bảo vệ VIP. Nhiệm vụ RE4 của Leon (giải cứu Ashley Graham) là nhiệm vụ DSO. Đại diện cách chính phủ thể chế hóa phản ứng khủng bố sinh học sau Raccoon City."
+        },
+        "keyMembers": [
+          "leon-kennedy",
+          "sherry-birkin"
+        ]
+      },
+      {
+        "id": "los-illuminados",
+        "name": {
+          "en": "Los Illuminados",
+          "vi": "Los Illuminados"
+        },
+        "type": "cult",
+        "era": "post-umbrella",
+        "status": {
+          "en": "Destroyed (2004)",
+          "vi": "Bị tiêu diệt (2004)"
+        },
+        "description": {
+          "en": "Fanatical religious cult in rural Spain led by Osmund Saddler. Worshipped Las Plagas parasites and converted the village into Ganados. Planned to infiltrate the US government by parasitizing Ashley Graham. Controlled a village, castle (Salazar), and military island. Represents the shift from corporate villains to ideological ones — bioterrorism driven by religious zealotry. Destroyed when Leon killed Saddler and the island self-destructed (RE4, 2004).",
+          "vi": "Giáo phái cuồng tín ở nông thôn Tây Ban Nha do Osmund Saddler lãnh đạo. Tôn thờ ký sinh trùng Las Plagas và chuyển đổi dân làng thành Ganados. Kế hoạch xâm nhập chính phủ Mỹ bằng ký sinh Ashley Graham. Kiểm soát một làng, lâu đài (Salazar), và đảo quân sự. Đại diện chuyển từ phản diện tập đoàn sang ý thức hệ — khủng bố sinh học do cuồng tín tôn giáo. Bị tiêu diệt khi Leon giết Saddler và đảo tự hủy (RE4, 2004)."
+        },
+        "keyMembers": [
+          "osmund-saddler",
+          "ramon-salazar",
+          "bitores-mendez"
+        ]
+      },
+      {
+        "id": "the-organization",
+        "name": {
+          "en": "The Organization (Wesker's Network)",
+          "vi": "The Organization (Mạng lưới Wesker)"
+        },
+        "type": "intelligence-network",
+        "era": "umbrella-era",
+        "status": {
+          "en": "Unknown (possibly active under new leadership)",
+          "vi": "Không rõ (có thể hoạt động dưới lãnh đạo mới)"
+        },
+        "description": {
+          "en": "Rival intelligence network that employed Wesker and Ada Wong. Operated in opposition to Umbrella — acquiring bioweapon research for its own purposes. Wesker used its resources to collect T-Virus data (RE1), T-Veronica samples (Code Veronica), and Las Plagas (RE4 via Ada). After Umbrella's collapse, Wesker leveraged the network for Uroboros, eventually going rogue. True leadership and agenda remain unknown. Ada continued operating for unnamed clients after Wesker's death.",
+          "vi": "Mạng lưới tình báo đối thủ dùng Wesker và Ada Wong làm đặc vụ. Hoạt động đối lập Umbrella — thu thập nghiên cứu B.O.W. cho mục đích riêng. Wesker dùng nguồn lực thu thập dữ liệu T-Virus (RE1), mẫu T-Veronica (Code Veronica), Las Plagas (RE4 qua Ada). Sau Umbrella sụp đổ, Wesker tận dụng mạng lưới cho Uroboros, cuối cùng phản bội. Lãnh đạo và chương trình nghị sự chưa rõ. Ada tiếp tục hoạt động cho khách hàng vô danh sau cái chết Wesker."
+        },
+        "keyMembers": [
+          "albert-wesker",
+          "ada-wong"
+        ]
+      }
+    ]
+  }
+}
