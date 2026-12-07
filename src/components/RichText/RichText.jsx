@@ -29,11 +29,8 @@ export default function RichText({ text, lang = 'en', storyData }) {
 
     const parts = [];
     let lastIndex = 0;
-    // Reset regex state (important — regex is stateful with /g flag)
-    pattern.lastIndex = 0;
-    let match;
 
-    while ((match = pattern.exec(text)) !== null) {
+    for (const match of text.matchAll(pattern)) {
       // Capture plain text before this match
       if (match.index > lastIndex) {
         parts.push({ type: 'text', value: text.slice(lastIndex, match.index) });
@@ -60,14 +57,17 @@ export default function RichText({ text, lang = 'en', storyData }) {
     return parts;
   }, [text, entityMap, pattern]);
 
-  // Show tooltip positioned below the hovered span
+  // Show tooltip positioned below (or above if near bottom edge) the hovered span
   const handleMouseEnter = useCallback((e, entity) => {
     const rect = e.currentTarget.getBoundingClientRect();
+    const tooltipWidth = 320;
+    const estHeight = 220;
+    const placeAbove = rect.bottom + estHeight > window.innerHeight && rect.top > estHeight;
     setTooltip({
       entity,
-      // Center tooltip under the span, clamped so it doesn't go off-screen
-      x: Math.min(rect.left, window.innerWidth - 340),
-      y: rect.bottom + 8,
+      x: Math.max(12, Math.min(rect.left, window.innerWidth - tooltipWidth - 16)),
+      y: placeAbove ? Math.max(12, rect.top - 8) : rect.bottom + 8,
+      placeAbove,
     });
   }, []);
 
@@ -101,7 +101,11 @@ export default function RichText({ text, lang = 'en', storyData }) {
         createPortal(
           <div
             className="entity-tooltip"
-            style={{ left: tooltip.x, top: tooltip.y }}
+            style={{
+              left: tooltip.x,
+              top: tooltip.y,
+              transform: tooltip.placeAbove ? 'translateY(-100%)' : undefined,
+            }}
             // Keep tooltip alive while mouse moves over it
             onMouseEnter={() => setTooltip((t) => t)}
           >

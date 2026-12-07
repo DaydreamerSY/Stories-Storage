@@ -118,8 +118,21 @@ export default function StoryBeats() {
         const eraEvents = byEra[era.id] || [];
         if (eraEvents.length === 0) return null; // skip empty eras
 
-        const connectiveEvents = eraEvents.filter((ev) => getEventKind(ev) === 'connective');
-        const gameEvents       = eraEvents.filter((ev) => getEventKind(ev) === 'game');
+        // Preserve strict chronological order while grouping adjacent connective entries
+        const segments = [];
+        eraEvents.forEach((ev) => {
+          const kind = getEventKind(ev);
+          if (kind === 'connective') {
+            const prev = segments[segments.length - 1];
+            if (prev && prev.kind === 'connective') {
+              prev.items.push(ev);
+            } else {
+              segments.push({ kind: 'connective', items: [ev] });
+            }
+          } else {
+            segments.push({ kind: 'game', event: ev });
+          }
+        });
 
         return (
           <section key={era.id} className="beats-era-section">
@@ -147,34 +160,36 @@ export default function StoryBeats() {
               </div>
             </div>
 
-            {/* Connective / historical entries — compact */}
-            {connectiveEvents.length > 0 && (
-              <div
-                className="beats-connective-group"
-                style={{ borderLeftColor: era.color + '55' }}
-              >
-                {connectiveEvents.map((event) => (
-                  <div key={event.id} className="beats-connective">
-                    <span className="connective-date">{event.date}</span>
-                    <div className="connective-body">
-                      <span className="connective-title">{tl(event.name, lang)}</span>
-                      {event.description && (
-                        <p className="connective-desc">
-                          <RichText
-                            text={tl(event.description, lang)}
-                            lang={lang}
-                            storyData={storyData}
-                          />
-                        </p>
-                      )}
-                    </div>
+            {segments.map((seg, segIdx) => {
+              if (seg.kind === 'connective') {
+                return (
+                  <div
+                    key={`conn-${segIdx}`}
+                    className="beats-connective-group"
+                    style={{ borderLeftColor: era.color + '55' }}
+                  >
+                    {seg.items.map((event) => (
+                      <div key={event.id} className="beats-connective">
+                        <span className="connective-date">{event.date}</span>
+                        <div className="connective-body">
+                          <span className="connective-title">{tl(event.name, lang)}</span>
+                          {event.description && (
+                            <p className="connective-desc">
+                              <RichText
+                                text={tl(event.description, lang)}
+                                lang={lang}
+                                storyData={storyData}
+                              />
+                            </p>
+                          )}
+                        </div>
+                      </div>
+                    ))}
                   </div>
-                ))}
-              </div>
-            )}
+                );
+              }
 
-            {/* Game events — full articles */}
-            {gameEvents.map((event) => {
+              const { event } = seg;
               const beats = event.storyBeats?.[lang] || event.storyBeats?.en || [];
               return (
                 <article

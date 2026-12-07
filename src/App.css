@@ -189,6 +189,7 @@ body {
   font-weight: 700;
   color: var(--text-primary);
   letter-spacing: -0.3px;
+  white-space: nowrap;
 }
 
 .header-story-name {
@@ -221,7 +222,7 @@ body {
 }
 
 .tab-btn {
-  padding: 6px 16px;
+  padding: 6px 14px;
   border: none;
   background: transparent;
   color: var(--text-secondary);
@@ -229,6 +230,7 @@ body {
   font-weight: 500;
   border-radius: 6px;
   cursor: pointer;
+  white-space: nowrap;
   transition: all 0.15s;
 }
 

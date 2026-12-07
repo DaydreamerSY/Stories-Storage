@@ -26,9 +26,10 @@ const CharacterNode = memo(({ data }) => {
   }, [setHoveredNode]);
 
   const handleClick = useCallback(() => {
+    setHoveredNode(null);
     setSelectedNode(character);
     setPanelOpen(true);
-  }, [character, setSelectedNode, setPanelOpen]);
+  }, [character, setHoveredNode, setSelectedNode, setPanelOpen]);
 
   // Role badge colors
   const roleBadgeColor = {
