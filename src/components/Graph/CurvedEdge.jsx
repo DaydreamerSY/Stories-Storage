@@ -28,9 +28,9 @@ function quadPoint(p0, p1, p2, t) {
 
 /**
  * Custom curved relationship edge:
- * - In Radial Overview: pulls chords smoothly toward the circle center (bundled arcs)
- *   and trims start/end cleanly at each node card border so arrowheads are always visible.
- * - In Ego Focus: renders clean straight spokes (with slight arc if needed) and always shows labels.
+ * - 'force': gentle quadratic bow so nearby edges separate cleanly without cutting through nodes
+ * - 'radial': pulls chords smoothly toward circle center (chord bundling)
+ * - 'focus': crisp straight radial spokes with zero overlap
  */
 export default function CurvedEdge({
   id,
@@ -44,15 +44,19 @@ export default function CurvedEdge({
   data = {},
 }) {
   const {
-    mode = 'radial',
+    mode = 'force',
     center = { x: 0, y: 0 },
-    bend = 0.56,
+    bend = 0.45,
+    curveSign = 1,
     isHighlighted = false,
     isDimmed = false,
     showLabel = false,
     labelT = 0.5,
   } = data;
 
+  const dx = targetX - sourceX;
+  const dy = targetY - sourceY;
+  const dist = Math.hypot(dx, dy) || 1;
   const midX = (sourceX + targetX) / 2;
   const midY = (sourceY + targetY) / 2;
 
@@ -65,19 +69,20 @@ export default function CurvedEdge({
     const distToCenter = Math.hypot(toCenterX, toCenterY);
 
     if (distToCenter < 45) {
-      // Nearly antipodal nodes across the diameter — apply subtle perpendicular curve
-      const dx = targetX - sourceX;
-      const dy = targetY - sourceY;
-      const len = Math.hypot(dx, dy) || 1;
-      ctrlX = midX + (-dy / len) * 65;
-      ctrlY = midY + (dx / len) * 65;
+      ctrlX = midX + (-dy / dist) * 55 * curveSign;
+      ctrlY = midY + (dx / dist) * 55 * curveSign;
     } else {
       ctrlX = midX + toCenterX * bend;
       ctrlY = midY + toCenterY * bend;
     }
+  } else if (mode === 'force') {
+    // Gentle perpendicular bow proportional to edge length (capped) so edges separate cleanly
+    const bow = Math.min(72, Math.max(22, dist * 0.14)) * curveSign;
+    ctrlX = midX + (-dy / dist) * bow;
+    ctrlY = midY + (dx / dist) * bow;
   }
 
-  // Trim curve start/end right to each card's outer perimeter
+  // Trim start/end right to each card's outer perimeter
   const startDx = ctrlX - sourceX;
   const startDy = ctrlY - sourceY;
   const startLen = Math.hypot(startDx, startDy) || 1;
@@ -102,7 +107,7 @@ export default function CurvedEdge({
       ? { x: sx + (tx - sx) * labelT, y: sy + (ty - sy) * labelT }
       : quadPoint({ x: sx, y: sy }, { x: ctrlX, y: ctrlY }, { x: tx, y: ty }, labelT);
 
-  const opacity = isDimmed ? 0.07 : isHighlighted ? 1 : mode === 'focus' ? 0.92 : 0.48;
+  const opacity = isDimmed ? 0.06 : isHighlighted ? 1 : mode === 'focus' ? 0.92 : 0.48;
   const baseWidth = style.strokeWidth || 2;
   const strokeWidth = isHighlighted ? baseWidth + 1.2 : baseWidth;
 
@@ -112,19 +117,20 @@ export default function CurvedEdge({
         id={id}
         path={edgePath}
         markerEnd={markerEnd}
-        interactionWidth={18}
+        interactionWidth={isDimmed ? 0 : 12}
         style={{
           ...style,
           strokeWidth,
           opacity,
-          transition: 'opacity 0.2s ease, stroke-width 0.2s ease',
+          pointerEvents: isDimmed ? 'none' : undefined,
+          transition: 'opacity 0.18s ease, stroke-width 0.18s ease',
         }}
       />
 
       {showLabel && label && !isDimmed && (
         <EdgeLabelRenderer>
           <div
-            className={`curved-edge-label ${mode === 'radial' ? 'is-overview' : 'is-focus'} ${isHighlighted ? 'is-highlighted' : ''}`}
+            className={`curved-edge-label ${mode === 'focus' ? 'is-focus' : 'is-overview'} ${isHighlighted ? 'is-highlighted' : ''}`}
             style={{
               transform: `translate(-50%, -50%) translate(${labelPos.x}px, ${labelPos.y}px)`,
               borderColor: style.stroke,

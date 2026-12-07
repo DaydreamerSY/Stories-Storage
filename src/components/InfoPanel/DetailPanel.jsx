@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import useStore from '../../store/useStore';
 import { t, getStatusColor } from '../../utils/textHelpers';
+import CharacterAvatar from '../Common/CharacterAvatar';
 
 /**
  * Side panel showing full character/event details
@@ -59,12 +60,7 @@ export default function DetailPanel() {
 
       {/* Character header */}
       <div className="panel-header">
-        <div
-          className="panel-avatar"
-          style={{ backgroundColor: character.color || '#6B7280' }}
-        >
-          <span>{character.name.charAt(0)}</span>
-        </div>
+        <CharacterAvatar character={character} className="panel-avatar" />
         <div className="panel-title-group">
           <h2>{character.name}</h2>
           <div className="panel-badges">
@@ -157,7 +153,8 @@ export default function DetailPanel() {
             {relationships.map((rel, i) => {
               const otherId =
                 rel.source === character.id ? rel.target : rel.source;
-              const otherName = getCharName(otherId);
+              const otherChar = storyData?.characters?.find((c) => c.id === otherId);
+              const otherName = otherChar?.name || getCharName(otherId);
               const relColor = {
                 family: '#F59E0B',
                 ally: '#22C55E',
@@ -172,10 +169,17 @@ export default function DetailPanel() {
                   style={{ borderLeftColor: relColor[rel.type] || '#6B7280' }}
                   onClick={() => handleSelectRelated(otherId)}
                 >
-                  <div className="rel-type" style={{ color: relColor[rel.type] }}>
-                    {tr(`relationship.${rel.type}`, rel.type)}
+                  <div className="panel-rel-head">
+                    {otherChar && (
+                      <CharacterAvatar character={otherChar} className="panel-rel-avatar" />
+                    )}
+                    <div className="panel-rel-head-text">
+                      <div className="rel-type" style={{ color: relColor[rel.type] }}>
+                        {tr(`relationship.${rel.type}`, rel.type)}
+                      </div>
+                      <div className="rel-target">{otherName} →</div>
+                    </div>
                   </div>
-                  <div className="rel-target">{otherName} →</div>
                   <div className="rel-desc">{t(rel.label, lang)}</div>
                 </div>
               );

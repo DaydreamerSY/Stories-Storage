@@ -1,13 +1,11 @@
 /**
  * Convert story data into React Flow nodes and edges.
- * Supports two clean, non-overlapping layouts:
- *  1. 'radial' — Radial Grouped Graph (Heroes / Neutral / Villains arranged in 3 arcs with curved Bezier chords)
- *  2. 'focus'  — Ego-Centric Radial View (selected character centered, 1-hop neighbors arrayed evenly around it)
- *
- * Includes Spotlight dimming, smart label visibility, and relationship-type filtering.
+ * Supports three graph layouts (plus Arc Diagram & Matrix rendered by sibling views):
+ *  1. 'force'  — Compact Force-Directed Clustered Graph (connected characters pull into tight story clusters)
+ *  2. 'radial' — Compact Concentric Double-Ring Radial (core characters inner ring, supporting cast outer ring)
+ *  3. 'focus'  — Ego-Centric Radial View (1-hop neighborhood around a locked center character; zero hover flicker)
  */
 
-// Relationship type → edge style mapping
 const EDGE_STYLES = {
   family:       { stroke: '#F59E0B', strokeWidth: 2.5, animated: false },
   ally:         { stroke: '#22C55E', strokeWidth: 2,   animated: false },
@@ -24,7 +22,6 @@ const EDGE_DASH = {
   professional: '3,3',
 };
 
-// Role → node border style
 const ROLE_STYLES = {
   protagonist:  { borderWidth: 3, borderStyle: 'solid'  },
   antagonist:   { borderWidth: 3, borderStyle: 'double' },
@@ -36,7 +33,7 @@ const CARD_W = 152;
 const CARD_H = 114;
 
 /**
- * Count degree (number of relationships) per character for sorting & default focus selection
+ * Count degree (number of relationships) per character
  */
 function computeDegrees(characters, relationships) {
   const degrees = {};
@@ -49,9 +46,165 @@ function computeDegrees(characters, relationships) {
 }
 
 /**
- * Radial grouped layout:
- * Places Heroes, Neutral, and Villains along three cleanly separated arcs of a circle
- * centered at (0, 0). Returns top-left node positions (offset by half card size).
+ * Pick default focus character (highest degree)
+ */
+export function getDefaultFocusCharacter(characters = [], relationships = []) {
+  if (!characters.length) return null;
+  const deg = computeDegrees(characters, relationships);
+  return [...characters].sort((a, b) => (deg[b.id] || 0) - (deg[a.id] || 0))[0];
+}
+
+/**
+ * 1. Compact Force-Directed Clustered Layout (deterministic, zero-dependency)
+ * - Pulls connected characters close (~235px) into natural story clusters
+ * - Applies gentle faction zone gravity (Heroes left, Neutral center, Villains right)
+ * - Enforces rectangular bounding-box collision so cards NEVER overlap yet stay tight & readable
+ */
+function calculateForcePositions(characters, relationships, degrees) {
+  const positions = {};
+  const n = characters.length;
+  if (n === 0) return positions;
+  if (n === 1) {
+    positions[characters[0].id] = { x: -CARD_W / 2, y: -CARD_H / 2 };
+    return positions;
+  }
+
+  const groupAnchorX = { heroes: -340, neutral: 0, villains: 340 };
+
+  // Deterministic initial seed arranged cleanly by group + golden angle
+  const state = characters.map((c, idx) => {
+    const g = c.group || 'neutral';
+    const baseX = groupAnchorX[g] ?? 0;
+    const angle = idx * 2.39996; // golden angle radians
+    const spread = 120 + (idx % 5) * 45;
+    return {
+      id: c.id,
+      group: g,
+      degree: degrees[c.id] || 0,
+      x: baseX + Math.cos(angle) * spread,
+      y: Math.sin(angle) * spread,
+      vx: 0,
+      vy: 0,
+    };
+  });
+
+  const idxById = new Map(state.map((s, i) => [s.id, i]));
+  const links = relationships
+    .map((r) => ({ s: idxById.get(r.source), t: idxById.get(r.target) }))
+    .filter((l) => l.s !== undefined && l.t !== undefined && l.s !== l.t);
+
+  const BOX_W = 192; // card 152 + 40px horizontal breathing room
+  const BOX_H = 152; // card 114 + 38px vertical breathing room
+  const IDEAL_EDGE = 245;
+
+  for (let iter = 0; iter < 220; iter++) {
+    const cooling = 1 - iter / 240;
+
+    // 1. Gentle repulsion between all node pairs
+    for (let i = 0; i < n; i++) {
+      for (let j = i + 1; j < n; j++) {
+        const a = state[i];
+        const b = state[j];
+        const dx = b.x - a.x;
+        const dy = b.y - a.y;
+        const distSq = dx * dx + dy * dy + 1;
+        const dist = Math.sqrt(distSq);
+
+        // Soft inverse-distance repulsion (keeps unrelated nodes apart without flying away)
+        const rep = (16000 / distSq) * cooling;
+        const fx = (dx / dist) * rep;
+        const fy = (dy / dist) * rep;
+        a.vx -= fx;
+        a.vy -= fy;
+        b.vx += fx;
+        b.vy += fy;
+      }
+    }
+
+    // 2. Spring attraction along relationship edges
+    for (let k = 0; k < links.length; k++) {
+      const a = state[links[k].s];
+      const b = state[links[k].t];
+      const dx = b.x - a.x;
+      const dy = b.y - a.y;
+      const dist = Math.hypot(dx, dy) || 1;
+      const force = (dist - IDEAL_EDGE) * 0.045 * cooling;
+      const fx = (dx / dist) * force;
+      const fy = (dy / dist) * force;
+      a.vx += fx;
+      a.vy += fy;
+      b.vx -= fx;
+      b.vy -= fy;
+    }
+
+    // 3. Soft gravity toward center & group horizontal band (keeps overall layout compact)
+    for (let i = 0; i < n; i++) {
+      const a = state[i];
+      const targetX = (groupAnchorX[a.group] ?? 0) * 0.72;
+      a.vx += (targetX - a.x) * 0.014 * cooling;
+      a.vy += (0 - a.y) * 0.018 * cooling;
+    }
+
+    // 4. Integrate with damping
+    for (let i = 0; i < n; i++) {
+      const a = state[i];
+      a.vx *= 0.78;
+      a.vy *= 0.78;
+      a.x += Math.max(-40, Math.min(40, a.vx));
+      a.y += Math.max(-40, Math.min(40, a.vy));
+    }
+
+    // 5. Strict rectangular bounding-box collision resolution (zero overlapping cards!)
+    for (let i = 0; i < n; i++) {
+      for (let j = i + 1; j < n; j++) {
+        const a = state[i];
+        const b = state[j];
+        const dx = b.x - a.x;
+        const dy = b.y - a.y;
+        const overlapX = BOX_W - Math.abs(dx);
+        const overlapY = BOX_H - Math.abs(dy);
+
+        if (overlapX > 0 && overlapY > 0) {
+          if (overlapX < overlapY) {
+            const push = overlapX * 0.52 * (dx >= 0 ? 1 : -1);
+            a.x -= push;
+            b.x += push;
+          } else {
+            const push = overlapY * 0.52 * (dy >= 0 ? 1 : -1);
+            a.y -= push;
+            b.y += push;
+          }
+        }
+      }
+    }
+  }
+
+  // Re-center bounding box around (0, 0)
+  let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+  state.forEach((a) => {
+    if (a.x < minX) minX = a.x;
+    if (a.x > maxX) maxX = a.x;
+    if (a.y < minY) minY = a.y;
+    if (a.y > maxY) maxY = a.y;
+  });
+  const cx = (minX + maxX) / 2;
+  const cy = (minY + maxY) / 2;
+
+  state.forEach((a) => {
+    positions[a.id] = {
+      x: Math.round(a.x - cx - CARD_W / 2),
+      y: Math.round(a.y - cy - CARD_H / 2),
+    };
+  });
+
+  return positions;
+}
+
+/**
+ * 2. Compact Concentric Double-Ring Radial Layout:
+ * - For <= 12 characters: single compact ring
+ * - For > 12 characters: splits high-degree core characters onto an inner ring (R≈320)
+ *   and remaining characters onto an outer ring (R≈575), cutting total diameter nearly in half!
  */
 function calculateRadialPositions(characters, degrees) {
   const positions = {};
@@ -62,48 +215,57 @@ function calculateRadialPositions(characters, degrees) {
     return { positions, radius: 0 };
   }
 
-  // Group in visual order: Neutral (top), Villains (right), Heroes (left)
-  const orderedGroups = ['neutral', 'villains', 'heroes']
-    .map((key) => ({
-      key,
-      chars: characters
-        .filter((c) => (c.group || 'neutral') === key)
-        .sort((a, b) => (degrees[b.id] || 0) - (degrees[a.id] || 0)),
-    }))
-    .filter((g) => g.chars.length > 0);
+  const placeRing = (ringChars, minRadius) => {
+    if (!ringChars.length) return 0;
+    const orderedGroups = ['neutral', 'villains', 'heroes']
+      .map((key) => ({
+        key,
+        chars: ringChars
+          .filter((c) => (c.group || 'neutral') === key)
+          .sort((a, b) => (degrees[b.id] || 0) - (degrees[a.id] || 0)),
+      }))
+      .filter((g) => g.chars.length > 0);
 
-  const numGroups = orderedGroups.length;
-  const gapAngle = numGroups > 1 ? 0.24 : 0; // ~14 deg visual separation between faction arcs
-  const usableAngle = Math.PI * 2 - gapAngle * numGroups;
+    const numGroups = orderedGroups.length;
+    const gapAngle = numGroups > 1 ? 0.18 : 0;
+    const usableAngle = Math.PI * 2 - gapAngle * numGroups;
+    const r = Math.max(minRadius, Math.round((ringChars.length * 182) / usableAngle));
+    let angle = -Math.PI * 0.72;
 
-  // Choose radius so adjacent nodes along the circumference always have generous spacing
-  const minArcPerNode = 195;
-  const radius = Math.max(360, Math.round((total * minArcPerNode) / usableAngle));
-
-  // Start near top-left so Neutral sits across the top, Villains on the right, Heroes on the left
-  let angle = -Math.PI * 0.72;
-
-  orderedGroups.forEach((group) => {
-    const groupSpan = (group.chars.length / total) * usableAngle;
-    const step = groupSpan / group.chars.length;
-
-    group.chars.forEach((c, idx) => {
-      const theta = angle + step * (idx + 0.5);
-      positions[c.id] = {
-        x: Math.cos(theta) * radius - CARD_W / 2,
-        y: Math.sin(theta) * radius - CARD_H / 2,
-      };
+    orderedGroups.forEach((group) => {
+      const span = (group.chars.length / ringChars.length) * usableAngle;
+      const step = span / group.chars.length;
+      group.chars.forEach((c, idx) => {
+        const theta = angle + step * (idx + 0.5);
+        positions[c.id] = {
+          x: Math.round(Math.cos(theta) * r - CARD_W / 2),
+          y: Math.round(Math.sin(theta) * r - CARD_H / 2),
+        };
+      });
+      angle += span + gapAngle;
     });
+    return r;
+  };
 
-    angle += groupSpan + gapAngle;
-  });
+  if (total <= 12) {
+    const r = placeRing(characters, 270);
+    return { positions, radius: r };
+  }
 
-  return { positions, radius };
+  // Split into inner ring (~36% highest degree) and outer ring (~64%)
+  const sorted = [...characters].sort((a, b) => (degrees[b.id] || 0) - (degrees[a.id] || 0));
+  const innerCount = Math.max(6, Math.min(10, Math.round(total * 0.35)));
+  const innerChars = sorted.slice(0, innerCount);
+  const outerChars = sorted.slice(innerCount);
+
+  const innerR = placeRing(innerChars, 290);
+  const outerR = placeRing(outerChars, innerR + 235);
+  return { positions, radius: outerR };
 }
 
 /**
- * Ego-centric focus layout:
- * Center character sits at (0, 0); directly connected neighbors sit on an evenly spaced outer ring.
+ * 3. Ego-Centric Focus Layout:
+ * Center character sits at (0, 0); directly connected neighbors sit on a compact outer ring.
  */
 function calculateFocusPositions(centerChar, neighbors) {
   const positions = {};
@@ -112,14 +274,14 @@ function calculateFocusPositions(centerChar, neighbors) {
   const count = neighbors.length;
   if (count === 0) return { positions, radius: 0 };
 
-  const radius = Math.max(320, Math.round((count * 225) / (Math.PI * 2)));
-  const startAngle = -Math.PI / 2; // 12 o'clock
+  const radius = Math.max(270, Math.round((count * 205) / (Math.PI * 2)));
+  const startAngle = -Math.PI / 2;
 
   neighbors.forEach((c, i) => {
     const theta = startAngle + (i / count) * Math.PI * 2;
     positions[c.id] = {
-      x: Math.cos(theta) * radius - CARD_W / 2,
-      y: Math.sin(theta) * radius - CARD_H / 2,
+      x: Math.round(Math.cos(theta) * radius - CARD_W / 2),
+      y: Math.round(Math.sin(theta) * radius - CARD_H / 2),
     };
   });
 
@@ -137,9 +299,10 @@ export function buildGraph(storyData, options = {}) {
     eraFilter = 'all',
     groupFilter = 'all',
     relationshipFilter = 'all',
-    graphMode = 'radial',
+    graphMode = 'force',
     focusCharacterId = null,
-    activeNodeId = null,
+    selectedNodeId = null,
+    hoveredNodeId = null,
     hoveredEdgeId = null,
     showAllLabels = false,
   } = options;
@@ -147,22 +310,20 @@ export function buildGraph(storyData, options = {}) {
   const allCharacters = storyData.characters || [];
   const allRelationships = storyData.relationships || [];
 
-  // Filter relationships by type first
   const typedRelationships =
     relationshipFilter !== 'all'
       ? allRelationships.filter((r) => r.type === relationshipFilter)
       : allRelationships;
 
-  // ── Mode 2: Ego-Centric Focus View ──
+  // ── Mode: Ego-Centric Focus View ──
+  // IMPORTANT: centerChar NEVER reads hoveredNodeId so hovering outer nodes NEVER shifts layout or flickers!
   if (graphMode === 'focus' && allCharacters.length > 0) {
     const allDegrees = computeDegrees(allCharacters, allRelationships);
-    const defaultChar = [...allCharacters].sort(
-      (a, b) => (allDegrees[b.id] || 0) - (allDegrees[a.id] || 0)
-    )[0];
+    const defaultChar = getDefaultFocusCharacter(allCharacters, allRelationships);
 
     const centerChar =
       allCharacters.find((c) => c.id === focusCharacterId) ||
-      allCharacters.find((c) => c.id === activeNodeId) ||
+      allCharacters.find((c) => c.id === selectedNodeId) ||
       defaultChar;
 
     const focusRels = typedRelationships.filter(
@@ -179,7 +340,7 @@ export function buildGraph(storyData, options = {}) {
     const focusChars = [centerChar, ...neighbors];
 
     const hoveredNeighborId =
-      activeNodeId && activeNodeId !== centerChar.id ? activeNodeId : null;
+      hoveredNodeId && hoveredNodeId !== centerChar.id ? hoveredNodeId : null;
 
     const nodes = focusChars.map((c) => {
       const isCenter = c.id === centerChar.id;
@@ -213,8 +374,7 @@ export function buildGraph(storyData, options = {}) {
         (Boolean(hoveredEdgeId) && hoveredEdgeId !== edgeId) ||
         (Boolean(hoveredNeighborId) && otherId !== hoveredNeighborId);
 
-      // Stagger label positions slightly when there are many spokes to guarantee zero overlap
-      const labelT = focusRels.length > 6 ? (i % 2 === 0 ? 0.46 : 0.6) : 0.52;
+      const labelT = focusRels.length > 6 ? (i % 2 === 0 ? 0.45 : 0.6) : 0.52;
 
       return {
         id: edgeId,
@@ -244,7 +404,7 @@ export function buildGraph(storyData, options = {}) {
     return { nodes, edges, resolvedFocusId: centerChar.id };
   }
 
-  // ── Mode 1: Radial Grouped Overview ──
+  // ── Modes: Compact Force Cluster ('force') & Concentric Double-Ring Radial ('radial') ──
   let characters = allCharacters;
   if (eraFilter !== 'all') {
     characters = characters.filter((c) => c.era === eraFilter);
@@ -259,9 +419,12 @@ export function buildGraph(storyData, options = {}) {
   );
 
   const degrees = computeDegrees(characters, relationships);
-  const { positions } = calculateRadialPositions(characters, degrees);
+  const positions =
+    graphMode === 'radial'
+      ? calculateRadialPositions(characters, degrees).positions
+      : calculateForcePositions(characters, relationships, degrees);
 
-  // Determine Spotlight set (1-hop neighborhood of activeNodeId or endpoints of hoveredEdgeId)
+  const activeNodeId = hoveredNodeId || selectedNodeId || null;
   const spotlightNodes = new Set();
   const spotlightEdges = new Set();
   const hasSpotlight = Boolean(activeNodeId && charIds.has(activeNodeId)) || Boolean(hoveredEdgeId);
@@ -306,6 +469,8 @@ export function buildGraph(storyData, options = {}) {
     };
   });
 
+  const edgeMode = graphMode === 'radial' ? 'radial' : 'force';
+
   const edges = relationships.map((r, i) => {
     const edgeId = `e-${r.source}-${r.target}-${i}`;
     const style = EDGE_STYLES[r.type] || EDGE_STYLES.professional;
@@ -329,9 +494,10 @@ export function buildGraph(storyData, options = {}) {
       data: {
         relationship: r,
         lang,
-        mode: 'radial',
+        mode: edgeMode,
         center: { x: 0, y: 0 },
-        bend: 0.58,
+        bend: 0.48,
+        curveSign: i % 2 === 0 ? 1 : -1,
         isHighlighted,
         isDimmed,
         showLabel: showAllLabels || isHighlighted,

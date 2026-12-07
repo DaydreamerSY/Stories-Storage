@@ -47,7 +47,7 @@ const useStore = create((set) => ({
       hoveredNode: null,
       hoveredEdgeId: null,
       panelOpen: false,
-      graphMode: 'radial',
+      graphMode: 'force',
       focusCharacterId: null,
       eraFilter: 'all',
       groupFilter: 'all',
@@ -70,9 +70,9 @@ const useStore = create((set) => ({
   hoveredEdgeId: null,
   setHoveredEdgeId: (edgeId) => set({ hoveredEdgeId: edgeId }),
 
-  // Graph view mode: 'radial' (overview) | 'focus' (ego-centric 1-hop)
-  graphMode: 'radial',
-  setGraphMode: (mode) => set({ graphMode: mode }),
+  // Graph view mode: 'force' | 'radial' | 'focus' | 'arc' | 'matrix'
+  graphMode: 'force',
+  setGraphMode: (mode) => set({ graphMode: mode, hoveredNode: null, hoveredEdgeId: null }),
 
   focusCharacterId: null,
   setFocusCharacterId: (id) => set({ focusCharacterId: id }),
@@ -89,7 +89,7 @@ const useStore = create((set) => ({
 
   exitFocusMode: () =>
     set({
-      graphMode: 'radial',
+      graphMode: 'force',
       focusCharacterId: null,
       hoveredNode: null,
       hoveredEdgeId: null,

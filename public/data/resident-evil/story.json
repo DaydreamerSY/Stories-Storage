@@ -199,11 +199,11 @@
       "name": "Chris Redfield",
       "role": "protagonist",
       "group": "heroes",
-      "avatar": "",
+      "avatar": "avatars/resident-evil/chris-redfield.webp",
       "color": "#2563EB",
       "bio": {
-        "en": "S.T.A.R.S. Alpha Team member turned BSAA co-founder. Chris is the franchise's most enduring hero — a decorated soldier driven by duty and loyalty to his teammates. He confronts Wesker across 15 years, ultimately killing him in a volcano in 2009.",
-        "vi": "Thành viên S.T.A.R.S. Alpha Team, sau trở thành đồng sáng lập BSAA. Chris là anh hùng bền bỉ nhất của series — một chiến binh được tôn vinh, luôn hành động vì nghĩa vụ và lòng trung thành với đồng đội. Anh đối đầu với Wesker suốt 15 năm, cuối cùng tiêu diệt hắn trong núi lửa năm 2009."
+        "en": "S.T.A.R.S. Alpha Team point man turned BSAA co-founder and field commander. The franchise's most enduring hero — a decorated soldier driven by duty and loyalty. Survived the Mansion Incident (RE1), killed Wesker in a volcano (RE5), and led the unsanctioned operation against Mother Miranda in Romania (RE Village). His 15-year confrontation with Wesker is the series' longest antagonist thread. In RE Village, his team's raid on the Winters household was a deliberate misdirection — he was targeting Miranda, who had replaced Mia. BSAA was later discovered to be deploying bioweapons of their own, complicating Chris's institutional loyalty.",
+        "vi": "Xạ thủ của S.T.A.R.S. Alpha Team, sau trở thành đồng sáng lập và chỉ huy thực địa BSAA. Anh hùng bền bỉ nhất của franchise — chiến binh được tôn vinh, luôn hành động vì nghĩa vụ và lòng trung thành. Sống sót qua Sự cố Dinh thự (RE1), tiêu diệt Wesker trong núi lửa (RE5), và chỉ huy chiến dịch không được phép chống Mother Miranda tại Romania (RE Village). Cuộc đối đầu 15 năm với Wesker là sợi chỉ phản diện dài nhất series. Trong RE Village, vụ đột kích nhà Winters của đội anh là đánh lạc hướng có chủ đích — anh nhắm vào Miranda, người đã thay thế Mia. Sau đó phát hiện BSAA đang triển khai B.O.W. (Vũ khí sinh học hữu cơ) của riêng họ, làm phức tạp lòng trung thành thể chế của Chris."
       },
       "stats": {
         "firstAppearance": "RE1 (1998)",
@@ -213,8 +213,8 @@
           "vi": "Còn hoạt động"
         },
         "keyTraits": {
-          "en": "Leadership, Combat expertise, Unwavering loyalty",
-          "vi": "Khả năng lãnh đạo, Chuyên gia chiến đấu, Lòng trung thành vững chắc"
+          "en": "Leadership, Combat expertise, Unwavering duty, 15-year Wesker vendetta",
+          "vi": "Khả năng lãnh đạo, Chuyên gia chiến đấu, Nghĩa vụ vững chắc, Mối thù 15 năm với Wesker"
         }
       },
       "appearances": [
@@ -224,7 +224,8 @@
         "re6",
         "re7",
         "re-village",
-        "revelations1"
+        "revelations1",
+        "code-veronica"
       ],
       "era": "umbrella-era"
     },
@@ -233,25 +234,22 @@
       "name": "Leon S. Kennedy",
       "role": "protagonist",
       "group": "heroes",
-      "avatar": "",
+      "avatar": "avatars/resident-evil/leon-kennedy.webp",
       "color": "#7C3AED",
       "bio": {
-        "en": "Rookie cop who arrives in Raccoon City on his first day, only to face a zombie apocalypse. Survives to become an elite U.S. government agent. His complicated relationship with Ada Wong spans the entire series.",
-        "vi": "Cảnh sát tập sự đến Raccoon City vào ngày đầu tiên, chỉ để đối mặt với đại dịch zombie. Sống sót và trở thành đặc vụ tinh nhuệ của chính phủ Mỹ. Mối quan hệ phức tạp với Ada Wong kéo dài suốt cả series."
+        "en": "Rookie cop who arrived in Raccoon City on his first day as RPD officer, only to face a citywide zombie outbreak. Met Claire Redfield and protected 12-year-old Sherry Birkin during the escape. Encountered Ada Wong — their complicated romance spans the entire series. Became an elite U.S. government agent (DSO). In RE4, rescued President's daughter Ashley Graham from the Los Illuminados cult in rural Spain, where Las Plagas parasites replaced zombies with mind-controlled hosts. Ada operated in the background on Wesker's orders. In RE6, fought the C-Virus outbreak across multiple continents.",
+        "vi": "Cảnh sát tập sự đến Raccoon City vào ngày đầu tiên làm sĩ quan RPD, chỉ để đối mặt với dịch bệnh bùng phát zombie toàn thành phố. Gặp Claire Redfield và bảo vệ Sherry Birkin 12 tuổi trong cuộc chạy trốn. Gặp Ada Wong — mối tình phức tạp kéo dài suốt cả series. Trở thành đặc vụ tinh nhuệ chính phủ Mỹ (DSO). Trong RE4, giải cứu con gái Tổng thống Ashley Graham khỏi giáo phái Los Illuminados tại vùng nông thôn Tây Ban Nha, nơi Las Plagas thay thế zombie bằng vật chủ bị kiểm soát tâm trí. Ada hoạt động ngầm theo lệnh của Wesker. Trong RE6, chiến đấu chống dịch bệnh bùng phát C-Virus xuyên nhiều châu lục."
       },
       "stats": {
         "firstAppearance": "RE2 (1998)",
-        "affiliation": {
-          "en": "RPD → U.S. Government → DSO",
-          "vi": "RPD → Chính phủ Mỹ → DSO"
-        },
+        "affiliation": "RPD → U.S. Government → DSO",
         "status": {
           "en": "Active (Veteran)",
           "vi": "Còn hoạt động (Cựu binh)"
         },
         "keyTraits": {
-          "en": "Resourcefulness, Marksmanship, Dry humor",
-          "vi": "Tháo vát, Thiện xạ, Hài hước kiểu tỉnh bơ"
+          "en": "Resourcefulness, Marksmanship, Ada Wong entanglement, Survivor's weariness",
+          "vi": "Tháo vát, Thiện xạ, Mối quan hệ phức tạp với Ada Wong, Mệt mỏi của người sống sót"
         }
       },
       "appearances": [
@@ -267,11 +265,11 @@
       "name": "Jill Valentine",
       "role": "protagonist",
       "group": "heroes",
-      "avatar": "",
+      "avatar": "avatars/resident-evil/jill-valentine.webp",
       "color": "#0891B2",
       "bio": {
-        "en": "S.T.A.R.S. member and master of unlocking. Survived both the Mansion Incident and Nemesis pursuit. Captured and mind-controlled by Wesker for years before being rescued by Chris in 2009.",
-        "vi": "Thành viên S.T.A.R.S., chuyên gia mở khóa. Sống sót qua cả Sự cố Dinh thự lẫn cuộc truy đuổi của Nemesis. Bị Wesker bắt và kiểm soát tâm trí trong nhiều năm trước khi được Chris giải cứu năm 2009."
+        "en": "S.T.A.R.S. Alpha Team member and explosives/lockpicking specialist. Survived the Mansion Incident (RE1). In RE3, hunted relentlessly by Nemesis — a Tyrant specifically deployed to eliminate S.T.A.R.S. survivors — through Raccoon City. Escaped just before the nuclear strike. After she and Chris attacked Spencer's estate, Wesker captured her when she fell off a cliff pushing Wesker to save Chris. Presumed dead for years. Wesker fitted her with a mind-control device and used her as a weapon against BSAA. Chris and Sheva freed her during RE5 in Africa.",
+        "vi": "Thành viên S.T.A.R.S. Alpha Team, chuyên gia chất nổ và mở khóa. Sống sót qua Sự cố Dinh thự (RE1). Trong RE3, bị Nemesis — một Tyrant được triển khai đặc biệt để tiêu diệt người sống sót S.T.A.R.S. — truy đuổi không ngừng nghỉ xuyên Raccoon City. Thoát ra ngay trước khi tên lửa hạt nhân phóng. Sau khi cô và Chris tấn công dinh thự Spencer, Wesker bắt cô khi cô ngã khỏi vách đá trong lúc đẩy Wesker để cứu Chris. Bị cho là đã chết trong nhiều năm. Wesker gắn thiết bị kiểm soát tâm trí và sử dụng cô làm vũ khí chống BSAA. Chris và Sheva giải cứu cô trong RE5 tại châu Phi."
       },
       "stats": {
         "firstAppearance": "RE1 (1998)",
@@ -281,8 +279,8 @@
           "vi": "Còn hoạt động"
         },
         "keyTraits": {
-          "en": "Lockpicking, Tactical mind, Resilience",
-          "vi": "Mở khóa, Tư duy chiến thuật, Bền bỉ"
+          "en": "Lockpicking, Tactical mind, Nemesis survivor, Wesker mind-control victim",
+          "vi": "Mở khóa, Tư duy chiến thuật, Sống sót khỏi Nemesis, Nạn nhân kiểm soát tâm trí của Wesker"
         }
       },
       "appearances": [
@@ -298,11 +296,11 @@
       "name": "Claire Redfield",
       "role": "protagonist",
       "group": "heroes",
-      "avatar": "",
+      "avatar": "avatars/resident-evil/claire-redfield.webp",
       "color": "#DC2626",
       "bio": {
-        "en": "Chris's younger sister. A civilian college student who arrives in Raccoon City searching for her brother. Becomes a resourceful fighter and protective figure, especially for Sherry Birkin. Later works for TerraSave NGO.",
-        "vi": "Em gái của Chris. Sinh viên đại học đến Raccoon City tìm anh trai. Trở thành chiến binh tháo vát và người bảo vệ, đặc biệt với Sherry Birkin. Sau này làm việc cho tổ chức phi chính phủ TerraSave."
+        "en": "Chris's younger sister. A civilian college student who arrived in Raccoon City searching for her brother, only to find the outbreak. Met Leon Kennedy. Found and protected 12-year-old Sherry Birkin — becoming a surrogate family figure. Escaped before the nuclear strike. In Code Veronica, captured on Rockfort Island, fought Alexia Ashford and T-Veronica virus. Later joined TerraSave, an NGO focused on aiding bioterrorism victims. In Revelations 2, captured on Sushestvovanie Island.",
+        "vi": "Em gái của Chris. Sinh viên đại học dân sự đến Raccoon City tìm anh trai, chỉ để phát hiện dịch bệnh bùng phát. Gặp Leon Kennedy. Tìm thấy và bảo vệ Sherry Birkin 12 tuổi — trở thành người gia đình thay thế. Thoát ra trước khi tên lửa hạt nhân phóng. Trong Code Veronica, bị bắt trên đảo Rockfort, chiến đấu với Alexia Ashford và T-Veronica virus. Sau đó gia nhập TerraSave, tổ chức phi chính phủ hỗ trợ nạn nhân khủng bố sinh học. Trong Revelations 2, bị bắt trên đảo Sushestvovanie."
       },
       "stats": {
         "firstAppearance": "RE2 (1998)",
@@ -312,8 +310,8 @@
           "vi": "Còn hoạt động"
         },
         "keyTraits": {
-          "en": "Compassion, Bravery, Protective instinct",
-          "vi": "Lòng trắc ẩn, Dũng cảm, Bản năng bảo vệ"
+          "en": "Compassion, Bravery, Protective instinct, Civilian-turned-fighter",
+          "vi": "Lòng trắc ẩn, Dũng cảm, Bản năng bảo vệ, Dân thường thành chiến binh"
         }
       },
       "appearances": [
@@ -328,11 +326,11 @@
       "name": "Ethan Winters",
       "role": "protagonist",
       "group": "heroes",
-      "avatar": "",
+      "avatar": "avatars/resident-evil/ethan-winters.webp",
       "color": "#6D28D9",
       "bio": {
-        "en": "An ordinary civilian engineer with no combat training. Driven entirely by love for his family. Killed by Jack Baker's hammer but sustained by the Mold — effectively undead throughout RE7 and Village. Sacrifices himself to destroy the Megamycete and save his daughter Rose.",
-        "vi": "Một kỹ sư dân thường không có huấn luyện chiến đấu. Hành động hoàn toàn vì tình yêu gia đình. Bị búa của Jack Baker giết nhưng được Mold duy trì sự sống — thực chất là không chết suốt RE7 và Village. Hy sinh bản thân để phá hủy Megamycete và cứu con gái Rose."
+        "en": "Civilian systems engineer with no combat training. Went to the Baker plantation in Dulvey, Louisiana to find his wife Mia, missing for 3 years. Jack Baker killed him with a sledgehammer early in RE7 — the Mold rebuilt his body. He was technically dead throughout both RE7 and RE Village without knowing it. Defeated Eveline with Chris's support. In RE Village, pursued his kidnapped daughter Rose through a Romanian village controlled by Mother Miranda and the Four Lords. Discovered Rose had been split into four flasks for Miranda's resurrection ceremony. Defeated all Four Lords and Miranda. His Mold-sustained body finally broke down irreparably. Sacrificed himself by detonating the Megamycete to save Rose. Death is final.",
+        "vi": "Kỹ sư hệ thống dân sự không có huấn luyện chiến đấu. Đi đến trang trại Baker ở Dulvey, Louisiana để tìm vợ Mia, mất tích 3 năm. Jack Baker giết anh bằng búa tạ ngay đầu RE7 — Mold (nấm) tái tạo lại cơ thể anh. Về mặt kỹ thuật anh đã chết suốt cả RE7 và RE Village mà không hề biết. Đánh bại Eveline với sự hỗ trợ của Chris. Trong RE Village, truy đuổi con gái bị bắt cóc Rose xuyên ngôi làng Romania do Mother Miranda và Tứ Lãnh Chúa kiểm soát. Phát hiện Rose đã bị chia thành 4 bình cho nghi lễ tái sinh của Miranda. Đánh bại cả Tứ Lãnh Chúa và Miranda. Cơ thể duy trì bởi Mold cuối cùng sụp đổ không thể phục hồi. Hy sinh bằng cách kích nổ Megamycete (nấm khổng lồ) để cứu Rose. Cái chết là vĩnh viễn."
       },
       "stats": {
         "firstAppearance": "RE7 (2017)",
@@ -341,12 +339,12 @@
           "vi": "Không (Dân thường)"
         },
         "status": {
-          "en": "Deceased (Sacrificed)",
-          "vi": "Đã chết (Hy sinh)"
+          "en": "Deceased (Sacrificed in RE Village, 2021)",
+          "vi": "Đã chết (Hy sinh trong RE Village, 2021)"
         },
         "keyTraits": {
-          "en": "Family devotion, Stubbornness, Mold regeneration",
-          "vi": "Tận tụy với gia đình, Bướng bỉnh, Tái sinh nhờ Mold"
+          "en": "Family devotion, Mold regeneration (unknowing), Civilian resilience, Final sacrifice",
+          "vi": "Tận tụy với gia đình, Tái sinh nhờ Mold (không biết), Sức bền dân thường, Sự hy sinh cuối cùng"
         }
       },
       "appearances": [
@@ -356,15 +354,78 @@
       "era": "winters-saga"
     },
     {
+      "id": "mia-winters",
+      "name": "Mia Winters",
+      "role": "supporting",
+      "group": "heroes",
+      "avatar": "avatars/resident-evil/mia-winters.webp",
+      "color": "#8B5CF6",
+      "bio": {
+        "en": "Ethan's wife — and secretly a covert operative for The Connections, a criminal syndicate that brokered bioweapons. Assigned as handler for Eveline (E-001) during transport on the ship Annabelle. Eveline lost control, infected the crew, and took over Mia's mind. The ship sank near Dulvey, Louisiana in 2014. The Baker family found Eveline and Mia — Eveline infected them and made them her 'family.' Mia was held as prisoner and puppet for 3 years until Ethan rescued her. In RE Village, the 'Mia' shot by Chris's team was actually Mother Miranda in disguise. The real Mia had been captured earlier by Miranda. She survives and is rescued at the end.",
+        "vi": "Vợ của Ethan — và bí mật là đặc vụ ngầm cho The Connections, tập đoàn tội phạm môi giới vũ khí sinh học. Được giao làm người hộ tống Eveline (E-001) trong quá trình vận chuyển trên tàu Annabelle. Eveline mất kiểm soát, lây nhiễm thủy thủ đoàn, và kiểm soát tâm trí Mia. Tàu chìm gần Dulvey, Louisiana năm 2014. Gia đình Baker tìm thấy Eveline và Mia — Eveline lây nhiễm họ và biến họ thành 'gia đình' của mình. Mia bị giam giữ làm tù nhân và con rối suốt 3 năm cho đến khi Ethan giải cứu. Trong RE Village, 'Mia' bị đội Chris bắn thực chất là Mother Miranda ngụy trang. Mia thật đã bị Miranda bắt từ trước. Cô sống sót và được giải cứu vào cuối sự kiện."
+      },
+      "stats": {
+        "firstAppearance": "RE7 (2017)",
+        "affiliation": {
+          "en": "The Connections (former) → Civilian",
+          "vi": "The Connections (cũ) → Dân thường"
+        },
+        "status": {
+          "en": "Alive",
+          "vi": "Còn sống"
+        },
+        "keyTraits": {
+          "en": "Hidden past, Connections operative, Eveline's handler, Deception survivor",
+          "vi": "Quá khứ bí mật, Đặc vụ The Connections, Người hộ tống Eveline, Sống sót qua lừa dối"
+        }
+      },
+      "appearances": [
+        "re7",
+        "re-village"
+      ],
+      "era": "winters-saga"
+    },
+    {
+      "id": "rose-winters",
+      "name": "Rose Winters",
+      "role": "protagonist",
+      "group": "heroes",
+      "avatar": "avatars/resident-evil/rose-winters.webp",
+      "color": "#A78BFA",
+      "bio": {
+        "en": "Daughter of Ethan and Mia Winters, born with innate Mold-based powers inherited from her parents' exposure — not infected after birth. As an infant in RE Village, kidnapped by Mother Miranda and split into four flasks for Miranda's ceremony to resurrect her dead daughter Eva using Rose as a genetic vessel. Saved by Ethan's sacrifice — he detonated the Megamycete. In Shadows of Rose DLC (~2037), as a teenager, enters the Megamycete's consciousness realm to cure her Mold powers. Confronts a surviving fragment of Miranda. Ultimately accepts her powers rather than removing them. The DLC ends with Leon picking her up at a cemetery.",
+        "vi": "Con gái của Ethan và Mia Winters, sinh ra đã có sức mạnh bẩm sinh từ Mold thừa hưởng từ sự phơi nhiễm của cha mẹ — không bị nhiễm sau khi sinh. Khi còn là trẻ sơ sinh trong RE Village, bị Mother Miranda bắt cóc và chia thành 4 bình cho nghi lễ tái sinh con gái đã chết Eva dùng Rose làm vật chủ gen. Được cứu nhờ sự hy sinh của Ethan — anh kích nổ Megamycete. Trong Shadows of Rose DLC (~2037), khi là thiếu niên, đi vào thế giới ý thức của Megamycete để chữa trị sức mạnh Mold. Đối mặt với mảnh hồn còn sống sót của Miranda. Cuối cùng chấp nhận sức mạnh thay vì loại bỏ. DLC kết thúc với Leon đón cô tại nghĩa trang."
+      },
+      "stats": {
+        "firstAppearance": "RE Village (2021)",
+        "affiliation": {
+          "en": "BSAA-affiliated (by ~2037)",
+          "vi": "Liên kết BSAA (tính đến ~2037)"
+        },
+        "status": {
+          "en": "Active",
+          "vi": "Còn hoạt động"
+        },
+        "keyTraits": {
+          "en": "Innate Mold powers, Father's legacy, New generation, Acceptance arc",
+          "vi": "Sức mạnh Mold bẩm sinh, Di sản của cha, Thế hệ mới, Hành trình chấp nhận bản thân"
+        }
+      },
+      "appearances": [
+        "re-village"
+      ],
+      "era": "new-generation"
+    },
+    {
       "id": "ada-wong",
       "name": "Ada Wong",
       "role": "anti-hero",
       "group": "neutral",
-      "avatar": "",
+      "avatar": "avatars/resident-evil/ada-wong.webp",
       "color": "#E11D48",
       "bio": {
-        "en": "Freelance spy working for mysterious clients including Wesker. Morally ambiguous throughout the series — she completes her missions but repeatedly saves Leon when she doesn't need to. Her true loyalties remain unknown.",
-        "vi": "Gián điệp tự do làm việc cho các khách hàng bí ẩn bao gồm Wesker. Đạo đức mập mờ suốt series — cô hoàn thành nhiệm vụ nhưng liên tục cứu Leon khi không cần thiết. Lòng trung thành thật sự vẫn là bí ẩn."
+        "en": "Freelance spy whose real name remains permanently unknown — 'Ada Wong' is an alias. In RE2, arrived in Raccoon City posing as a civilian to steal the G-Virus sample. Met Leon; they developed feelings. She was shot and fell — Leon believed she died. She survived and escaped with the sample. In RE4, operated in Spain on Wesker's orders to retrieve a Dominant Las Plagas sample. Repeatedly saved Leon's life against mission objectives. Double-crossed Wesker — gave him a subordinate sample, kept the dominant one for her own client. In RE6, a clone of Ada was created by Carla Radames on Derek Simmons' orders. The real Ada hunted down the clone and Simmons while helping Chris, Leon, and Jake at various points.",
+        "vi": "Gián điệp tự do với tên thật vĩnh viễn không ai biết — 'Ada Wong' là bí danh. Trong RE2, đến Raccoon City giả dạng dân thường để đánh cắp mẫu G-Virus. Gặp Leon; họ nảy sinh tình cảm. Cô bị bắn và ngã — Leon tin cô đã chết. Cô sống sót và thoát ra với mẫu virus. Trong RE4, hoạt động tại Tây Ban Nha theo lệnh Wesker để lấy mẫu Las Plagas Dominant. Nhiều lần cứu mạng Leon trái với mục tiêu nhiệm vụ. Phản bội Wesker — đưa hắn mẫu phụ, giữ mẫu chính cho khách hàng riêng. Trong RE6, một bản sao của Ada được Carla Radames tạo ra theo lệnh Derek Simmons. Ada thật truy lùng bản sao và Simmons trong khi giúp Chris, Leon, và Jake ở nhiều thời điểm."
       },
       "stats": {
         "firstAppearance": "RE2 (1998)",
@@ -377,8 +438,8 @@
           "vi": "Còn hoạt động"
         },
         "keyTraits": {
-          "en": "Espionage, Deception, Grapple gun mastery",
-          "vi": "Gián điệp, Ngụy trang, Thành thạo súng móc"
+          "en": "Unknown true identity, Espionage mastery, Leon entanglement, Moral ambiguity",
+          "vi": "Danh tính thật không rõ, Bậc thầy gián điệp, Mối quan hệ phức tạp với Leon, Đạo đức mập mờ"
         }
       },
       "appearances": [
@@ -393,11 +454,11 @@
       "name": "Albert Wesker",
       "role": "antagonist",
       "group": "villains",
-      "avatar": "",
+      "avatar": "avatars/resident-evil/albert-wesker.webp",
       "color": "#1F2937",
       "bio": {
-        "en": "The franchise's primary antagonist. Begins as S.T.A.R.S. captain, secretly working for Umbrella. Gains superhuman abilities from a prototype virus. Plans to purge humanity with Uroboros. Killed by Chris and Sheva in a volcano eruption in 2009.",
-        "vi": "Kẻ phản diện chính của cả series. Bắt đầu là đội trưởng S.T.A.R.S., bí mật làm việc cho Umbrella. Có được siêu năng lực từ virus nguyên mẫu. Âm mưu thanh lọc nhân loại bằng Uroboros. Bị Chris và Sheva tiêu diệt trong núi lửa phun trào năm 2009."
+        "en": "The franchise's primary antagonist across 15 years. S.T.A.R.S. Alpha Team CAPTAIN — betrayed from within. One of Spencer's 'Wesker Children' — genetically engineered children injected with Progenitor virus variants. In RE1, led Alpha Team into the mansion as bait to collect combat data, then injected himself with a prototype virus, faking his death. Gained superhuman speed and strength. In RE4, operated from shadows, sent Ada to retrieve Las Plagas. Killed Spencer in 2006 after Spencer tried to reveal the Wesker Children truth. In RE5, partnered with Excella Gionne at Tricell. Plan: release Uroboros via missiles to force-evolve humanity. Captured and mind-controlled Jill as his weapon. Chris and Sheva confronted him in Kijuju, Africa. Final battle in a volcano — killed by rocket launchers while trapped in lava.",
+        "vi": "Kẻ phản diện chính của franchise suốt 15 năm. Đội trưởng S.T.A.R.S. Alpha Team — phản bội từ bên trong. Một trong những 'Wesker Children' của Spencer — trẻ em được kỹ thuật gen tiêm các biến thể Progenitor Virus. Trong RE1, dẫn Alpha Team vào dinh thự làm mồi nhử thu thập dữ liệu chiến đấu, rồi tự tiêm virus nguyên mẫu, giả chết. Có được tốc độ và sức mạnh siêu phàm. Trong RE4, hoạt động ngầm, cử Ada đi lấy Las Plagas. Giết Spencer năm 2006 khi Spencer cố tiết lộ sự thật về Wesker Children. Trong RE5, hợp tác với Excella Gionne tại Tricell. Kế hoạch: phóng Uroboros qua tên lửa để ép tiến hóa nhân loại. Bắt và kiểm soát tâm trí Jill làm vũ khí. Chris và Sheva đối đầu hắn tại Kijuju, châu Phi. Trận chiến cuối cùng trong núi lửa — bị tiêu diệt bằng rocket khi mắc kẹt trong dung nham."
       },
       "stats": {
         "firstAppearance": "RE1 (1998)",
@@ -406,12 +467,12 @@
           "vi": "Umbrella → Tricell → Độc lập"
         },
         "status": {
-          "en": "Deceased",
-          "vi": "Đã chết"
+          "en": "Deceased (Killed in volcano, RE5 2009)",
+          "vi": "Đã chết (Tiêu diệt trong núi lửa, RE5 2009)"
         },
         "keyTraits": {
-          "en": "Genius intellect, Superhuman speed, Megalomania",
-          "vi": "Trí tuệ thiên tài, Tốc độ siêu phàm, Cuồng vọng"
+          "en": "Genius intellect, Superhuman abilities, God complex, 15-year nemesis of Chris",
+          "vi": "Trí tuệ thiên tài, Siêu năng lực, Phức cảm thượng đế, Kẻ thù 15 năm của Chris"
         }
       },
       "appearances": [
@@ -423,15 +484,71 @@
       "era": "umbrella-era"
     },
     {
+      "id": "oswell-spencer",
+      "name": "Oswell E. Spencer",
+      "role": "antagonist",
+      "group": "villains",
+      "avatar": "avatars/resident-evil/oswell-spencer.webp",
+      "color": "#4A1942",
+      "bio": {
+        "en": "Co-founder of Umbrella Corporation (with Edward Ashford and James Marcus). Discovered the Progenitor Virus flower in West Africa in 1966 — the origin of ALL bioweapons in the franchise. CRITICAL: Spencer studied under Mother Miranda in Europe. Miranda showed him the Progenitor flower. Spencer took the knowledge and built Umbrella without crediting Miranda. Created the Wesker Children project — selected genetically promising children, injected them with Progenitor variants. Most died; Albert survived as the 'success.' Spencer's goal was not just profit — he wanted to engineer a new race of superhumans with himself as god. Killed by his own creation: Wesker impaled him at his estate in 2006 after Spencer tried to reveal the truth about the Wesker Children project.",
+        "vi": "Đồng sáng lập Umbrella Corporation (cùng Edward Ashford và James Marcus). Phát hiện hoa Progenitor Virus ở Tây Phi năm 1966 — nguồn gốc của MỌI vũ khí sinh học trong franchise. QUAN TRỌNG: Spencer từng học dưới trướng Mother Miranda ở châu Âu. Miranda chỉ cho ông hoa Progenitor. Spencer lấy kiến thức và xây dựng Umbrella mà không ghi công Miranda. Tạo ra dự án Wesker Children — chọn lọc trẻ em có tiềm năng gen, tiêm các biến thể Progenitor. Hầu hết chết; Albert sống sót như 'thành công.' Mục tiêu của Spencer không chỉ là lợi nhuận — ông muốn tạo ra chủng người siêu đẳng mới với mình là thượng đế. Bị chính tạo vật giết: Wesker đâm xuyên ông tại dinh thự năm 2006 khi Spencer cố tiết lộ sự thật về dự án Wesker Children."
+      },
+      "stats": {
+        "firstAppearance": "RE5 (2009, mentioned earlier)",
+        "affiliation": "Umbrella Corporation (Founder)",
+        "status": {
+          "en": "Deceased (Killed by Wesker, 2006)",
+          "vi": "Đã chết (Bị Wesker giết, 2006)"
+        },
+        "keyTraits": {
+          "en": "Visionary megalomaniac, Miranda's student, Wesker Children creator, Eugenics obsession",
+          "vi": "Kẻ cuồng vọng có tầm nhìn, Học trò Miranda, Người tạo dự án Wesker Children, Ám ảnh ưu sinh"
+        }
+      },
+      "appearances": [
+        "re5"
+      ],
+      "era": "umbrella-era"
+    },
+    {
+      "id": "william-birkin",
+      "name": "William Birkin",
+      "role": "antagonist",
+      "group": "villains",
+      "avatar": "avatars/resident-evil/william-birkin.webp",
+      "color": "#7C2D12",
+      "bio": {
+        "en": "Umbrella's chief virologist and creator of the G-Virus — a pathogen causing aggressive mutation distinct from T-Virus zombification. Close research partner with Wesker at Umbrella's Raccoon City underground lab. When Umbrella sent soldiers to seize his G-Virus research, they shot him. Dying, he self-injected the G-Virus and mutated into progressively more grotesque forms (G-1 through G-5) throughout RE2. His rampage through the sewers indirectly caused the T-Virus to leak into Raccoon City's water supply, triggering the citywide outbreak that killed 100,000+ people. Father of Sherry Birkin — the G-Virus gave her regenerative antibodies. His wife Annette also died in RE2 trying to stop the G-Virus spread.",
+        "vi": "Trưởng nhóm virus học của Umbrella và người tạo ra G-Virus — mầm bệnh gây đột biến hung hãn, khác với sự zombie hóa của T-Virus. Đồng nghiệp nghiên cứu thân thiết với Wesker tại phòng thí nghiệm ngầm Raccoon City của Umbrella. Khi Umbrella cử lính đến chiếm đoạt nghiên cứu G-Virus, họ bắn ông. Đang hấp hối, ông tự tiêm G-Virus và đột biến thành những hình dạng ngày càng quái dị (G-1 đến G-5) suốt RE2. Cuộc điên cuồng của ông qua hệ thống cống ngầm gián tiếp khiến T-Virus rò rỉ vào nguồn nước Raccoon City, gây ra dịch bệnh bùng phát toàn thành phố giết chết hơn 100.000 người. Cha của Sherry Birkin — G-Virus cho cô kháng thể tái sinh. Vợ ông Annette cũng chết trong RE2 khi cố ngăn chặn sự lan truyền G-Virus."
+      },
+      "stats": {
+        "firstAppearance": "RE2 (1998)",
+        "affiliation": "Umbrella Corporation",
+        "status": {
+          "en": "Deceased (RE2, 1998)",
+          "vi": "Đã chết (RE2, 1998)"
+        },
+        "keyTraits": {
+          "en": "Virology genius, G-Virus creator, Indirect cause of Raccoon City outbreak, Tragic self-destruction",
+          "vi": "Thiên tài virus học, Người tạo G-Virus, Nguyên nhân gián tiếp dịch bệnh Raccoon City, Tự hủy bi kịch"
+        }
+      },
+      "appearances": [
+        "re2"
+      ],
+      "era": "umbrella-era"
+    },
+    {
       "id": "mother-miranda",
       "name": "Mother Miranda",
       "role": "antagonist",
       "group": "villains",
-      "avatar": "",
+      "avatar": "avatars/resident-evil/mother-miranda.webp",
       "color": "#78350F",
       "bio": {
-        "en": "Village elder and cult leader. Lost her daughter Eva to the Spanish Flu in 1919 and spent a century trying to resurrect her using the Megamycete. She is the origin of all Progenitor virus research — Spencer studied under her. Killed by Chris in 2021.",
-        "vi": "Trưởng lão và giáo chủ của ngôi làng. Mất con gái Eva vì Cúm Tây Ban Nha năm 1919 và dành cả thế kỷ cố gắng hồi sinh con bằng Megamycete. Bà là nguồn gốc của mọi nghiên cứu virus Progenitor — Spencer từng học dưới trướng bà. Bị Chris tiêu diệt năm 2021."
+        "en": "Village elder, cult leader, and scientist in a remote Romanian village. Lost her daughter Eva to the Spanish Flu in 1919 — this single event drives everything she does for over 100 years. Discovered the Megamycete beneath the village — a massive fungal superorganism capable of storing consciousness, absorbing memories, and creating parasites (Cadou). Used Cadou to experiment on villagers seeking a vessel to resurrect Eva. Created the Four Lords — villagers compatible enough with Cadou to gain powers but unsuitable as vessels. Spencer visited and studied under her; she showed him the Progenitor flower. Spencer took the knowledge to found Umbrella — Miranda predates Umbrella and is the true origin. Shapeshifter who impersonated Mia Winters to get close to Rose. Targeted Rose as the perfect vessel for Eva's resurrection. Killed by Ethan in RE Village.",
+        "vi": "Trưởng lão, giáo chủ, và nhà khoa học tại một ngôi làng hẻo lánh Romania. Mất con gái Eva vì Cúm Tây Ban Nha năm 1919 — sự kiện duy nhất này thúc đẩy mọi hành động của bà suốt hơn 100 năm. Phát hiện Megamycete bên dưới ngôi làng — siêu sinh vật nấm khổng lồ có khả năng lưu trữ ý thức, hấp thụ ký ức, và tạo ra ký sinh trùng (Cadou — ký sinh trùng từ Megamycete). Dùng Cadou thí nghiệm trên dân làng tìm vật chủ để tái sinh Eva. Tạo ra Tứ Lãnh Chúa — dân làng tương thích đủ với Cadou để có sức mạnh nhưng không phù hợp làm vật chủ. Spencer đến học dưới trướng bà; bà chỉ cho ông hoa Progenitor. Spencer lấy kiến thức đi sáng lập Umbrella — Miranda có trước Umbrella và là nguồn gốc thật sự. Có khả năng biến hình, giả dạng Mia Winters để tiếp cận Rose. Nhắm Rose làm vật chủ hoàn hảo cho sự tái sinh Eva. Bị Ethan tiêu diệt trong RE Village."
       },
       "stats": {
         "firstAppearance": "RE Village (2021)",
@@ -440,12 +557,167 @@
           "vi": "Ngôi Làng / Megamycete"
         },
         "status": {
+          "en": "Deceased (Killed by Ethan, RE Village 2021)",
+          "vi": "Đã chết (Bị Ethan tiêu diệt, RE Village 2021)"
+        },
+        "keyTraits": {
+          "en": "Shapeshifting, Mold mastery, Century-long grief, True origin of Umbrella's knowledge",
+          "vi": "Biến hình, Thống trị Mold, Nỗi đau mất mát trăm năm, Nguồn gốc thật sự kiến thức của Umbrella"
+        }
+      },
+      "appearances": [
+        "re-village"
+      ],
+      "era": "winters-saga"
+    },
+    {
+      "id": "eveline",
+      "name": "Eveline (E-001)",
+      "role": "antagonist",
+      "group": "villains",
+      "avatar": "avatars/resident-evil/eveline.webp",
+      "color": "#4C1D95",
+      "bio": {
+        "en": "A bioweapon created by The Connections — a criminal syndicate. Appears as a young girl (~10 years old) but is an engineered Mold organism designated E-001. Designed to infiltrate enemy groups by triggering a 'family' bonding instinct, mind-controlling people into believing she is their family. Being transported on the ship Annabelle with Mia Winters as handler. Lost control, infected the crew, sank the ship near Dulvey, Louisiana (2014). Baker family found her — she took control of all of them, creating her 'family.' Aged rapidly due to a design flaw — appeared elderly by RE7. Destroyed by Ethan using E-Necrotoxin provided by Chris's team. The Connections' Mold research traces back to Mother Miranda's work.",
+        "vi": "Một B.O.W. (Vũ khí sinh học hữu cơ) do The Connections tạo ra — tập đoàn tội phạm. Có hình dạng bé gái (~10 tuổi) nhưng thực chất là sinh vật Mold được thiết kế, mã hiệu E-001. Được tạo để xâm nhập nhóm đối phương bằng cách kích hoạt bản năng gắn kết 'gia đình,' kiểm soát tâm trí người khác tin cô là gia đình họ. Được vận chuyển trên tàu Annabelle với Mia Winters làm người hộ tống. Mất kiểm soát, lây nhiễm thủy thủ đoàn, đánh chìm tàu gần Dulvey, Louisiana (2014). Gia đình Baker tìm thấy — cô kiểm soát tất cả, tạo ra 'gia đình' của mình. Lão hóa nhanh do lỗi thiết kế — có hình dạng già cả vào thời điểm RE7. Bị Ethan tiêu diệt bằng E-Necrotoxin do đội Chris cung cấp. Nghiên cứu Mold của The Connections bắt nguồn từ công trình của Mother Miranda."
+      },
+      "stats": {
+        "firstAppearance": "RE7 (2017)",
+        "affiliation": {
+          "en": "The Connections (creation)",
+          "vi": "The Connections (tạo vật)"
+        },
+        "status": {
+          "en": "Deceased (Destroyed by Ethan, RE7 2017)",
+          "vi": "Đã chết (Bị Ethan tiêu diệt, RE7 2017)"
+        },
+        "keyTraits": {
+          "en": "Mind control via 'family' bonding, Mold organism, Rapid aging flaw, Weaponized loneliness",
+          "vi": "Kiểm soát tâm trí qua gắn kết 'gia đình', Sinh vật Mold, Lỗi lão hóa nhanh, Vũ khí hóa sự cô đơn"
+        }
+      },
+      "appearances": [
+        "re7"
+      ],
+      "era": "winters-saga"
+    },
+    {
+      "id": "lady-dimitrescu",
+      "name": "Lady Alcina Dimitrescu",
+      "role": "antagonist",
+      "group": "villains",
+      "avatar": "avatars/resident-evil/lady-dimitrescu.webp",
+      "color": "#831843",
+      "bio": {
+        "en": "One of the Four Lords serving Mother Miranda. Tall, aristocratic, vampire-like noblewoman ruling Castle Dimitrescu. Originally a villager with a hereditary blood disease. Miranda implanted Cadou — she transformed into a predator requiring human blood to survive. Her three 'daughters' (Bela, Cassandra, Daniela) were actually insect swarms given human form by Cadou. Guarded one of Rose's flasks. Killed by Ethan in RE Village.",
+        "vi": "Một trong Tứ Lãnh Chúa phục vụ Mother Miranda. Quý tộc cao lớn, phong cách ma cà rồng, cai trị lâu đài Dimitrescu. Nguyên là dân làng mắc bệnh máu di truyền. Miranda cấy Cadou — bà biến thành kẻ săn mồi cần máu người để sống. Ba 'con gái' (Bela, Cassandra, Daniela) thực chất là bầy côn trùng được Cadou cho hình dạng con người. Canh giữ một trong các bình chứa Rose. Bị Ethan tiêu diệt trong RE Village."
+      },
+      "stats": {
+        "firstAppearance": "RE Village (2021)",
+        "affiliation": {
+          "en": "Four Lords / Mother Miranda",
+          "vi": "Tứ Lãnh Chúa / Mother Miranda"
+        },
+        "status": {
           "en": "Deceased",
           "vi": "Đã chết"
         },
         "keyTraits": {
-          "en": "Shapeshifting, Mold mastery, Century-long obsession",
-          "vi": "Biến hình, Thống trị Mold, Nỗi ám ảnh trăm năm"
+          "en": "Blood consumption, Cadou mutation, Insect-daughters, Castle ruler",
+          "vi": "Hút máu, Đột biến Cadou, Con gái côn trùng, Cai trị lâu đài"
+        }
+      },
+      "appearances": [
+        "re-village"
+      ],
+      "era": "winters-saga"
+    },
+    {
+      "id": "karl-heisenberg",
+      "name": "Karl Heisenberg",
+      "role": "antagonist",
+      "group": "villains",
+      "avatar": "avatars/resident-evil/karl-heisenberg.webp",
+      "color": "#374151",
+      "bio": {
+        "en": "One of the Four Lords. Controls metal and magnetic fields through Cadou mutation. Operates a factory where he builds mechanical-biological hybrid soldiers. UNIQUE among the Four Lords: secretly despised Miranda and plotted to overthrow her. Attempted to recruit Ethan as an ally, offering to use Rose's power as leverage. Ethan refused. The most narratively interesting Lord — the one who could have been an ally. Killed by Ethan in RE Village.",
+        "vi": "Một trong Tứ Lãnh Chúa. Điều khiển kim loại và từ trường qua đột biến Cadou. Vận hành nhà máy nơi hắn tạo ra binh sĩ lai cơ khí-sinh học. ĐẶC BIỆT trong Tứ Lãnh Chúa: bí mật căm ghét Miranda và âm mưu lật đổ bà. Cố tuyển Ethan làm đồng minh, đề nghị dùng sức mạnh Rose làm đòn bẩy. Ethan từ chối. Lãnh Chúa thú vị nhất về mặt cốt truyện — người có thể đã trở thành đồng minh. Bị Ethan tiêu diệt trong RE Village."
+      },
+      "stats": {
+        "firstAppearance": "RE Village (2021)",
+        "affiliation": {
+          "en": "Four Lords / Anti-Miranda (secret)",
+          "vi": "Tứ Lãnh Chúa / Chống Miranda (bí mật)"
+        },
+        "status": {
+          "en": "Deceased",
+          "vi": "Đã chết"
+        },
+        "keyTraits": {
+          "en": "Magnetic powers, Factory operator, Miranda rebel, Potential ally",
+          "vi": "Sức mạnh từ trường, Vận hành nhà máy, Phản loạn Miranda, Đồng minh tiềm năng"
+        }
+      },
+      "appearances": [
+        "re-village"
+      ],
+      "era": "winters-saga"
+    },
+    {
+      "id": "salvatore-moreau",
+      "name": "Salvatore Moreau",
+      "role": "antagonist",
+      "group": "villains",
+      "avatar": "avatars/resident-evil/salvatore-moreau.webp",
+      "color": "#065F46",
+      "bio": {
+        "en": "One of the Four Lords. The most pitiful — Cadou mutation left him with a grotesque, fish-like form. Lives in a reservoir area. Desperately craves Miranda's approval, seeing her as a mother figure. Guards one of Rose's flasks. Killed by Ethan in RE Village.",
+        "vi": "Một trong Tứ Lãnh Chúa. Đáng thương nhất — đột biến Cadou khiến hắn có hình dạng quái dị như cá. Sống ở khu vực hồ chứa. Khao khát tuyệt vọng sự chấp thuận của Miranda, coi bà như mẹ. Canh giữ một trong các bình chứa Rose. Bị Ethan tiêu diệt trong RE Village."
+      },
+      "stats": {
+        "firstAppearance": "RE Village (2021)",
+        "affiliation": {
+          "en": "Four Lords / Mother Miranda",
+          "vi": "Tứ Lãnh Chúa / Mother Miranda"
+        },
+        "status": {
+          "en": "Deceased",
+          "vi": "Đã chết"
+        },
+        "keyTraits": {
+          "en": "Fish-like mutation, Miranda devotion, Reservoir territory, Tragic figure",
+          "vi": "Đột biến dạng cá, Sùng bái Miranda, Lãnh thổ hồ chứa, Nhân vật bi kịch"
+        }
+      },
+      "appearances": [
+        "re-village"
+      ],
+      "era": "winters-saga"
+    },
+    {
+      "id": "donna-beneviento",
+      "name": "Donna Beneviento",
+      "role": "antagonist",
+      "group": "villains",
+      "avatar": "avatars/resident-evil/donna-beneviento.webp",
+      "color": "#1E293B",
+      "bio": {
+        "en": "One of the Four Lords. Controls a doll named Angie — never speaks directly, communicating only through the doll. Cadou gave her power over hallucinations and plants. Ethan's encounter with her is the most psychologically disturbing in the game — she traps him in hallucinatory scenarios. Guards one of Rose's flasks. Killed by Ethan in RE Village.",
+        "vi": "Một trong Tứ Lãnh Chúa. Điều khiển búp bê tên Angie — không bao giờ nói trực tiếp, chỉ giao tiếp qua búp bê. Cadou cho cô sức mạnh tạo ảo giác và điều khiển thực vật. Cuộc chạm trán của Ethan với cô là đáng sợ nhất về mặt tâm lý trong game — cô nhốt anh trong các kịch bản ảo giác. Canh giữ một trong các bình chứa Rose. Bị Ethan tiêu diệt trong RE Village."
+      },
+      "stats": {
+        "firstAppearance": "RE Village (2021)",
+        "affiliation": {
+          "en": "Four Lords / Mother Miranda",
+          "vi": "Tứ Lãnh Chúa / Mother Miranda"
+        },
+        "status": {
+          "en": "Deceased",
+          "vi": "Đã chết"
+        },
+        "keyTraits": {
+          "en": "Hallucination powers, Doll puppeteer, Psychological horror, Plant control",
+          "vi": "Sức mạnh ảo giác, Điều khiển búp bê, Kinh dị tâm lý, Điều khiển thực vật"
         }
       },
       "appearances": [
@@ -458,11 +730,11 @@
       "name": "Sherry Birkin",
       "role": "supporting",
       "group": "heroes",
-      "avatar": "",
+      "avatar": "avatars/resident-evil/sherry-birkin.webp",
       "color": "#F59E0B",
       "bio": {
-        "en": "Daughter of G-Virus creator William Birkin. Protected by Claire and Leon during the Raccoon City incident as a child. Carries G-Virus antibodies, giving her regenerative abilities. Grows up to become a DSO agent.",
-        "vi": "Con gái của William Birkin, người tạo ra G-Virus. Được Claire và Leon bảo vệ trong sự kiện Raccoon City khi còn nhỏ. Mang kháng thể G-Virus, cho khả năng tái sinh. Lớn lên trở thành đặc vụ DSO."
+        "en": "Daughter of G-Virus creator William Birkin and Umbrella scientist Annette Birkin. In RE2, was 12 years old and alone in Raccoon City during the outbreak. Claire found and protected her. Was infected with a G-Virus embryo by her mutated father. Leon and Claire administered the vaccine. Taken into U.S. government custody after escaping. In RE6, now an adult DSO agent with G-Virus antibodies granting regenerative abilities. Partnered with Jake Muller (Wesker's biological son) to deliver his blood containing C-Virus antibodies. They were hunted by Ustanak, a B.O.W.",
+        "vi": "Con gái của William Birkin, người tạo G-Virus, và nhà khoa học Umbrella Annette Birkin. Trong RE2, 12 tuổi và một mình trong Raccoon City khi dịch bệnh bùng phát. Claire tìm thấy và bảo vệ cô. Bị cha đột biến cấy phôi G-Virus. Leon và Claire tiêm vắc-xin cho cô. Bị chính phủ Mỹ giám hộ sau khi thoát ra. Trong RE6, đã trưởng thành, là đặc vụ DSO với kháng thể G-Virus cho khả năng tái sinh. Hợp tác với Jake Muller (con trai ruột Wesker) để chuyển giao máu anh chứa kháng thể C-Virus. Họ bị Ustanak, một B.O.W., truy lùng."
       },
       "stats": {
         "firstAppearance": "RE2 (1998)",
@@ -472,8 +744,8 @@
           "vi": "Còn hoạt động"
         },
         "keyTraits": {
-          "en": "Regeneration, Determined, G-Virus immunity",
-          "vi": "Tái sinh, Quyết tâm, Miễn nhiễm G-Virus"
+          "en": "G-Virus antibodies, Regeneration, Trauma survivor, Birkin legacy",
+          "vi": "Kháng thể G-Virus, Tái sinh, Sống sót qua chấn thương, Di sản Birkin"
         }
       },
       "appearances": [
@@ -483,89 +755,286 @@
       "era": "umbrella-era"
     },
     {
-      "id": "william-birkin",
-      "name": "William Birkin",
-      "role": "antagonist",
-      "group": "villains",
-      "avatar": "",
-      "color": "#7C2D12",
-      "bio": {
-        "en": "Umbrella's chief virologist and creator of the G-Virus. After being shot by Umbrella's own soldiers, he self-injects the G-Virus and mutates into progressively more grotesque forms throughout RE2. His rampage indirectly causes the Raccoon City outbreak.",
-        "vi": "Trưởng nhóm virus học của Umbrella và người tạo ra G-Virus. Sau khi bị lính Umbrella bắn, ông tự tiêm G-Virus và biến dị thành những hình dạng ngày càng quái dị suốt RE2. Cuộc điên cuồng của ông gián tiếp gây ra dịch bệnh Raccoon City."
-      },
-      "stats": {
-        "firstAppearance": "RE2 (1998)",
-        "affiliation": "Umbrella Corporation",
-        "status": {
-          "en": "Deceased",
-          "vi": "Đã chết"
-        },
-        "keyTraits": {
-          "en": "Virology genius, G-Virus mutations, Tragic fall",
-          "vi": "Thiên tài virus học, Đột biến G-Virus, Sự sụp đổ bi kịch"
-        }
-      },
-      "appearances": [
-        "re2"
-      ],
-      "era": "umbrella-era"
-    },
-    {
-      "id": "oswell-spencer",
-      "name": "Oswell E. Spencer",
-      "role": "antagonist",
-      "group": "villains",
-      "avatar": "",
-      "color": "#4A1942",
-      "bio": {
-        "en": "Co-founder of Umbrella Corporation. Sought to engineer human evolution through bioweapons — his philosophy spawned the entire series' conflicts. Studied under Mother Miranda. Killed by his own creation, Wesker.",
-        "vi": "Đồng sáng lập Umbrella Corporation. Muốn tạo ra tiến hóa nhân loại qua vũ khí sinh học — triết lý của ông sinh ra mọi xung đột trong series. Từng học dưới trướng Mother Miranda. Bị chính đứa con tinh thần Wesker giết."
-      },
-      "stats": {
-        "firstAppearance": "RE5 (2009, mentioned earlier)",
-        "affiliation": "Umbrella Corporation",
-        "status": {
-          "en": "Deceased",
-          "vi": "Đã chết"
-        },
-        "keyTraits": {
-          "en": "Visionary megalomaniac, Corporate power, Eugenics obsession",
-          "vi": "Kẻ cuồng vọng có tầm nhìn, Quyền lực tập đoàn, Ám ảnh ưu sinh"
-        }
-      },
-      "appearances": [
-        "re5"
-      ],
-      "era": "umbrella-era"
-    },
-    {
-      "id": "rose-winters",
-      "name": "Rose Winters",
-      "role": "protagonist",
+      "id": "rebecca-chambers",
+      "name": "Rebecca Chambers",
+      "role": "supporting",
       "group": "heroes",
-      "avatar": "",
-      "color": "#A78BFA",
+      "avatar": "avatars/resident-evil/rebecca-chambers.webp",
+      "color": "#10B981",
       "bio": {
-        "en": "Daughter of Ethan and Mia Winters, born with Mold-based powers. As an infant, her essence was split into four flasks by Mother Miranda. 16 years after her father's sacrifice, she confronts and defeats a Miranda fragment within the Megamycete.",
-        "vi": "Con gái của Ethan và Mia Winters, sinh ra với sức mạnh từ Mold. Khi còn bé, linh hồn cô bị Mother Miranda chia thành bốn lọ. 16 năm sau sự hy sinh của cha, cô đối đầu và đánh bại mảnh Miranda trong Megamycete."
+        "en": "S.T.A.R.S. Bravo Team medic — the youngest member and the ONLY Bravo Team member to survive. In RE0, her helicopter crashed during the Arklay Mountain investigation. Teamed up with escaped convict Billy Coen. Investigated the Ecliptic Express train and Umbrella Training Facility. Discovered James Marcus (Umbrella co-founder, killed by Spencer and Wesker years earlier) had been resurrected by leeches. Survived and reached the mansion before Alpha Team. In RE1, helped Chris with medical support. Later became a professor and bioweapon researcher. In RE Vendetta (2017, animated film), helped Chris and Leon against Glenn Arias.",
+        "vi": "Y sĩ của S.T.A.R.S. Bravo Team — thành viên trẻ nhất và là người DUY NHẤT của Bravo Team sống sót. Trong RE0, trực thăng của cô rơi trong cuộc điều tra vùng núi Arklay. Hợp tác với tù nhân trốn thoát Billy Coen. Điều tra tàu Ecliptic Express và Cơ sở Huấn luyện Umbrella. Phát hiện James Marcus (đồng sáng lập Umbrella, bị Spencer và Wesker giết nhiều năm trước) đã được đỉa hồi sinh. Sống sót và đến dinh thự trước Alpha Team. Trong RE1, hỗ trợ Chris về y tế. Sau trở thành giáo sư và nhà nghiên cứu vũ khí sinh học. Trong RE Vendetta (2017, phim hoạt hình), giúp Chris và Leon chống Glenn Arias."
       },
       "stats": {
-        "firstAppearance": "RE Village (2021)",
+        "firstAppearance": "RE0 (1998)",
         "affiliation": {
-          "en": "None",
-          "vi": "Không"
+          "en": "S.T.A.R.S. → University researcher",
+          "vi": "S.T.A.R.S. → Nhà nghiên cứu đại học"
         },
         "status": {
           "en": "Active",
           "vi": "Còn hoạt động"
         },
         "keyTraits": {
-          "en": "Mold powers, Father's legacy, New generation",
-          "vi": "Sức mạnh Mold, Di sản của cha, Thế hệ mới"
+          "en": "Medical expertise, Sole Bravo survivor, Billy Coen partnership, Academic career",
+          "vi": "Chuyên môn y tế, Người sống sót duy nhất Bravo Team, Hợp tác với Billy Coen, Sự nghiệp học thuật"
         }
       },
       "appearances": [
-        "re-village"
+        "re0",
+        "re1"
+      ],
+      "era": "umbrella-era"
+    },
+    {
+      "id": "billy-coen",
+      "name": "Billy Coen",
+      "role": "supporting",
+      "group": "heroes",
+      "avatar": "avatars/resident-evil/billy-coen.webp",
+      "color": "#6B7280",
+      "bio": {
+        "en": "A former US Marine falsely convicted of massacring 23 people in Africa (framed by his commanding officer). Paired with Rebecca Chambers during the Ecliptic Express/Training Facility incident (RE0). After they destroyed the resurrected James Marcus, Rebecca filed her report listing Billy as deceased, allowing him to escape. His fate after RE0 is unknown.",
+        "vi": "Cựu lính thủy đánh bộ Mỹ bị kết án oan vì thảm sát 23 người ở châu Phi (bị sĩ quan chỉ huy đổ tội). Ghép cặp Rebecca Chambers trong sự cố Ecliptic Express/Cơ sở Huấn luyện (RE0). Sau khi tiêu diệt James Marcus hồi sinh, Rebecca báo cáo Billy đã chết, cho phép anh trốn thoát. Số phận sau RE0 không rõ."
+      },
+      "stats": {
+        "firstAppearance": "RE0 (2002)",
+        "affiliation": "None (fugitive)",
+        "status": {
+          "en": "Unknown (officially deceased)",
+          "vi": "Không rõ (chính thức đã chết)"
+        },
+        "keyTraits": {
+          "en": "Falsely convicted, skilled combat, Rebecca's partner",
+          "vi": "Bị kết án oan, chiến đấu giỏi, đồng đội Rebecca"
+        }
+      },
+      "appearances": [
+        "re0"
+      ],
+      "era": "umbrella-era"
+    },
+    {
+      "id": "james-marcus",
+      "name": "James Marcus",
+      "role": "antagonist",
+      "group": "villains",
+      "avatar": "avatars/resident-evil/james-marcus.webp",
+      "color": "#4B0082",
+      "bio": {
+        "en": "Co-founder of Umbrella Corporation alongside Spencer and Ashford. Creator of the T-Virus (1978) using Progenitor Virus and leech DNA. Assassinated by Spencer's order (executed by young Wesker and Birkin). Resurrected 20 years later by his T-Virus-enhanced leeches — consciousness transferred into a leech-colony body. Sought revenge against Umbrella before being destroyed by Rebecca and Billy (RE0).",
+        "vi": "Đồng sáng lập Umbrella Corporation cùng Spencer và Ashford. Người tạo T-Virus (1978) từ Progenitor Virus và DNA đỉa. Bị ám sát theo lệnh Spencer (Wesker và Birkin trẻ thực hiện). Hồi sinh 20 năm sau bởi đỉa nâng cấp T-Virus — ý thức chuyển vào thể đỉa. Tìm cách trả thù Umbrella trước khi bị Rebecca và Billy tiêu diệt (RE0)."
+      },
+      "stats": {
+        "firstAppearance": "RE0 (2002)",
+        "affiliation": "Umbrella Corporation (co-founder)",
+        "status": {
+          "en": "Deceased (destroyed RE0)",
+          "vi": "Đã chết (bị tiêu diệt RE0)"
+        },
+        "keyTraits": {
+          "en": "T-Virus creator, leech resurrection, betrayed by Spencer",
+          "vi": "Người tạo T-Virus, hồi sinh đỉa, bị Spencer phản bội"
+        }
+      },
+      "appearances": [
+        "re0"
+      ],
+      "era": "umbrella-era"
+    },
+    {
+      "id": "steve-burnside",
+      "name": "Steve Burnside",
+      "role": "supporting",
+      "group": "heroes",
+      "avatar": "avatars/resident-evil/steve-burnside.webp",
+      "color": "#F59E0B",
+      "bio": {
+        "en": "A teenage prisoner on Rockfort Island whose father was an executed Umbrella employee. Escaped with Claire Redfield during the Code Veronica outbreak. Forcibly injected with T-Veronica by Alexia Ashford — without the 15-year incubation period, he mutated uncontrollably. Briefly regained consciousness to confess his love to Claire before dying. His body was claimed by Wesker for T-Veronica research.",
+        "vi": "Thiếu niên tù nhân đảo Rockfort, cha là nhân viên Umbrella bị xử tử. Trốn cùng Claire Redfield trong dịch Code Veronica. Bị Alexia Ashford cưỡng ép tiêm T-Veronica — không qua 15 năm ủ, đột biến mất kiểm soát. Tạm lấy lại ý thức thú nhận tình yêu với Claire trước khi chết. Xác bị Wesker chiếm cho nghiên cứu T-Veronica."
+      },
+      "stats": {
+        "firstAppearance": "Code Veronica (2000)",
+        "affiliation": "None (prisoner)",
+        "status": {
+          "en": "Deceased (killed by T-Veronica mutation)",
+          "vi": "Đã chết (bị T-Veronica đột biến giết)"
+        },
+        "keyTraits": {
+          "en": "Claire's companion, tragic T-Veronica death, first personal loss",
+          "vi": "Đồng hành Claire, chết bi kịch T-Veronica, mất mát cá nhân đầu tiên"
+        }
+      },
+      "appearances": [
+        "code-veronica"
+      ],
+      "era": "umbrella-era"
+    },
+    {
+      "id": "alexia-ashford",
+      "name": "Alexia Ashford",
+      "role": "antagonist",
+      "group": "villains",
+      "avatar": "avatars/resident-evil/alexia-ashford.webp",
+      "color": "#7C3AED",
+      "bio": {
+        "en": "Twelve-year-old prodigy and granddaughter of Umbrella co-founder Edward Ashford. Created T-Veronica virus by combining Progenitor with queen ant DNA and ancient plant virus (1983). Self-injected and entered 15-year cryogenic incubation to bond properly. Awakened in 1998 with full T-Veronica powers: flammable blood, insect swarm generation, hive-mind control. Killed by Chris Redfield at the Antarctic Base. Represents the Ashford family's aristocratic obsession with genetic superiority.",
+        "vi": "Thần đồng 12 tuổi, cháu gái đồng sáng lập Umbrella Edward Ashford. Tạo T-Veronica từ Progenitor + DNA kiến chúa + virus thực vật cổ đại (1983). Tự tiêm và bước vào 15 năm ủ đông lạnh. Tỉnh dậy 1998 với toàn bộ sức mạnh: máu dễ cháy, bầy côn trùng, kiểm soát tâm trí bầy đàn. Bị Chris Redfield giết tại Căn cứ Nam Cực. Đại diện ám ảnh ưu sinh quý tộc gia tộc Ashford."
+      },
+      "stats": {
+        "firstAppearance": "Code Veronica (2000)",
+        "affiliation": "Umbrella Corporation (Ashford family)",
+        "status": {
+          "en": "Deceased (killed by Chris, Code Veronica)",
+          "vi": "Đã chết (bị Chris giết, Code Veronica)"
+        },
+        "keyTraits": {
+          "en": "T-Veronica creator, child prodigy, 15-year cryosleep, Ashford eugenics",
+          "vi": "Người tạo T-Veronica, thần đồng, 15 năm ủ đông, ưu sinh Ashford"
+        }
+      },
+      "appearances": [
+        "code-veronica"
+      ],
+      "era": "umbrella-era"
+    },
+    {
+      "id": "jake-muller",
+      "name": "Jake Muller",
+      "role": "anti-hero",
+      "group": "neutral",
+      "avatar": "avatars/resident-evil/jake-muller.webp",
+      "color": "#DC2626",
+      "bio": {
+        "en": "Mercenary and biological son of Albert Wesker — a fact unknown to him until revealed during RE6. His blood contains natural C-Virus antibodies inherited from Wesker's viral genetics, making him the key to a global vaccine. Paired with Sherry Birkin (who carries G-Virus antibodies). After providing his blood for the vaccine, Jake refused payment except $50 — symbolically rejecting his father's legacy of using bioweapon power for profit. His whereabouts after RE6 are unknown.",
+        "vi": "Lính đánh thuê và con trai ruột Albert Wesker — sự thật anh không biết cho đến khi tiết lộ trong RE6. Máu chứa kháng thể C-Virus tự nhiên thừa hưởng từ gen virus Wesker, khiến anh là chìa khóa vắc-xin toàn cầu. Ghép cặp Sherry Birkin (mang kháng thể G-Virus). Sau khi cho máu vắc-xin, Jake từ chối tiền chỉ lấy $50 — biểu tượng từ chối di sản dùng sức mạnh B.O.W. kiếm lợi của cha. Nơi ở sau RE6 không rõ."
+      },
+      "stats": {
+        "firstAppearance": "RE6 (2012)",
+        "affiliation": "Independent (mercenary)",
+        "status": {
+          "en": "Active (whereabouts unknown)",
+          "vi": "Còn hoạt động (nơi ở không rõ)"
+        },
+        "keyTraits": {
+          "en": "Wesker's son, C-Virus antibodies, $50 rejection of father's legacy",
+          "vi": "Con trai Wesker, kháng thể C-Virus, từ chối di sản cha bằng $50"
+        }
+      },
+      "appearances": [
+        "re6"
+      ],
+      "era": "global-crisis"
+    },
+    {
+      "id": "piers-nivans",
+      "name": "Piers Nivans",
+      "role": "supporting",
+      "group": "heroes",
+      "avatar": "avatars/resident-evil/piers-nivans.webp",
+      "color": "#059669",
+      "bio": {
+        "en": "BSAA sniper and Chris Redfield's partner in RE6. Helped Chris recover from PTSD and amnesia after losing his previous squad. During the final battle against Carla's weapon in Lanshiang, Piers injected himself with C-Virus to gain enough power to save Chris, then ejected Chris from the sinking facility and died. His sacrifice is the franchise's most personal military loss.",
+        "vi": "Xạ thủ BSAA và đồng đội Chris Redfield trong RE6. Giúp Chris phục hồi từ PTSD và mất trí nhớ. Trong trận cuối chống vũ khí Carla tại Lanshiang, Piers tự tiêm C-Virus để có đủ sức cứu Chris, rồi đẩy Chris ra khỏi cơ sở đang chìm và chết. Sự hy sinh là mất mát quân sự cá nhân nhất franchise."
+      },
+      "stats": {
+        "firstAppearance": "RE6 (2012)",
+        "affiliation": "BSAA",
+        "status": {
+          "en": "Deceased (sacrificed in RE6)",
+          "vi": "Đã chết (hy sinh trong RE6)"
+        },
+        "keyTraits": {
+          "en": "Chris's partner, self-sacrifice, C-Virus injection to save Chris",
+          "vi": "Đồng đội Chris, tự hy sinh, tiêm C-Virus cứu Chris"
+        }
+      },
+      "appearances": [
+        "re6"
+      ],
+      "era": "global-crisis"
+    },
+    {
+      "id": "grace-ashcroft",
+      "name": "Grace Ashcroft",
+      "role": "protagonist",
+      "group": "heroes",
+      "avatar": "avatars/resident-evil/grace-ashcroft.webp",
+      "color": "#8B5CF6",
+      "bio": {
+        "en": "FBI intelligence analyst and adopted daughter of Alyssa Ashcroft (RE Outbreak protagonist). An introverted bookworm who feels powerless in combat compared to other RE protagonists. Assigned to investigate late-onset T-Virus deaths among Raccoon City survivors 30 years later. Abducted by Victor Gideon, she discovers her connection to Spencer's Elpis project. In the 'Hope' ending, Grace unlocks Elpis — a universal antiviral — and adopts Emily, a blind girl cured by the treatment. Grace represents the franchise's first civilian protagonist since Ethan Winters.",
+        "vi": "Nhà phân tích tình báo FBI và con nuôi Alyssa Ashcroft (nhân vật chính RE Outbreak). Mọt sách hướng nội, cảm thấy bất lực trong chiến đấu so với nhân vật chính RE khác. Được giao điều tra cái chết T-Virus khởi phát muộn của người sống sót Raccoon City sau 30 năm. Bị Victor Gideon bắt cóc, cô phát hiện mối liên hệ với dự án Elpis của Spencer. Trong ending 'Hope,' Grace mở khóa Elpis — kháng virus phổ quát — và nhận nuôi Emily, bé gái mù được chữa. Grace đại diện nhân vật chính dân sự đầu tiên franchise kể từ Ethan Winters."
+      },
+      "stats": {
+        "firstAppearance": "RE Requiem (2026)",
+        "affiliation": "FBI",
+        "status": {
+          "en": "Active",
+          "vi": "Còn hoạt động"
+        },
+        "keyTraits": {
+          "en": "FBI analyst, Spencer's adopted daughter, Elpis key, civilian protagonist",
+          "vi": "Nhà phân tích FBI, con nuôi Spencer, chìa khóa Elpis, nhân vật chính dân sự"
+        }
+      },
+      "appearances": [
+        "re-requiem"
+      ],
+      "era": "new-generation"
+    },
+    {
+      "id": "victor-gideon",
+      "name": "Victor Gideon",
+      "role": "antagonist",
+      "group": "villains",
+      "avatar": "avatars/resident-evil/victor-gideon.webp",
+      "color": "#991B1B",
+      "bio": {
+        "en": "A former Umbrella Corporation scientist obsessed with completing the Elpis project — Spencer's final creation. Gideon caused the late-onset T-Virus reactivation among Raccoon City survivors as part of his research. After being apparently killed in a ravine, he returns, kills Zeno, and mutates into a monster. Killed by Leon Kennedy in the ARK facility beneath Raccoon City.",
+        "vi": "Nhà khoa học cựu Umbrella ám ảnh hoàn thành dự án Elpis — sáng tạo cuối Spencer. Gideon gây ra T-Virus khởi phát muộn ở người sống sót Raccoon City. Sau khi dường như chết trong khe núi, hắn quay lại, giết Zeno, và đột biến. Bị Leon Kennedy giết trong cơ sở ARK bên dưới Raccoon City."
+      },
+      "stats": {
+        "firstAppearance": "RE Requiem (2026)",
+        "affiliation": "Umbrella Corporation (former)",
+        "status": {
+          "en": "Deceased (killed by Leon, RE Requiem)",
+          "vi": "Đã chết (bị Leon giết, RE Requiem)"
+        },
+        "keyTraits": {
+          "en": "Elpis obsession, Spencer loyalist, T-Virus experiments, final mutation",
+          "vi": "Ám ảnh Elpis, trung thành Spencer, thí nghiệm T-Virus, đột biến cuối"
+        }
+      },
+      "appearances": [
+        "re-requiem"
+      ],
+      "era": "new-generation"
+    },
+    {
+      "id": "zeno",
+      "name": "Zeno",
+      "role": "antagonist",
+      "group": "villains",
+      "avatar": "avatars/resident-evil/zeno.webp",
+      "color": "#44403C",
+      "bio": {
+        "en": "A Connections representative who physically resembles Albert Wesker. Zeno uses government connections to shut down the DSO investigation and takes Grace to the ARK facility beneath Raccoon City. He seeks to acquire the Elpis project for The Connections. In the 'Hope' ending, Zeno injects Elpis — inadvertently neutralizing his own viral enhancements — and is killed by the returning Gideon.",
+        "vi": "Đại diện The Connections có ngoại hình giống Albert Wesker. Zeno dùng quan hệ chính phủ đóng điều tra DSO và đưa Grace đến cơ sở ARK bên dưới Raccoon City. Hắn tìm kiếm dự án Elpis cho The Connections. Trong ending 'Hope,' Zeno tự tiêm Elpis — vô tình trung hòa nâng cấp virus — và bị Gideon quay lại giết."
+      },
+      "stats": {
+        "firstAppearance": "RE Requiem (2026)",
+        "affiliation": "The Connections",
+        "status": {
+          "en": "Deceased (killed by Gideon, RE Requiem)",
+          "vi": "Đã chết (bị Gideon giết, RE Requiem)"
+        },
+        "keyTraits": {
+          "en": "Wesker-like appearance, Connections agent, Elpis seeker",
+          "vi": "Ngoại hình giống Wesker, đặc vụ Connections, tìm kiếm Elpis"
+        }
+      },
+      "appearances": [
+        "re-requiem"
       ],
       "era": "new-generation"
     }

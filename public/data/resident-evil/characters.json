@@ -4,7 +4,7 @@
     "name": "Chris Redfield",
     "role": "protagonist",
     "group": "heroes",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/chris-redfield.webp",
     "color": "#2563EB",
     "bio": {
       "en": "S.T.A.R.S. Alpha Team point man turned BSAA co-founder and field commander. The franchise's most enduring hero — a decorated soldier driven by duty and loyalty. Survived the Mansion Incident (RE1), killed Wesker in a volcano (RE5), and led the unsanctioned operation against Mother Miranda in Romania (RE Village). His 15-year confrontation with Wesker is the series' longest antagonist thread. In RE Village, his team's raid on the Winters household was a deliberate misdirection — he was targeting Miranda, who had replaced Mia. BSAA was later discovered to be deploying bioweapons of their own, complicating Chris's institutional loyalty.",
@@ -39,7 +39,7 @@
     "name": "Leon S. Kennedy",
     "role": "protagonist",
     "group": "heroes",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/leon-kennedy.webp",
     "color": "#7C3AED",
     "bio": {
       "en": "Rookie cop who arrived in Raccoon City on his first day as RPD officer, only to face a citywide zombie outbreak. Met Claire Redfield and protected 12-year-old Sherry Birkin during the escape. Encountered Ada Wong — their complicated romance spans the entire series. Became an elite U.S. government agent (DSO). In RE4, rescued President's daughter Ashley Graham from the Los Illuminados cult in rural Spain, where Las Plagas parasites replaced zombies with mind-controlled hosts. Ada operated in the background on Wesker's orders. In RE6, fought the C-Virus outbreak across multiple continents.",
@@ -70,7 +70,7 @@
     "name": "Jill Valentine",
     "role": "protagonist",
     "group": "heroes",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/jill-valentine.webp",
     "color": "#0891B2",
     "bio": {
       "en": "S.T.A.R.S. Alpha Team member and explosives/lockpicking specialist. Survived the Mansion Incident (RE1). In RE3, hunted relentlessly by Nemesis — a Tyrant specifically deployed to eliminate S.T.A.R.S. survivors — through Raccoon City. Escaped just before the nuclear strike. After she and Chris attacked Spencer's estate, Wesker captured her when she fell off a cliff pushing Wesker to save Chris. Presumed dead for years. Wesker fitted her with a mind-control device and used her as a weapon against BSAA. Chris and Sheva freed her during RE5 in Africa.",
@@ -101,7 +101,7 @@
     "name": "Claire Redfield",
     "role": "protagonist",
     "group": "heroes",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/claire-redfield.webp",
     "color": "#DC2626",
     "bio": {
       "en": "Chris's younger sister. A civilian college student who arrived in Raccoon City searching for her brother, only to find the outbreak. Met Leon Kennedy. Found and protected 12-year-old Sherry Birkin — becoming a surrogate family figure. Escaped before the nuclear strike. In Code Veronica, captured on Rockfort Island, fought Alexia Ashford and T-Veronica virus. Later joined TerraSave, an NGO focused on aiding bioterrorism victims. In Revelations 2, captured on Sushestvovanie Island.",
@@ -131,7 +131,7 @@
     "name": "Ethan Winters",
     "role": "protagonist",
     "group": "heroes",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/ethan-winters.webp",
     "color": "#6D28D9",
     "bio": {
       "en": "Civilian systems engineer with no combat training. Went to the Baker plantation in Dulvey, Louisiana to find his wife Mia, missing for 3 years. Jack Baker killed him with a sledgehammer early in RE7 — the Mold rebuilt his body. He was technically dead throughout both RE7 and RE Village without knowing it. Defeated Eveline with Chris's support. In RE Village, pursued his kidnapped daughter Rose through a Romanian village controlled by Mother Miranda and the Four Lords. Discovered Rose had been split into four flasks for Miranda's resurrection ceremony. Defeated all Four Lords and Miranda. His Mold-sustained body finally broke down irreparably. Sacrificed himself by detonating the Megamycete to save Rose. Death is final.",
@@ -163,7 +163,7 @@
     "name": "Mia Winters",
     "role": "supporting",
     "group": "heroes",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/mia-winters.webp",
     "color": "#8B5CF6",
     "bio": {
       "en": "Ethan's wife — and secretly a covert operative for The Connections, a criminal syndicate that brokered bioweapons. Assigned as handler for Eveline (E-001) during transport on the ship Annabelle. Eveline lost control, infected the crew, and took over Mia's mind. The ship sank near Dulvey, Louisiana in 2014. The Baker family found Eveline and Mia — Eveline infected them and made them her 'family.' Mia was held as prisoner and puppet for 3 years until Ethan rescued her. In RE Village, the 'Mia' shot by Chris's team was actually Mother Miranda in disguise. The real Mia had been captured earlier by Miranda. She survives and is rescued at the end.",
@@ -195,7 +195,7 @@
     "name": "Rose Winters",
     "role": "protagonist",
     "group": "heroes",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/rose-winters.webp",
     "color": "#A78BFA",
     "bio": {
       "en": "Daughter of Ethan and Mia Winters, born with innate Mold-based powers inherited from her parents' exposure — not infected after birth. As an infant in RE Village, kidnapped by Mother Miranda and split into four flasks for Miranda's ceremony to resurrect her dead daughter Eva using Rose as a genetic vessel. Saved by Ethan's sacrifice — he detonated the Megamycete. In Shadows of Rose DLC (~2037), as a teenager, enters the Megamycete's consciousness realm to cure her Mold powers. Confronts a surviving fragment of Miranda. Ultimately accepts her powers rather than removing them. The DLC ends with Leon picking her up at a cemetery.",
@@ -226,7 +226,7 @@
     "name": "Ada Wong",
     "role": "anti-hero",
     "group": "neutral",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/ada-wong.webp",
     "color": "#E11D48",
     "bio": {
       "en": "Freelance spy whose real name remains permanently unknown — 'Ada Wong' is an alias. In RE2, arrived in Raccoon City posing as a civilian to steal the G-Virus sample. Met Leon; they developed feelings. She was shot and fell — Leon believed she died. She survived and escaped with the sample. In RE4, operated in Spain on Wesker's orders to retrieve a Dominant Las Plagas sample. Repeatedly saved Leon's life against mission objectives. Double-crossed Wesker — gave him a subordinate sample, kept the dominant one for her own client. In RE6, a clone of Ada was created by Carla Radames on Derek Simmons' orders. The real Ada hunted down the clone and Simmons while helping Chris, Leon, and Jake at various points.",
@@ -259,7 +259,7 @@
     "name": "Albert Wesker",
     "role": "antagonist",
     "group": "villains",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/albert-wesker.webp",
     "color": "#1F2937",
     "bio": {
       "en": "The franchise's primary antagonist across 15 years. S.T.A.R.S. Alpha Team CAPTAIN — betrayed from within. One of Spencer's 'Wesker Children' — genetically engineered children injected with Progenitor virus variants. In RE1, led Alpha Team into the mansion as bait to collect combat data, then injected himself with a prototype virus, faking his death. Gained superhuman speed and strength. In RE4, operated from shadows, sent Ada to retrieve Las Plagas. Killed Spencer in 2006 after Spencer tried to reveal the Wesker Children truth. In RE5, partnered with Excella Gionne at Tricell. Plan: release Uroboros via missiles to force-evolve humanity. Captured and mind-controlled Jill as his weapon. Chris and Sheva confronted him in Kijuju, Africa. Final battle in a volcano — killed by rocket launchers while trapped in lava.",
@@ -293,7 +293,7 @@
     "name": "Oswell E. Spencer",
     "role": "antagonist",
     "group": "villains",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/oswell-spencer.webp",
     "color": "#4A1942",
     "bio": {
       "en": "Co-founder of Umbrella Corporation (with Edward Ashford and James Marcus). Discovered the Progenitor Virus flower in West Africa in 1966 — the origin of ALL bioweapons in the franchise. CRITICAL: Spencer studied under Mother Miranda in Europe. Miranda showed him the Progenitor flower. Spencer took the knowledge and built Umbrella without crediting Miranda. Created the Wesker Children project — selected genetically promising children, injected them with Progenitor variants. Most died; Albert survived as the 'success.' Spencer's goal was not just profit — he wanted to engineer a new race of superhumans with himself as god. Killed by his own creation: Wesker impaled him at his estate in 2006 after Spencer tried to reveal the truth about the Wesker Children project.",
@@ -321,7 +321,7 @@
     "name": "William Birkin",
     "role": "antagonist",
     "group": "villains",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/william-birkin.webp",
     "color": "#7C2D12",
     "bio": {
       "en": "Umbrella's chief virologist and creator of the G-Virus — a pathogen causing aggressive mutation distinct from T-Virus zombification. Close research partner with Wesker at Umbrella's Raccoon City underground lab. When Umbrella sent soldiers to seize his G-Virus research, they shot him. Dying, he self-injected the G-Virus and mutated into progressively more grotesque forms (G-1 through G-5) throughout RE2. His rampage through the sewers indirectly caused the T-Virus to leak into Raccoon City's water supply, triggering the citywide outbreak that killed 100,000+ people. Father of Sherry Birkin — the G-Virus gave her regenerative antibodies. His wife Annette also died in RE2 trying to stop the G-Virus spread.",
@@ -349,7 +349,7 @@
     "name": "Mother Miranda",
     "role": "antagonist",
     "group": "villains",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/mother-miranda.webp",
     "color": "#78350F",
     "bio": {
       "en": "Village elder, cult leader, and scientist in a remote Romanian village. Lost her daughter Eva to the Spanish Flu in 1919 — this single event drives everything she does for over 100 years. Discovered the Megamycete beneath the village — a massive fungal superorganism capable of storing consciousness, absorbing memories, and creating parasites (Cadou). Used Cadou to experiment on villagers seeking a vessel to resurrect Eva. Created the Four Lords — villagers compatible enough with Cadou to gain powers but unsuitable as vessels. Spencer visited and studied under her; she showed him the Progenitor flower. Spencer took the knowledge to found Umbrella — Miranda predates Umbrella and is the true origin. Shapeshifter who impersonated Mia Winters to get close to Rose. Targeted Rose as the perfect vessel for Eva's resurrection. Killed by Ethan in RE Village.",
@@ -380,7 +380,7 @@
     "name": "Eveline (E-001)",
     "role": "antagonist",
     "group": "villains",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/eveline.webp",
     "color": "#4C1D95",
     "bio": {
       "en": "A bioweapon created by The Connections — a criminal syndicate. Appears as a young girl (~10 years old) but is an engineered Mold organism designated E-001. Designed to infiltrate enemy groups by triggering a 'family' bonding instinct, mind-controlling people into believing she is their family. Being transported on the ship Annabelle with Mia Winters as handler. Lost control, infected the crew, sank the ship near Dulvey, Louisiana (2014). Baker family found her — she took control of all of them, creating her 'family.' Aged rapidly due to a design flaw — appeared elderly by RE7. Destroyed by Ethan using E-Necrotoxin provided by Chris's team. The Connections' Mold research traces back to Mother Miranda's work.",
@@ -411,7 +411,7 @@
     "name": "Lady Alcina Dimitrescu",
     "role": "antagonist",
     "group": "villains",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/lady-dimitrescu.webp",
     "color": "#831843",
     "bio": {
       "en": "One of the Four Lords serving Mother Miranda. Tall, aristocratic, vampire-like noblewoman ruling Castle Dimitrescu. Originally a villager with a hereditary blood disease. Miranda implanted Cadou — she transformed into a predator requiring human blood to survive. Her three 'daughters' (Bela, Cassandra, Daniela) were actually insect swarms given human form by Cadou. Guarded one of Rose's flasks. Killed by Ethan in RE Village.",
@@ -442,7 +442,7 @@
     "name": "Karl Heisenberg",
     "role": "antagonist",
     "group": "villains",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/karl-heisenberg.webp",
     "color": "#374151",
     "bio": {
       "en": "One of the Four Lords. Controls metal and magnetic fields through Cadou mutation. Operates a factory where he builds mechanical-biological hybrid soldiers. UNIQUE among the Four Lords: secretly despised Miranda and plotted to overthrow her. Attempted to recruit Ethan as an ally, offering to use Rose's power as leverage. Ethan refused. The most narratively interesting Lord — the one who could have been an ally. Killed by Ethan in RE Village.",
@@ -473,7 +473,7 @@
     "name": "Salvatore Moreau",
     "role": "antagonist",
     "group": "villains",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/salvatore-moreau.webp",
     "color": "#065F46",
     "bio": {
       "en": "One of the Four Lords. The most pitiful — Cadou mutation left him with a grotesque, fish-like form. Lives in a reservoir area. Desperately craves Miranda's approval, seeing her as a mother figure. Guards one of Rose's flasks. Killed by Ethan in RE Village.",
@@ -504,7 +504,7 @@
     "name": "Donna Beneviento",
     "role": "antagonist",
     "group": "villains",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/donna-beneviento.webp",
     "color": "#1E293B",
     "bio": {
       "en": "One of the Four Lords. Controls a doll named Angie — never speaks directly, communicating only through the doll. Cadou gave her power over hallucinations and plants. Ethan's encounter with her is the most psychologically disturbing in the game — she traps him in hallucinatory scenarios. Guards one of Rose's flasks. Killed by Ethan in RE Village.",
@@ -535,7 +535,7 @@
     "name": "Sherry Birkin",
     "role": "supporting",
     "group": "heroes",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/sherry-birkin.webp",
     "color": "#F59E0B",
     "bio": {
       "en": "Daughter of G-Virus creator William Birkin and Umbrella scientist Annette Birkin. In RE2, was 12 years old and alone in Raccoon City during the outbreak. Claire found and protected her. Was infected with a G-Virus embryo by her mutated father. Leon and Claire administered the vaccine. Taken into U.S. government custody after escaping. In RE6, now an adult DSO agent with G-Virus antibodies granting regenerative abilities. Partnered with Jake Muller (Wesker's biological son) to deliver his blood containing C-Virus antibodies. They were hunted by Ustanak, a B.O.W.",
@@ -564,7 +564,7 @@
     "name": "Rebecca Chambers",
     "role": "supporting",
     "group": "heroes",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/rebecca-chambers.webp",
     "color": "#10B981",
     "bio": {
       "en": "S.T.A.R.S. Bravo Team medic — the youngest member and the ONLY Bravo Team member to survive. In RE0, her helicopter crashed during the Arklay Mountain investigation. Teamed up with escaped convict Billy Coen. Investigated the Ecliptic Express train and Umbrella Training Facility. Discovered James Marcus (Umbrella co-founder, killed by Spencer and Wesker years earlier) had been resurrected by leeches. Survived and reached the mansion before Alpha Team. In RE1, helped Chris with medical support. Later became a professor and bioweapon researcher. In RE Vendetta (2017, animated film), helped Chris and Leon against Glenn Arias.",
@@ -596,7 +596,7 @@
     "name": "Billy Coen",
     "role": "supporting",
     "group": "heroes",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/billy-coen.webp",
     "color": "#6B7280",
     "bio": {
       "en": "A former US Marine falsely convicted of massacring 23 people in Africa (framed by his commanding officer). Paired with Rebecca Chambers during the Ecliptic Express/Training Facility incident (RE0). After they destroyed the resurrected James Marcus, Rebecca filed her report listing Billy as deceased, allowing him to escape. His fate after RE0 is unknown.",
@@ -624,7 +624,7 @@
     "name": "James Marcus",
     "role": "antagonist",
     "group": "villains",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/james-marcus.webp",
     "color": "#4B0082",
     "bio": {
       "en": "Co-founder of Umbrella Corporation alongside Spencer and Ashford. Creator of the T-Virus (1978) using Progenitor Virus and leech DNA. Assassinated by Spencer's order (executed by young Wesker and Birkin). Resurrected 20 years later by his T-Virus-enhanced leeches — consciousness transferred into a leech-colony body. Sought revenge against Umbrella before being destroyed by Rebecca and Billy (RE0).",
@@ -652,7 +652,7 @@
     "name": "Steve Burnside",
     "role": "supporting",
     "group": "heroes",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/steve-burnside.webp",
     "color": "#F59E0B",
     "bio": {
       "en": "A teenage prisoner on Rockfort Island whose father was an executed Umbrella employee. Escaped with Claire Redfield during the Code Veronica outbreak. Forcibly injected with T-Veronica by Alexia Ashford — without the 15-year incubation period, he mutated uncontrollably. Briefly regained consciousness to confess his love to Claire before dying. His body was claimed by Wesker for T-Veronica research.",
@@ -680,7 +680,7 @@
     "name": "Alexia Ashford",
     "role": "antagonist",
     "group": "villains",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/alexia-ashford.webp",
     "color": "#7C3AED",
     "bio": {
       "en": "Twelve-year-old prodigy and granddaughter of Umbrella co-founder Edward Ashford. Created T-Veronica virus by combining Progenitor with queen ant DNA and ancient plant virus (1983). Self-injected and entered 15-year cryogenic incubation to bond properly. Awakened in 1998 with full T-Veronica powers: flammable blood, insect swarm generation, hive-mind control. Killed by Chris Redfield at the Antarctic Base. Represents the Ashford family's aristocratic obsession with genetic superiority.",
@@ -708,7 +708,7 @@
     "name": "Jake Muller",
     "role": "anti-hero",
     "group": "neutral",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/jake-muller.webp",
     "color": "#DC2626",
     "bio": {
       "en": "Mercenary and biological son of Albert Wesker — a fact unknown to him until revealed during RE6. His blood contains natural C-Virus antibodies inherited from Wesker's viral genetics, making him the key to a global vaccine. Paired with Sherry Birkin (who carries G-Virus antibodies). After providing his blood for the vaccine, Jake refused payment except $50 — symbolically rejecting his father's legacy of using bioweapon power for profit. His whereabouts after RE6 are unknown.",
@@ -736,7 +736,7 @@
     "name": "Piers Nivans",
     "role": "supporting",
     "group": "heroes",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/piers-nivans.webp",
     "color": "#059669",
     "bio": {
       "en": "BSAA sniper and Chris Redfield's partner in RE6. Helped Chris recover from PTSD and amnesia after losing his previous squad. During the final battle against Carla's weapon in Lanshiang, Piers injected himself with C-Virus to gain enough power to save Chris, then ejected Chris from the sinking facility and died. His sacrifice is the franchise's most personal military loss.",
@@ -764,7 +764,7 @@
     "name": "Grace Ashcroft",
     "role": "protagonist",
     "group": "heroes",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/grace-ashcroft.webp",
     "color": "#8B5CF6",
     "bio": {
       "en": "FBI intelligence analyst and adopted daughter of Alyssa Ashcroft (RE Outbreak protagonist). An introverted bookworm who feels powerless in combat compared to other RE protagonists. Assigned to investigate late-onset T-Virus deaths among Raccoon City survivors 30 years later. Abducted by Victor Gideon, she discovers her connection to Spencer's Elpis project. In the 'Hope' ending, Grace unlocks Elpis — a universal antiviral — and adopts Emily, a blind girl cured by the treatment. Grace represents the franchise's first civilian protagonist since Ethan Winters.",
@@ -792,7 +792,7 @@
     "name": "Victor Gideon",
     "role": "antagonist",
     "group": "villains",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/victor-gideon.webp",
     "color": "#991B1B",
     "bio": {
       "en": "A former Umbrella Corporation scientist obsessed with completing the Elpis project — Spencer's final creation. Gideon caused the late-onset T-Virus reactivation among Raccoon City survivors as part of his research. After being apparently killed in a ravine, he returns, kills Zeno, and mutates into a monster. Killed by Leon Kennedy in the ARK facility beneath Raccoon City.",
@@ -820,7 +820,7 @@
     "name": "Zeno",
     "role": "antagonist",
     "group": "villains",
-    "avatar": "",
+    "avatar": "avatars/resident-evil/zeno.webp",
     "color": "#44403C",
     "bio": {
       "en": "A Connections representative who physically resembles Albert Wesker. Zeno uses government connections to shut down the DSO investigation and takes Grace to the ARK facility beneath Raccoon City. He seeks to acquire the Elpis project for The Connections. In the 'Hope' ending, Zeno injects Elpis — inadvertently neutralizing his own viral enhancements — and is killed by the returning Gideon.",

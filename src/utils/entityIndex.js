@@ -399,6 +399,7 @@ export function buildEntityMap(storyData) {
   }
 
   // 2. Story-specific entities (from entities.json) or legacy RE static list
+  const charById = new Map((storyData?.characters || []).map((c) => [c.id, c]));
   const storyEntities =
     Array.isArray(storyData?.entities) && storyData.entities.length > 0
       ? storyData.entities
@@ -407,15 +408,17 @@ export function buildEntityMap(storyData) {
       : [];
 
   storyEntities.forEach((entity) => {
+    const linkedChar = entity.type === 'character' ? charById.get(entity.id) || null : null;
     (entity.names || []).forEach((name) => {
-      if (!name) return;
+      if (!name || map.has(name)) return;
       map.set(name, {
         type: entity.type,
         icon: entity.icon,
-        color: entity.color || null,
+        color: linkedChar?.color || entity.color || null,
         label: entity.label,
-        name: entity.names[0], // canonical name
-        desc: entity.desc,
+        name: linkedChar?.name || entity.names[0], // canonical name
+        desc: linkedChar?.bio || entity.desc,
+        ...(linkedChar ? { character: linkedChar } : {}),
       });
     });
   });

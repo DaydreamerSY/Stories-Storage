@@ -6,6 +6,8 @@ import useStore from './store/useStore';
 import Header from './components/Layout/Header';
 import Legend from './components/Layout/Legend';
 import GraphCanvas from './components/Graph/GraphCanvas';
+import ArcDiagramView from './components/Graph/ArcDiagramView';
+import MatrixView from './components/Graph/MatrixView';
 import DetailPanel from './components/InfoPanel/DetailPanel';
 import Timeline from './components/StoryReader/Timeline';
 import StoryBeats from './components/StoryReader/StoryBeats';
@@ -25,6 +27,7 @@ export default function App() {
   const storyData = useStore((s) => s.storyData);
   const setStoryData = useStore((s) => s.setStoryData);
   const activeTab = useStore((s) => s.activeTab);
+  const graphMode = useStore((s) => s.graphMode);
   const theme = useStore((s) => s.theme);
   const fontSize = useStore((s) => s.fontSize);
 
@@ -105,7 +108,13 @@ export default function App() {
           {activeTab === 'graph' && (
             <div className="graph-view">
               <Legend />
-              <GraphCanvas />
+              {graphMode === 'arc' ? (
+                <ArcDiagramView />
+              ) : graphMode === 'matrix' ? (
+                <MatrixView />
+              ) : (
+                <GraphCanvas />
+              )}
               <DetailPanel />
             </div>
           )}

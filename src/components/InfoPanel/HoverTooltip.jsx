@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { t, getStatusColor } from '../../utils/textHelpers';
+import CharacterAvatar from '../Common/CharacterAvatar';
 
 /**
  * Floating tooltip that appears when hovering over a character node
@@ -35,12 +36,7 @@ export default function HoverTooltip({ character, lang }) {
     >
       {/* Header */}
       <div className="tooltip-header">
-        <div
-          className="tooltip-avatar"
-          style={{ backgroundColor: character.color || '#6B7280' }}
-        >
-          {character.name.charAt(0)}
-        </div>
+        <CharacterAvatar character={character} className="tooltip-avatar" />
         <div className="tooltip-title">
           <h4>{character.name}</h4>
           <span className="tooltip-role">{character.role}</span>

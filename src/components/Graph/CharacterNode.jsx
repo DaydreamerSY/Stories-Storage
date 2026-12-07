@@ -2,6 +2,7 @@ import { memo, useCallback } from 'react';
 import { Handle, Position } from '@xyflow/react';
 import useStore from '../../store/useStore';
 import { t, getStatusColor } from '../../utils/textHelpers';
+import CharacterAvatar from '../Common/CharacterAvatar';
 
 /**
  * Custom React Flow node for characters.
@@ -36,15 +37,30 @@ const CharacterNode = memo(({ data }) => {
     setHoveredNode(null);
   }, [setHoveredNode]);
 
-  const handleClick = useCallback(() => {
-    setHoveredNode(null);
-    if (graphMode === 'focus') {
-      enterFocusMode(character);
-    } else {
-      setSelectedNode(character);
-      setPanelOpen(true);
-    }
-  }, [character, graphMode, enterFocusMode, setHoveredNode, setSelectedNode, setPanelOpen]);
+  const handleClick = useCallback(
+    (e) => {
+      e.stopPropagation();
+      setHoveredNode(null);
+      if (graphMode === 'focus') {
+        enterFocusMode(character);
+      } else if (selectedNode?.id === character.id) {
+        setSelectedNode(null);
+        setPanelOpen(false);
+      } else {
+        setSelectedNode(character);
+        setPanelOpen(true);
+      }
+    },
+    [
+      character,
+      graphMode,
+      selectedNode?.id,
+      enterFocusMode,
+      setHoveredNode,
+      setSelectedNode,
+      setPanelOpen,
+    ]
+  );
 
   const handleDoubleClick = useCallback(
     (e) => {
@@ -102,10 +118,8 @@ const CharacterNode = memo(({ data }) => {
         </span>
       )}
 
-      {/* Avatar circle with initial */}
-      <div className="node-avatar" style={{ backgroundColor: borderColor }}>
-        <span>{character.name.charAt(0)}</span>
-      </div>
+      {/* Avatar circle with portrait / initial fallback */}
+      <CharacterAvatar character={character} className="node-avatar" />
 
       {/* Name */}
       <div className="node-name">{character.name}</div>

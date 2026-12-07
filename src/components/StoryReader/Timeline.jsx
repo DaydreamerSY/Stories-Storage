@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import useStore from '../../store/useStore';
 import { t as tl } from '../../utils/textHelpers';
 import RichText from '../RichText/RichText';
+import CharacterTag from '../Common/CharacterTag';
 
 /**
  * Timeline view showing story events chronologically, grouped by era.
@@ -133,13 +134,12 @@ export default function Timeline() {
                         (c) => c.id === cId
                       );
                       return char ? (
-                        <span
+                        <CharacterTag
                           key={cId}
+                          character={char}
+                          lang={lang}
                           className="event-char-tag"
-                          style={{ borderColor: char.color, color: char.color }}
-                        >
-                          {char.name}
-                        </span>
+                        />
                       ) : null;
                     })}
                   </div>

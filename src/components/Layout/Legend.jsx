@@ -1,18 +1,17 @@
 import { useTranslation } from 'react-i18next';
 import useStore from '../../store/useStore';
-import { EDGE_STYLES, EDGE_DASH } from '../../utils/graphLayout';
+import { EDGE_STYLES, EDGE_DASH, getDefaultFocusCharacter } from '../../utils/graphLayout';
 
 /**
  * Floating Graph Toolbar & Interactive Relationship Legend:
- * - Quick switch between Overview (Radial Grouped) & Focus (Ego-Centric 1-hop)
- * - Toggle all edge labels in Overview mode
- * - Clickable relationship-type filter pills (Family, Ally, Enemy, Romantic, Professional)
+ * - 5 chart modes: Cluster (Force), Radial (2-Ring), Focus (Ego), Arc Diagram, Matrix
+ * - Smart edge labels toggle (Force, Radial, Arc)
+ * - Clickable relationship-type filter pills (All, Family, Ally, Enemy, Romantic, Professional)
  */
 export default function Legend() {
   const { t } = useTranslation();
   const graphMode = useStore((s) => s.graphMode);
   const setGraphMode = useStore((s) => s.setGraphMode);
-  const exitFocusMode = useStore((s) => s.exitFocusMode);
   const enterFocusMode = useStore((s) => s.enterFocusMode);
   const selectedNode = useStore((s) => s.selectedNode);
   const storyData = useStore((s) => s.storyData);
@@ -31,8 +30,12 @@ export default function Legend() {
   ];
 
   const handleSelectFocus = () => {
-    if (selectedNode) {
-      enterFocusMode(selectedNode);
+    const target =
+      selectedNode ||
+      storyData?.characters?.find((c) => c.id === focusCharacterId) ||
+      getDefaultFocusCharacter(storyData?.characters, storyData?.relationships);
+    if (target) {
+      enterFocusMode(target);
     } else {
       setGraphMode('focus');
     }
@@ -47,26 +50,33 @@ export default function Legend() {
       ? storyData?.characters?.find((c) => c.id === focusCharacterId) || selectedNode
       : null;
 
+  const modes = [
+    { id: 'force',  icon: '🧲', label: t('graph.cluster') },
+    { id: 'radial', icon: '⭕', label: t('graph.radial') },
+    { id: 'focus',  icon: '🎯', label: t('graph.focus'), onClick: handleSelectFocus },
+    { id: 'arc',    icon: '🌈', label: t('graph.arc') },
+    { id: 'matrix', icon: '▦',  label: t('graph.matrix') },
+  ];
+
+  const canToggleLabels = graphMode === 'force' || graphMode === 'radial' || graphMode === 'arc';
+
   return (
     <div className="graph-toolbar">
-      {/* Row 1: View Mode Switcher + Labels toggle */}
+      {/* Row 1: 5 Chart Mode Switcher + Labels toggle */}
       <div className="graph-mode-bar">
         <div className="graph-mode-seg" role="group" aria-label="Graph layout mode">
-          <button
-            className={`mode-btn ${graphMode === 'radial' ? 'active' : ''}`}
-            onClick={exitFocusMode}
-          >
-            🌐 {t('graph.overview')}
-          </button>
-          <button
-            className={`mode-btn ${graphMode === 'focus' ? 'active' : ''}`}
-            onClick={handleSelectFocus}
-          >
-            🎯 {t('graph.focus')}
-          </button>
+          {modes.map((m) => (
+            <button
+              key={m.id}
+              className={`mode-btn ${graphMode === m.id ? 'active' : ''}`}
+              onClick={m.onClick || (() => setGraphMode(m.id))}
+            >
+              {m.icon} {m.label}
+            </button>
+          ))}
         </div>
 
-        {graphMode === 'radial' && (
+        {canToggleLabels && (
           <button
             className={`labels-toggle-btn ${showAllLabels ? 'active' : ''}`}
             onClick={toggleShowAllLabels}

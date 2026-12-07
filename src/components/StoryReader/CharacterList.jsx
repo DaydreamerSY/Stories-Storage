@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import useStore from '../../store/useStore';
 import { t as tl, getStatusColor } from '../../utils/textHelpers';
+import CharacterAvatar from '../Common/CharacterAvatar';
 
 /**
  * Character gallery/list view
@@ -55,12 +56,7 @@ export default function CharacterList() {
                       onClick={() => handleCardClick(char)}
                     >
                       <div className="char-card-header">
-                        <div
-                          className="char-card-avatar"
-                          style={{ backgroundColor: char.color }}
-                        >
-                          {char.name.charAt(0)}
-                        </div>
+                        <CharacterAvatar character={char} className="char-card-avatar" />
                         <div>
                           <h3>{char.name}</h3>
                           <span className="char-card-role">{char.role}</span>

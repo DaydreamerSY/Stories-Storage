@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import useStore from '../../store/useStore';
 import { t as tl } from '../../utils/textHelpers';
 import RichText from '../RichText/RichText';
+import CharacterTag from '../Common/CharacterTag';
 
 /**
  * Classify an event by its display kind:
@@ -220,13 +221,12 @@ export default function StoryBeats() {
                       {event.characters.map((cId) => {
                         const c = chars.find((x) => x.id === cId);
                         return c ? (
-                          <span
+                          <CharacterTag
                             key={cId}
+                            character={c}
+                            lang={lang}
                             className="beats-char-tag"
-                            style={{ borderColor: c.color, color: c.color }}
-                          >
-                            {c.name}
-                          </span>
+                          />
                         ) : null;
                       })}
                     </div>

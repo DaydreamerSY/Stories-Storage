@@ -1,6 +1,7 @@
 import { useMemo, useState, useCallback } from 'react';
 import { createPortal } from 'react-dom';
 import { buildEntityMap, buildEntityPattern } from '../../utils/entityIndex';
+import CharacterAvatar from '../Common/CharacterAvatar';
 
 /**
  * RichText — parses a plain text string and highlights named entities inline.
@@ -110,11 +111,20 @@ export default function RichText({ text, lang = 'en', storyData }) {
             onMouseEnter={() => setTooltip((t) => t)}
           >
             <div className="entity-tooltip-header">
-              <span className="entity-tooltip-icon">{tooltip.entity.icon}</span>
-              <strong className="entity-tooltip-name">{tooltip.entity.name}</strong>
-              <span className="entity-tooltip-label">
-                {tooltip.entity.label?.[lang] || tooltip.entity.label?.en}
-              </span>
+              {tooltip.entity.character ? (
+                <CharacterAvatar
+                  character={tooltip.entity.character}
+                  className="entity-tooltip-avatar"
+                />
+              ) : (
+                <span className="entity-tooltip-icon">{tooltip.entity.icon}</span>
+              )}
+              <div className="entity-tooltip-title-group">
+                <strong className="entity-tooltip-name">{tooltip.entity.name}</strong>
+                <span className="entity-tooltip-label">
+                  {tooltip.entity.label?.[lang] || tooltip.entity.label?.en}
+                </span>
+              </div>
             </div>
             <p className="entity-tooltip-desc">
               {/* desc can be a string or a { en, vi } object */}

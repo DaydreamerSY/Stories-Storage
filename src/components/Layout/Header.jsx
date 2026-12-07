@@ -98,8 +98,8 @@ export default function Header() {
       </div>
 
       <div className="header-right">
-        {/* Era filter — graph Overview mode only */}
-        {storyData?.eras && activeTab === 'graph' && graphMode === 'radial' && (
+        {/* Era filter — all overview chart modes */}
+        {storyData?.eras && activeTab === 'graph' && graphMode !== 'focus' && (
           <select
             className="filter-select"
             value={eraFilter}
@@ -114,8 +114,8 @@ export default function Header() {
           </select>
         )}
 
-        {/* Group filter — graph Overview mode only */}
-        {activeTab === 'graph' && graphMode === 'radial' && (
+        {/* Group filter — all overview chart modes */}
+        {activeTab === 'graph' && graphMode !== 'focus' && (
           <select
             className="filter-select"
             value={groupFilter}

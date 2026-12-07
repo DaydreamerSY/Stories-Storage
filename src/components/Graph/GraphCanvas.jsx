@@ -42,11 +42,9 @@ export default function GraphCanvas() {
   const panelOpen = useStore((s) => s.panelOpen);
   const hoveredEdgeId = useStore((s) => s.hoveredEdgeId);
   const setHoveredEdgeId = useStore((s) => s.setHoveredEdgeId);
+  const setHoveredNode = useStore((s) => s.setHoveredNode);
   const setSelectedNode = useStore((s) => s.setSelectedNode);
   const setPanelOpen = useStore((s) => s.setPanelOpen);
-
-  // Active Spotlight node: hovered node takes precedence over selected node
-  const activeNodeId = hoveredNode?.id || selectedNode?.id || null;
 
   const { nodes: computedNodes, edges: computedEdges, resolvedFocusId } = useMemo(
     () =>
@@ -57,7 +55,8 @@ export default function GraphCanvas() {
         relationshipFilter,
         graphMode,
         focusCharacterId,
-        activeNodeId,
+        selectedNodeId: selectedNode?.id || null,
+        hoveredNodeId: hoveredNode?.id || null,
         hoveredEdgeId,
         showAllLabels,
       }),
@@ -69,7 +68,8 @@ export default function GraphCanvas() {
       relationshipFilter,
       graphMode,
       focusCharacterId,
-      activeNodeId,
+      selectedNode?.id,
+      hoveredNode?.id,
       hoveredEdgeId,
       showAllLabels,
     ]
@@ -120,12 +120,35 @@ export default function GraphCanvas() {
     return () => window.clearTimeout(timer);
   }, [layoutKey, panelOpen, computedNodes.length, fitView]);
 
+  const clearSelection = useCallback(() => {
+    setSelectedNode(null);
+    setPanelOpen(false);
+    setHoveredNode(null);
+    setHoveredEdgeId(null);
+  }, [setSelectedNode, setPanelOpen, setHoveredNode, setHoveredEdgeId]);
+
+  // Allow pressing Escape to unselect character & exit Spotlight
+  useEffect(() => {
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape' && graphMode !== 'focus') {
+        clearSelection();
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [graphMode, clearSelection]);
+
   const onPaneClick = useCallback(() => {
-    if (graphMode === 'radial') {
-      setSelectedNode(null);
-      setPanelOpen(false);
+    if (graphMode !== 'focus') {
+      clearSelection();
     }
-  }, [graphMode, setSelectedNode, setPanelOpen]);
+  }, [graphMode, clearSelection]);
+
+  const onEdgeClick = useCallback(() => {
+    if (graphMode !== 'focus' && selectedNode) {
+      clearSelection();
+    }
+  }, [graphMode, selectedNode, clearSelection]);
 
   const onEdgeMouseEnter = useCallback(
     (_, edge) => {
@@ -148,6 +171,7 @@ export default function GraphCanvas() {
         onNodesChange={onNodesChange}
         onEdgesChange={onEdgesChange}
         onPaneClick={onPaneClick}
+        onEdgeClick={onEdgeClick}
         onEdgeMouseEnter={onEdgeMouseEnter}
         onEdgeMouseLeave={onEdgeMouseLeave}
         nodeTypes={nodeTypes}
