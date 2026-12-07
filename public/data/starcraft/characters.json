@@ -1,0 +1,890 @@
+[
+  {
+    "id": "jim-raynor",
+    "name": "Jim Raynor",
+    "aliases": ["Raynor", "James Raynor"],
+    "role": "protagonist",
+    "group": "heroes",
+    "avatar": "",
+    "color": "#2563EB",
+    "bio": {
+      "en": "Former Confederate soldier (Heaven's Devils), outlaw alongside Tychus Findlay, and Mar Sara colonial marshal turned legendary rebel commander of Raynor's Raiders. Joined Arcturus Mengsk's Sons of Korhal to fight Confederate tyranny, only to defect in disgust after Mengsk fed Tarsonis to the Zerg and abandoned Sarah Kerrigan. Forged deep brotherhoods with Protoss heroes Tassadar, Fenix, Zeratul, and Artanis. In Wings of Liberty, he assembled the Xel'Naga Keystone to restore Kerrigan's humanity on Char — executing his old friend Tychus to protect her. Fought alongside Valerian Mengsk, Artanis, and Kerrigan in the End War to slay Amon. In 2508, Kerrigan returned for him at Joeyray's Bar on Mar Sara, and both vanished into legend.",
+      "vi": "Cựu binh Liên Bang (đơn vị Heaven's Devils), kẻ ngoài vòng pháp luật cùng Tychus Findlay và cảnh sát trưởng Mar Sara trở thành thủ lĩnh huyền thoại của Raynor's Raiders. Gia nhập Sons of Korhal của Arcturus Mengsk chống áp bức, nhưng dứt áo ra đi phẫn nộ khi Mengsk hiến Tarsonis cho Zerg và bỏ rơi Sarah Kerrigan. Kết tình huynh đệ sâu sắc với các anh hùng Protoss như Tassadar, Fenix, Zeratul và Artanis. Trong Wings of Liberty, anh lắp ghép Keystone Xel'Naga giải nhiễm Kerrigan trên Char — buộc phải bắn hạ người bạn cũ Tychus để bảo vệ cô. Chiến đấu cùng Valerian Mengsk, Artanis và Kerrigan trong Cuộc Chiến Tận Thế để diệt Amon. Năm 2508, Kerrigan quay lại đón anh tại Joeyray's Bar trên Mar Sara và cả hai biến mất thành huyền thoại."
+    },
+    "stats": {
+      "firstAppearance": "StarCraft (1998) / Heaven's Devils (2491)",
+      "affiliation": {
+        "en": "Confederacy → Sons of Korhal → Raynor's Raiders → Dominion",
+        "vi": "Liên Bang → Sons of Korhal → Raynor's Raiders → Đế Chế"
+      },
+      "status": {
+        "en": "Missing (Vanished with Kerrigan, 2508)",
+        "vi": "Mất tích (Biến mất cùng Kerrigan, 2508)"
+      },
+      "keyTraits": {
+        "en": "Unbreakable conscience, Tactical grit, Cross-species diplomacy, Devotion to Kerrigan",
+        "vi": "Lương tri bất khuất, Bản lĩnh chiến thuật, Ngoại giao xuyên chủng tộc, Tình yêu dành cho Kerrigan"
+      }
+    },
+    "appearances": ["heavens-devils", "devils-due", "sc1", "brood-war", "wol", "flashpoint", "hots", "lotv"],
+    "era": "great-war"
+  },
+  {
+    "id": "zeratul",
+    "name": "Zeratul",
+    "role": "protagonist",
+    "group": "heroes",
+    "avatar": "",
+    "color": "#10B981",
+    "bio": {
+      "en": "Legendary Dark Templar (Nerazim) prelate and prophet who bridged the ancient chasm between Khalai and Nerazim. During the Great War, he slew Cerebrate Zasz on Char — unwittingly exposing Aiur's coordinates to the Overmind, a guilt that haunted him forever. He taught Tassadar to combine Khala and Void energies to destroy the Overmind. In Brood War, Kerrigan forced him to kill his own corrupted Matriarch, Raszagal, and he uncovered Samir Duran's Hybrid labs in Dark Origin. Spending years in exile decoding the Xel'Naga prophecy, he delivered the Ihan Crystal to Raynor (saving Kerrigan's life) and guided Artanis on Aiur before sacrificing himself to sever Artanis's nerve cords from Amon's control.",
+      "vi": "Giáo trưởng Dark Templar (Nerazim) huyền thoại và nhà tiên tri hàn gắn hố sâu nghìn năm giữa Khalai và Nerazim. Trong Đại Chiến, ông hạ sát Cerebrate Zasz trên Char — vô tình làm lộ tọa độ Aiur cho Overmind, nỗi dằn vặt đeo bám ông suốt đời. Ông truyền dạy Tassadar cách hợp nhất Khala và Hư Không để diệt Overmind. Trong Brood War, Kerrigan ép ông tự tay kết liễu Nữ Tộc Trưởng Raszagal bị tha hóa, rồi ông phát hiện phòng thí nghiệm Hybrid của Samir Duran trong Dark Origin. Dành nhiều năm lưu đày giải mã lời tiên tri Xel'Naga, ông trao tinh thể Ihan cho Raynor (cứu mạng Kerrigan) và dẫn lối Artanis trên Aiur trước khi hy sinh để cắt dây thần kinh giải thoát Artanis khỏi Amon."
+    },
+    "stats": {
+      "firstAppearance": "StarCraft (1998)",
+      "affiliation": {
+        "en": "Nerazim → The Daelaam",
+        "vi": "Nerazim → Liên Minh Daelaam"
+      },
+      "status": {
+        "en": "Deceased (Sacrificed on Aiur, 2506)",
+        "vi": "Đã chết (Hy sinh trên Aiur, 2506)"
+      },
+      "keyTraits": {
+        "en": "Master of Void energies, Seeker of Xel'Naga prophecy, Burden of guilt, Ultimate sacrifice",
+        "vi": "Bậc thầy năng lượng Hư Không, Người truy tìm tiên tri Xel'Naga, Gánh nặng tội lỗi, Sự hy sinh tối thượng"
+      }
+    },
+    "appearances": ["sc1", "brood-war", "dark-templar-saga", "wol", "hots", "whispers-of-oblivion", "lotv"],
+    "era": "great-war"
+  },
+  {
+    "id": "artanis",
+    "name": "Artanis",
+    "role": "protagonist",
+    "group": "heroes",
+    "avatar": "",
+    "color": "#F59E0B",
+    "bio": {
+      "en": "Young Protoss Praetor who rose from the ashes of Aiur to become Hierarch of the unified Daelaam. In Brood War, he helped Zeratul activate the Shakuras Xel'Naga Temple and led the Protoss fleet at Char. In Legacy of the Void, his dream of reclaiming Aiur turned to nightmare when Amon hijacked the Khala; saved by Zeratul's dying sacrifice, Artanis took command of the ancient arkship Spear of Adun. Uniting Khalai, Nerazim, Purifiers (Talandar), and Alarak's Tal'darim, he liberated Aiur by urging all Protoss to sever their nerve cords, then marched into the Void with Raynor and Kerrigan to destroy Amon. Now guides the Daelaam through a fragile galactic peace.",
+      "vi": "Chấp Chính Quan Protoss trẻ tuổi vươn lên từ đống tro tàn Aiur để trở thành Đại Thủ Lĩnh của Daelaam thống nhất. Trong Brood War, anh cùng Zeratul kích hoạt Đền Xel'Naga trên Shakuras và chỉ huy hạm đội tại Char. Trong Legacy of the Void, giấc mơ giành lại Aiur biến thành ác mộng khi Amon chiếm đoạt Khala; được cứu nhờ sự hy sinh của Zeratul, Artanis nắm quyền siêu tàu cổ Spear of Adun. Hợp nhất Khalai, Nerazim, Purifiers (Talandar) và Tal'darim của Alarak, anh giải phóng Aiur bằng cách kêu gọi toàn dân cắt bỏ dây thần kinh, rồi tiến vào Hư Không cùng Raynor và Kerrigan diệt Amon. Nay anh dẫn dắt Daelaam trong nền hòa bình mong manh."
+    },
+    "stats": {
+      "firstAppearance": "StarCraft: Brood War (1998)",
+      "affiliation": {
+        "en": "Khalai → Hierarch of the Daelaam",
+        "vi": "Khalai → Đại Thủ Lĩnh Daelaam"
+      },
+      "status": {
+        "en": "Active (Hierarch of the Daelaam)",
+        "vi": "Còn hoạt động (Đại Thủ Lĩnh Daelaam)"
+      },
+      "keyTraits": {
+        "en": "Unifying visionary, Humble leadership, Dual psi-blades, Breaker of ancient dogma",
+        "vi": "Tầm nhìn thống nhất, Lãnh đạo khiêm nhường, Song kiếm tâm linh, Người phá bỏ giáo điều cổ hủ"
+      }
+    },
+    "appearances": ["brood-war", "wol", "lotv", "evolution"],
+    "era": "brood-war"
+  },
+  {
+    "id": "tassadar",
+    "name": "Tassadar",
+    "role": "protagonist",
+    "group": "heroes",
+    "avatar": "",
+    "color": "#38BDF8",
+    "bio": {
+      "en": "High Templar and Executor of the Protoss Expeditionary Force who defied the Conclave's orders to incinerate Terran worlds, choosing instead to protect humanity and befriend Jim Raynor. Labeled a heretic for allying with the Dark Templar Zeratul on Char, Tassadar sparked a brief Protoss civil war to save Aiur from the Conclave's blindness. In the climax of the Great War, he channeled both the Khala and Void energies into his carrier Gantrithor and rammed the Zerg Overmind, obliterating it at the cost of his life. Years later, the Xel'Naga Ouros wore Tassadar's form to guide Zeratul toward the final prophecy.",
+      "vi": "High Templar và Chấp Hành Quan của Hạm Đội Viễn Chinh Protoss đã bất tuân lệnh Hội Đồng Conclave thiêu rụi các hành tinh Terran, chọn bảo vệ nhân loại và kết bạn với Jim Raynor. Bị coi là kẻ dị giáo vì liên minh với Dark Templar Zeratul trên Char, Tassadar buộc phải đối đầu nội chiến để cứu Aiur khỏi sự mù quáng của Conclave. Ở cao trào Đại Chiến, ông dẫn truyền đồng thời năng lượng Khala và Hư Không vào chiến hạm Gantrithor lao thẳng vào Zerg Overmind, tiêu diệt nó bằng chính sinh mạng mình. Nhiều năm sau, Xel'Naga Ouros mượn hình hài Tassadar để dẫn lối Zeratul tới lời tiên tri cuối cùng."
+    },
+    "stats": {
+      "firstAppearance": "StarCraft (1998)",
+      "affiliation": {
+        "en": "Protoss Templar Caste (Khalai)",
+        "vi": "Đẳng Cấp Chiến Binh Templar (Khalai)"
+      },
+      "status": {
+        "en": "Deceased (Sacrificed on Aiur, 2500)",
+        "vi": "Đã chết (Hy sinh trên Aiur, 2500)"
+      },
+      "keyTraits": {
+        "en": "Compassion beyond caste, Khala-Void synthesis, Savior of Aiur, Moral compass of the Protoss",
+        "vi": "Lòng trắc ẩn vượt đẳng cấp, Hợp nhất Khala–Hư Không, Vị cứu tinh Aiur, Kim chỉ nam đạo đức Protoss"
+      }
+    },
+    "appearances": ["sc1", "wol-vision"],
+    "era": "great-war"
+  },
+  {
+    "id": "fenix-talandar",
+    "name": "Fenix / Talandar",
+    "aliases": ["Fenix", "Talandar"],
+    "role": "supporting",
+    "group": "heroes",
+    "avatar": "",
+    "color": "#0EA5E9",
+    "bio": {
+      "en": "Steward of the Templar and legendary Praetor who fell defending Antioch on Aiur, only to be interred inside a Dragoon exoskeleton to keep fighting beside Tassadar and Jim Raynor. In Brood War, Fenix forged a fierce friendship with Raynor — until Kerrigan betrayed their alliance and slaughtered him on Korhal. Centuries earlier, the Conclave had secretly copied Fenix's neural patterns into a Purifier shell; awakened by Artanis in Legacy of the Void, this robotic warrior wrestled with his identity before embracing a new name — Talandar ('Mighty Heart') — and uniting the Purifiers with the Daelaam.",
+      "vi": "Chiến binh huyền thoại và Chấp Chính Quan ngã xuống khi bảo vệ Antioch trên Aiur, sau được đặt vào khung giáp Dragoon để tiếp tục sát cánh cùng Tassadar và Jim Raynor. Trong Brood War, Fenix kết tình tri kỷ sâu nặng với Raynor — cho đến khi Kerrigan phản bội liên minh và sát hại ông trên Korhal. Trước đó, Conclave từng bí mật sao chép ký ức thần kinh của Fenix vào cơ thể Purifier; được Artanis đánh thức trong Legacy of the Void, chiến binh cơ khí ấy giằng xé về bản ngã trước khi chọn tên mới — Talandar ('Trái Tim Hùng Mạnh') — và đưa phe Purifiers gia nhập Daelaam."
+    },
+    "stats": {
+      "firstAppearance": "StarCraft (1998) / Legacy of the Void (2015)",
+      "affiliation": {
+        "en": "Khalai Templar → Purifiers / Daelaam",
+        "vi": "Chiến Binh Khalai → Purifiers / Daelaam"
+      },
+      "status": {
+        "en": "Deceased (Original Fenix, 2501) / Active (Talandar)",
+        "vi": "Đã chết (Fenix gốc, 2501) / Còn hoạt động (Talandar)"
+      },
+      "keyTraits": {
+        "en": "Warrior honor, Brotherhood with Raynor, Identity rebirth as Talandar, Leader of the Purifiers",
+        "vi": "Danh dự chiến binh, Tình huynh đệ với Raynor, Tái sinh bản ngã Talandar, Thủ lĩnh Purifiers"
+      }
+    },
+    "appearances": ["sc1", "brood-war", "lotv"],
+    "era": "great-war"
+  },
+  {
+    "id": "matt-horner",
+    "name": "Matt Horner",
+    "aliases": ["Horner"],
+    "role": "supporting",
+    "group": "heroes",
+    "avatar": "",
+    "color": "#3B82F6",
+    "bio": {
+      "en": "Idealist young captain of the Hyperion and Jim Raynor's steadfast second-in-command from the fall of Tarsonis through the End War. Where Raynor succumbed to bitterness and drink during the Interbellum, Horner kept Raynor's Raiders alive through sheer moral conviction and tactical discipline. He orchestrated the UNN broadcast exposing Arcturus Mengsk's Tarsonis crimes, commanded the Hyperion above Char and Korhal, and rose to Admiral of the reformed Terran Dominion Fleet under Emperor Valerian Mengsk — navigating post-war crises alongside Mira Han and Nova Terra.",
+      "vi": "Thuyền trưởng trẻ đầy lý tưởng của chiến hạm Hyperion và phó chỉ huy trung kiên của Jim Raynor từ ngày Tarsonis thất thủ tới Cuộc Chiến Tận Thế. Khi Raynor chìm trong men rượu thời Interbellum, chính Horner giữ cho Raynor's Raiders tồn tại nhờ niềm tin đạo đức và kỷ luật chiến thuật. Anh dàn dựng buổi phát sóng UNN vạch trần tội ác Tarsonis của Arcturus Mengsk, chỉ huy Hyperion trên bầu trời Char và Korhal, rồi trở thành Đô Đốc Hạm Đội Đế Chế Cải Cách dưới thời Hoàng Đế Valerian Mengsk."
+    },
+    "stats": {
+      "firstAppearance": "Queen of Blades (2006) / Wings of Liberty (2010)",
+      "affiliation": {
+        "en": "Sons of Korhal → Raynor's Raiders → Dominion Fleet Admiral",
+        "vi": "Sons of Korhal → Raynor's Raiders → Đô Đốc Hạm Đội Đế Chế"
+      },
+      "status": {
+        "en": "Active (Dominion Admiral)",
+        "vi": "Còn hoạt động (Đô Đốc Đế Chế)"
+      },
+      "keyTraits": {
+        "en": "Steadfast idealism, Fleet command mastery, Moral anchor for Raynor, Reluctant husband to Mira Han",
+        "vi": "Lý tưởng kiên định, Bậc thầy chỉ huy hạm đội, Điểm tựa đạo đức của Raynor, Cuộc hôn nhân bất đắc dĩ với Mira Han"
+      }
+    },
+    "appearances": ["queen-of-blades", "wol", "flashpoint", "hots", "lotv", "nova-covert-ops", "evolution"],
+    "era": "great-war"
+  },
+  {
+    "id": "valerian-mengsk",
+    "name": "Valerian Mengsk",
+    "aliases": ["Valerian"],
+    "role": "supporting",
+    "group": "heroes",
+    "avatar": "",
+    "color": "#60A5FA",
+    "bio": {
+      "en": "Crown Prince and later reforming Emperor of the Terran Dominion — the antithesis of his ruthless father, Arcturus Mengsk. Introduced in The Dark Templar Saga as a scholarly heir fascinated by Xel'Naga archaeology, Valerian funded the Moebius Foundation to assemble the Keystone and shocked the galaxy by allying with rebel Jim Raynor to invade Char and save Sarah Kerrigan. Following Arcturus's death in Heart of the Swarm, Valerian ascended the throne, ended Dominion propaganda and Ghost abuse, fought Amon alongside Artanis, survived the Defenders of Man coup in Nova Covert Ops, and pursued historic diplomacy with Zagara in StarCraft: Evolution.",
+      "vi": "Hoàng Thái Tử và sau này là Hoàng Đế cải cách của Đế Chế Terran — hình ảnh đối lập hoàn toàn với người cha tàn bạo Arcturus Mengsk. Xuất hiện từ The Dark Templar Saga như một hoàng tử học giả say mê khảo cổ Xel'Naga, Valerian tài trợ Tổ Chức Moebius tìm Keystone và gây chấn động khi liên minh cùng quân nổi dậy Jim Raynor tiến công Char cứu Sarah Kerrigan. Sau cái chết của Arcturus trong Heart of the Swarm, Valerian đăng cơ, xóa bỏ tuyên truyền độc tài và lạm dụng Ghost, sát cánh cùng Artanis chống Amon, vượt qua âm mưu đảo chính Defenders of Man trong Nova Covert Ops và theo đuổi ngoại giao lịch sử với Zagara trong StarCraft: Evolution."
+    },
+    "stats": {
+      "firstAppearance": "Firstborn (2007) / Wings of Liberty (2010)",
+      "affiliation": {
+        "en": "Terran Dominion (Emperor)",
+        "vi": "Đế Chế Terran (Hoàng Đế)"
+      },
+      "status": {
+        "en": "Active (Emperor of the Terran Dominion)",
+        "vi": "Còn hoạt động (Hoàng Đế Đế Chế Terran)"
+      },
+      "keyTraits": {
+        "en": "Scholarly reformer, Breaking father's tyranny, Xel'Naga researcher, Galactic diplomat",
+        "vi": "Nhà cải cách uyên bác, Phá bỏ di sản bạo chúa của cha, Nhà nghiên cứu Xel'Naga, Nhà ngoại giao thiên hà"
+      }
+    },
+    "appearances": ["dark-templar-saga", "wol", "flashpoint", "hots", "lotv", "nova-covert-ops", "evolution"],
+    "era": "interbellum"
+  },
+  {
+    "id": "vorazun",
+    "name": "Vorazun",
+    "role": "supporting",
+    "group": "heroes",
+    "avatar": "",
+    "color": "#8B5CF6",
+    "bio": {
+      "en": "Matriarch of the Nerazim (Dark Templar) and daughter of Matriarch Raszagal, carrying the heavy legacy of her mother's corruption and death at Zeratul's hands. Fiercely skeptical of Khalai dominance at first, Vorazun became Hierarch Artanis's sharpest strategic partner aboard the Spear of Adun during Legacy of the Void. She made the agonizing decision to overcharge the Shakuras Xel'Naga Temple and destroy her own homeworld to deny Amon a Zerg staging ground, cementing true equality between Nerazim and Khalai within the Daelaam.",
+      "vi": "Nữ Tộc Trưởng người Nerazim (Dark Templar) và con gái của Raszagal, mang trên vai di sản đau thương từ sự tha hóa và cái chết của mẹ dưới tay Zeratul. Ban đầu luôn cảnh giác trước sự áp đảo của Khalai, Vorazun trở thành cộng sự chiến lược sắc bén nhất của Đại Thủ Lĩnh Artanis trên Spear of Adun trong Legacy of the Void. Bà đưa ra quyết định đớn đau là kích nổ Đền Xel'Naga hủy diệt chính quê hương Shakuras để chặn đứng Zerg của Amon, khẳng định vị thế bình đẳng thực sự giữa Nerazim và Khalai trong Daelaam."
+    },
+    "stats": {
+      "firstAppearance": "Twilight (2009) / Legacy of the Void (2015)",
+      "affiliation": {
+        "en": "Nerazim Matriarch → The Daelaam",
+        "vi": "Nữ Tộc Trưởng Nerazim → Daelaam"
+      },
+      "status": {
+        "en": "Active (Matriarch of the Nerazim)",
+        "vi": "Còn hoạt động (Nữ Tộc Trưởng Nerazim)"
+      },
+      "keyTraits": {
+        "en": "Void shadow-scythe master, Pragmatic resolve, Sacrifice of Shakuras, Fierce Nerazim advocate",
+        "vi": "Bậc thầy lưỡi hái Hư Không, Quyết đoán thực tế, Hy sinh Shakuras, Tiếng nói kiên cường của Nerazim"
+      }
+    },
+    "appearances": ["dark-templar-saga", "lotv"],
+    "era": "end-war"
+  },
+  {
+    "id": "karax",
+    "name": "Karax",
+    "role": "supporting",
+    "group": "heroes",
+    "avatar": "",
+    "color": "#14B8A6",
+    "bio": {
+      "en": "Brilliant Khalai Phase-Smith (engineer caste) who rose above rigid Protoss caste barriers to become chief engineer of the ancient arkship Spear of Adun. While traditionalists looked down on craftsmen, Karax decoded Solarite systems, repaired the Keystone, helped restore Talandar and liberate the Purifiers on Cybros, and earned formal induction into the Templar warrior caste by Artanis himself. Represents the meritocratic future of the post-Khala Daelaam.",
+      "vi": "Kỹ Sư Pha (đẳng cấp Khalai thợ rèn) thiên tài đã vượt qua rào cản đẳng cấp hà khắc của Protoss để trở thành kỹ sư trưởng trên siêu tàu cổ Spear of Adun. Dù giới bảo thủ từng coi thường tầng lớp thợ thủ công, Karax giải mã hệ thống Solarite, sửa chữa Keystone, góp công khôi phục Talandar cùng phe Purifiers trên Cybros và được chính Artanis phong vào đẳng cấp chiến binh Templar. Đại diện cho tương lai trọng nhân tài của Daelaam hậu Khala."
+    },
+    "stats": {
+      "firstAppearance": "Legacy of the Void (2015)",
+      "affiliation": {
+        "en": "Khalai Caste → Templar / Daelaam",
+        "vi": "Đẳng Cấp Khalai → Templar / Daelaam"
+      },
+      "status": {
+        "en": "Active (Chief Phase-Smith of the Daelaam)",
+        "vi": "Còn hoạt động (Kỹ Sư Pha Trưởng Daelaam)"
+      },
+      "keyTraits": {
+        "en": "Solarite engineering genius, Servo-arm combatant, Caste-barrier breaker, Purifier ally",
+        "vi": "Thiên tài kỹ thuật Solarite, Chiến đấu bằng tay cơ khí, Phá bỏ rào cản đẳng cấp, Đồng minh của Purifiers"
+      }
+    },
+    "appearances": ["lotv"],
+    "era": "end-war"
+  },
+  {
+    "id": "ouros",
+    "name": "Ouros",
+    "role": "supporting",
+    "group": "heroes",
+    "avatar": "",
+    "color": "#FDE047",
+    "bio": {
+      "en": "The last surviving benevolent Xel'Naga, imprisoned inside the Void for millennia after Amon slaughtered the rest of their kind at Ulnar. Unable to act directly in the physical universe, Ouros projected visions across the cosmos — appearing to Zeratul in the familiar guise of Tassadar — to guide Protoss, Terran, and Zerg toward stopping Amon. In Into the Void, after Raynor, Artanis, and Kerrigan broke his prison, Ouros recognized Kerrigan's unique fusion of free will, Purity of Essence, and Purity of Form, transferring his remaining Xel'Naga essence to her so she could ascend and destroy Amon forever.",
+      "vi": "Xel'Naga thiện lương cuối cùng còn sống sót, bị giam cầm trong Hư Không hàng thiên niên kỷ sau khi Amon tàn sát đồng loại tại Ulnar. Không thể trực tiếp hành động trong thế giới vật chất, Ouros gửi những khải tượng xuyên vũ trụ — hiện thân trước Zeratul dưới hình hài quen thuộc của Tassadar — để dẫn dắt Protoss, Terran và Zerg ngăn chặn Amon. Trong Into the Void, sau khi Raynor, Artanis và Kerrigan phá vỡ nhà ngục của ngài, Ouros nhận ra ở Kerrigan sự giao hòa độc nhất giữa ý chí tự do, Thuần Khiết Bản Chất và Hình Hài, nên truyền toàn bộ tinh chất Xel'Naga cho cô thăng hoa và tiêu diệt Amon vĩnh viễn."
+    },
+    "stats": {
+      "firstAppearance": "Wings of Liberty (as Tassadar's vision, 2010) / Legacy of the Void (2015)",
+      "affiliation": {
+        "en": "The Xel'Naga",
+        "vi": "Chủng Tộc Xel'Naga"
+      },
+      "status": {
+        "en": "Deceased (Merged essence into Kerrigan, 2506)",
+        "vi": "Đã chết (Truyền tinh chất vào Kerrigan, 2506)"
+      },
+      "keyTraits": {
+        "en": "Last benevolent Xel'Naga, Prophet behind Tassadar's vision, Keeper of the Infinite Cycle, Mentor of ascension",
+        "vi": "Xel'Naga thiện lương cuối cùng, Chủ nhân khải tượng Tassadar, Người giữ Chu Kỳ Vô Tận, Dẫn đường thăng hoa"
+      }
+    },
+    "appearances": ["wol", "lotv"],
+    "era": "ancient-origins"
+  },
+  {
+    "id": "sarah-kerrigan",
+    "name": "Sarah Kerrigan",
+    "aliases": ["Kerrigan", "Queen of Blades", "Nữ Hoàng Lưỡi Kiếm"],
+    "role": "protagonist",
+    "group": "neutral",
+    "avatar": "",
+    "color": "#A855F7",
+    "bio": {
+      "en": "The tragic, transcendent center of the entire StarCraft saga. Once a gifted human child tortured into a Confederate Ghost assassin (who killed Angus Mengsk under neural conditioning), Sarah Kerrigan was freed by Arcturus Mengsk — only to be callously betrayed and abandoned to the Zerg on Tarsonis. Transformed by the Overmind into the Queen of Blades, she conquered the entire Swarm in Brood War through ruthless genius, murdering Fenix, Duke, and Raszagal. De-infested by Jim Raynor using the Keystone on Char (Wings of Liberty), she voluntarily traveled to Zerus in Heart of the Swarm to become the Primal Queen of Blades — free of Amon's taint — killed Arcturus Mengsk, and in Into the Void absorbed Ouros's essence to ascend as a Xel'Naga, annihilate Amon, and restore life across the cosmos before reuniting with Raynor.",
+      "vi": "Trái tim bi tráng và siêu việt của toàn bộ sử thi StarCraft. Từng là cô bé có năng lực tâm linh bị Liên Bang tra tấn thành sát thủ Ghost (từng giết Angus Mengsk dưới sự tẩy não), Sarah Kerrigan được Arcturus Mengsk giải cứu — chỉ để bị hắn nhẫn tâm bỏ rơi cho Zerg trên Tarsonis. Bị Overmind biến đổi thành Nữ Hoàng Lưỡi Kiếm, cô thống trị toàn bộ Swarm trong Brood War bằng mưu lược tàn nhẫn, sát hại Fenix, Duke và Raszagal. Được Jim Raynor dùng Keystone giải nhiễm trên Char (Wings of Liberty), cô tự nguyện tới Zerus trong Heart of the Swarm để hóa thành Nữ Hoàng Lưỡi Kiếm Nguyên Thủy — thoát khỏi ô uế của Amon — giết Arcturus Mengsk, rồi trong Into the Void hấp thụ tinh chất của Ouros thăng hoa thành Xel'Naga, hủy diệt Amon và tái sinh sự sống trước khi hội ngộ Raynor."
+    },
+    "stats": {
+      "firstAppearance": "StarCraft (1998)",
+      "affiliation": {
+        "en": "Confederacy → Sons of Korhal → Zerg Swarm → Ascended Xel'Naga",
+        "vi": "Liên Bang → Sons of Korhal → Bầy Đàn Zerg → Xel'Naga Thăng Hoa"
+      },
+      "status": {
+        "en": "Active (Ascended Xel'Naga; departed with Raynor, 2508)",
+        "vi": "Còn hoạt động (Xel'Naga thăng hoa; rời đi cùng Raynor, 2508)"
+      },
+      "keyTraits": {
+        "en": "Class-12 Psionic, Victim → Monster → Goddess arc, Unmatched strategic ruthlessness, Redemption via free will",
+        "vi": "Tâm linh cấp 12, Hành trình Nạn nhân → Quái vật → Nữ thần, Mưu lược tàn nhẫn vô song, Cứu chuộc bằng ý chí tự do"
+      }
+    },
+    "appearances": ["sc1", "brood-war", "queen-of-blades", "wol", "flashpoint", "hots", "lotv"],
+    "era": "great-war"
+  },
+  {
+    "id": "nova-terra",
+    "name": "Nova Terra",
+    "aliases": ["Nova", "November Terra"],
+    "role": "protagonist",
+    "group": "neutral",
+    "avatar": "",
+    "color": "#06B6D4",
+    "bio": {
+      "en": "Born November Annabella Terra into one of Tarsonis's aristocratic Old Families, Nova unleashed a devastating involuntary psionic blast when her family was murdered during the fall of Tarsonis (Ghost: Nova). Recruited and mind-wiped at the Dominion Ghost Academy alongside Gabriel Tosh, she became the Dominion's deadliest Ghost operative — hunting Tosh's Spectres in Wings of Liberty and capturing Jim Raynor in Heart of the Swarm. In Nova Covert Ops, after the Defenders of Man wiped her memory to frame her, Nova uncovered General Carolina Davis's false-flag Zerg conspiracy, executed Davis in defiance of direct orders, and went rogue aboard the Griffin to defend the Dominion on her own terms (continuing in Nature of the Beast).",
+      "vi": "Sinh ra với tên November Annabella Terra trong một Đại Gia Tộc Tarsonis, Nova từng vô thức phóng ra luồng sóng tâm linh hủy diệt khi gia đình bị sát hại lúc Tarsonis sụp đổ (Ghost: Nova). Bị tuyển vào Học Viện Ghost của Đế Chế và xóa ký ức cùng Gabriel Tosh, cô trở thành đặc vụ Ghost nguy hiểm nhất Dominion — truy săn phe Spectre của Tosh trong Wings of Liberty và bắt giữ Jim Raynor trong Heart of the Swarm. Trong Nova Covert Ops, sau khi bị Defenders of Man xóa trí nhớ để gài bẫy, Nova vạch trần âm mưu Zerg giả mạo của Tướng Carolina Davis, xử tử Davis bất chấp mệnh lệnh và hoạt động độc lập cùng chiến hạm Griffin để bảo vệ Dominion theo cách riêng (tiếp nối trong Nature of the Beast)."
+    },
+    "stats": {
+      "firstAppearance": "StarCraft: Ghost: Nova (2006) / Wings of Liberty (2010)",
+      "affiliation": {
+        "en": "Terran Dominion Ghost Program → Independent Operative (Griffin)",
+        "vi": "Chương Trình Ghost Đế Chế → Đặc Vụ Độc Lập (Griffin)"
+      },
+      "status": {
+        "en": "Active (Rogue Protector of the Dominion)",
+        "vi": "Còn hoạt động (Người bảo vệ ngầm của Đế Chế)"
+      },
+      "keyTraits": {
+        "en": "Class-10 Psionic Ghost, Memory-wipe trauma, Stealth & sniper mastery, Fierce autonomy",
+        "vi": "Ghost tâm linh cấp 10, Chấn thương xóa ký ức, Bậc thầy ẩn thân và bắn tỉa, Tự chủ quyết liệt"
+      }
+    },
+    "appearances": ["ghost-nova", "spectres", "wol", "hots", "nova-covert-ops", "nature-of-the-beast"],
+    "era": "interbellum"
+  },
+  {
+    "id": "tychus-findlay",
+    "name": "Tychus Findlay",
+    "aliases": ["Tychus"],
+    "role": "anti-hero",
+    "group": "neutral",
+    "avatar": "",
+    "color": "#D97706",
+    "bio": {
+      "en": "Cigar-chomping marine, bank robber, and Jim Raynor's oldest war buddy from the Heaven's Devils days (Heaven's Devils, Devils' Due). Took the fall for a botched heist and spent nine years frozen in New Folsom prison until Arcturus Mengsk made him a devil's bargain: freedom inside a permanently sealed CMC powered suit wired to shut down his organs — in exchange for assassinating Sarah Kerrigan. Rejoining Raynor in Wings of Liberty under the cover of a Moebius Foundation contract, Tychus fought faithfully at Raynor's side until the final moment on Char, when Mengsk triggered the kill-order. Tychus aimed at the newly human Kerrigan, forcing Raynor to shoot his best friend dead.",
+      "vi": "Người lính marine phì phèo xì gà, tay cướp nhà băng và chiến hữu lâu năm nhất của Jim Raynor từ thời Heaven's Devils (Heaven's Devils, Devils' Due). Nhận tội thay trong một phi vụ bất thành và bị đông lạnh suốt chín năm tại nhà tù New Folsom cho đến khi Arcturus Mengsk đưa ra giao kèo ma quỷ: tự do trong bộ giáp CMC khóa chết có công tắc giết người gắn thẳng vào nội tạng — đổi lấy việc ám sát Sarah Kerrigan. Tái hợp Raynor trong Wings of Liberty dưới vỏ bọc hợp đồng Tổ Chức Moebius, Tychus sát cánh trung thành đến giây phút cuối trên Char, khi Mengsk ra lệnh kết liễu. Tychus chĩa súng vào Kerrigan vừa trở lại làm người, buộc Raynor phải bắn chết người bạn thân nhất."
+    },
+    "stats": {
+      "firstAppearance": "Heaven's Devils (2010) / Wings of Liberty (2010)",
+      "affiliation": {
+        "en": "Heaven's Devils → Raynor's Raiders (Secretly coerced by Mengsk)",
+        "vi": "Heaven's Devils → Raynor's Raiders (Bị Mengsk cưỡng ép ngầm)"
+      },
+      "status": {
+        "en": "Deceased (Shot by Jim Raynor on Char, 2504)",
+        "vi": "Đã chết (Bị Jim Raynor bắn trên Char, 2504)"
+      },
+      "keyTraits": {
+        "en": "Brash outlaw loyalty, Trapped inside CMC armor, Tragic betrayal, Heavy minigun brawler",
+        "vi": "Nghĩa khí giang hồ ngang tàng, Bị giam trong bộ giáp CMC, Phản bội bi kịch, Hỏa lực hạng nặng"
+      }
+    },
+    "appearances": ["heavens-devils", "devils-due", "wol"],
+    "era": "second-great-war"
+  },
+  {
+    "id": "alarak",
+    "name": "Alarak",
+    "role": "anti-hero",
+    "group": "neutral",
+    "avatar": "",
+    "color": "#DC2626",
+    "bio": {
+      "en": "Cunning, darkly charismatic Highlord of the Tal'darim Protoss. Originally Fourth Ascendant serving Highlord Ma'lash and Amon, Alarak discovered Amon's promise of 'ascension' was a lie meant to turn the Tal'darim into fuel for Hybrids. Rather than submit, Alarak struck a ruthless alliance of vengeance with Hierarch Artanis in Legacy of the Void, defeated Ma'lash in Rak'Shir ritual combat on Slayn, and led the Tal'darim Death Fleet against Amon at Aiur and the Void. Declining to merge into the Daelaam afterward, Alarak later crossed paths with Nova Terra in Nova Covert Ops to punish the Defenders of Man — remaining the Koprulu Sector's most dangerous wildcard.",
+      "vi": "Cao Lãnh Chúa xảo quyệt và đầy khí chất u ám của phe Protoss Tal'darim. Vốn là Tứ Đẳng Thăng Tiến dưới trướng Ma'lash và Amon, Alarak phát hiện lời hứa 'thăng thiên' của Amon chỉ là dối trá nhằm biến Tal'darim thành nguyên liệu cho Hybrid. Thay vì khuất phục, Alarak lập liên minh báo thù đầy toan tính với Đại Thủ Lĩnh Artanis trong Legacy of the Void, đánh bại Ma'lash trong nghi lễ quyết đấu Rak'Shir trên Slayn và dẫn Hạm Đội Tử Thần chống Amon tại Aiur lẫn Hư Không. Từ chối sáp nhập vào Daelaam, về sau Alarak chạm trán Nova Terra trong Nova Covert Ops để trừng phạt Defenders of Man — trở thành quân bài khó lường nhất thiên hà."
+    },
+    "stats": {
+      "firstAppearance": "Ascension (Short Story, 2015) / Legacy of the Void (2015)",
+      "affiliation": {
+        "en": "Tal'darim (Highlord of the Death Fleet)",
+        "vi": "Tal'darim (Cao Lãnh Chúa Hạm Đội Tử Thần)"
+      },
+      "status": {
+        "en": "Active (Highlord of the Tal'darim)",
+        "vi": "Còn hoạt động (Cao Lãnh Chúa Tal'darim)"
+      },
+      "keyTraits": {
+        "en": "Machiavellian wit, Master of Rak'Shir, Terrazine-amplified rage, Fierce Tal'darim pride",
+        "vi": "Trí tuệ mưu lược sắc sảo, Bậc thầy quyết đấu Rak'Shir, Cơn thịnh nộ tăng cường terrazine, Kiêu hãnh Tal'darim"
+      }
+    },
+    "appearances": ["ascension", "lotv", "nova-covert-ops"],
+    "era": "end-war"
+  },
+  {
+    "id": "zagara",
+    "name": "Zagara",
+    "role": "supporting",
+    "group": "neutral",
+    "avatar": "",
+    "color": "#C026D3",
+    "bio": {
+      "en": "Ambitious Zerg Broodmother who initially challenged Sarah Kerrigan for control of Char in Heart of the Swarm before swearing loyalty and being mentored by Kerrigan to think beyond brute savagery. Through Abathur's evolutionary enhancements and Kerrigan's strategic lessons, Zagara developed deep foresight and political pragmatism. After Kerrigan ascended as a Xel'Naga in 2506, Zagara inherited leadership of the mainstream Zerg Swarm as Overqueen. In Timothy Zahn's StarCraft: Evolution (2511), she shocked Terrans and Protoss by terraforming the dead world Gystt and seeking peaceful coexistence — overcoming Abathur's violent sabotage.",
+      "vi": "Broodmother Zerg đầy tham vọng từng thách thức Sarah Kerrigan tranh quyền kiểm soát Char trong Heart of the Swarm trước khi quy phục và được Kerrigan rèn giũa tư duy vượt xa bản năng hoang dã. Nhờ nâng cấp tiến hóa của Abathur và bài học chiến lược từ Kerrigan, Zagara phát triển tầm nhìn sâu rộng và óc thực dụng chính trị. Sau khi Kerrigan thăng hoa thành Xel'Naga năm 2506, Zagara kế thừa ngôi vị Nữ Hoàng (Overqueen) dẫn dắt Bầy Đàn Zerg. Trong tiểu thuyết StarCraft: Evolution (2511) của Timothy Zahn, bà gây chấn động cho Terran và Protoss khi hồi sinh hành tinh chết Gystt và đề nghị chung sống hòa bình — vượt qua âm mưu phá hoại của Abathur."
+    },
+    "stats": {
+      "firstAppearance": "Heart of the Swarm (2013)",
+      "affiliation": {
+        "en": "Zerg Swarm (Overqueen)",
+        "vi": "Bầy Đàn Zerg (Nữ Hoàng Overqueen)"
+      },
+      "status": {
+        "en": "Active (Overqueen of the Zerg Swarm)",
+        "vi": "Còn hoạt động (Nữ Hoàng Bầy Đàn Zerg)"
+      },
+      "keyTraits": {
+        "en": "Kerrigan's chosen heir, Pragmatic strategist, Ecosystem shaper, Advocate for Zerg coexistence",
+        "vi": "Người kế vị được Kerrigan chọn, Chiến lược gia thực dụng, Kiến tạo hệ sinh thái, Ủng hộ chung sống hòa bình"
+      }
+    },
+    "appearances": ["hots", "lotv", "evolution"],
+    "era": "second-great-war"
+  },
+  {
+    "id": "alexei-stukov",
+    "name": "Alexei Stukov",
+    "aliases": ["Stukov"],
+    "role": "anti-hero",
+    "group": "neutral",
+    "avatar": "",
+    "color": "#65A30D",
+    "bio": {
+      "en": "Brilliant Vice Admiral of the United Earth Directorate (UED) Expeditionary Fleet and lifelong best friend of Admiral Gerard DuGalle. In Brood War, Stukov realized Samir Duran was sabotaging the UED's Psi Disrupter on Braxis — only for Duran to deceive DuGalle into ordering Stukov's execution. Though murdered, Stukov's corpse was resurrected and infested by Cerebrate Kaloth, temporarily cured by Protoss-Terran forces (in N64/bonus lore), and then tortured in Emil Narud's Skygeirr laboratories into a terrifyingly powerful infested Terran. Freed by Kerrigan in Heart of the Swarm, Stukov gained his final revenge by executing Narud's physical form and later fought beside Kerrigan in the Void.",
+      "vi": "Phó Đô Đốc kiệt xuất của Hạm Đội Viễn Chinh UED và người bạn thân tri kỷ của Đô Đốc Gerard DuGalle. Trong Brood War, Stukov phát hiện Samir Duran đang phá hoại Psi Disrupter trên Braxis — nhưng Duran đã lừa DuGalle ra lệnh xử tử Stukov. Dù bị sát hại, thi thể Stukov bị Cerebrate Kaloth hồi sinh và lây nhiễm, từng được chữa tạm thời (trong chiến dịch mở rộng) rồi bị Emil Narud tra tấn tại phòng thí nghiệm Skygeirr thành một Terran nhiễm Zerg cực mạnh. Được Kerrigan giải thoát trong Heart of the Swarm, Stukov báo thù thành công khi tự tay kết liễu thân xác Narud và sau đó chiến đấu cùng Kerrigan trong Hư Không."
+    },
+    "stats": {
+      "firstAppearance": "StarCraft: Brood War (1998)",
+      "affiliation": {
+        "en": "UED (Former) → Infested Terran / Kerrigan's Swarm",
+        "vi": "UED (Cũ) → Terran Nhiễm Zerg / Swarm của Kerrigan"
+      },
+      "status": {
+        "en": "Active (Infested Commander)",
+        "vi": "Còn hoạt động (Chỉ huy Terran nhiễm Zerg)"
+      },
+      "keyTraits": {
+        "en": "Tactical brilliance, Tragic betrayal by DuGalle, Infested psionic power, Relentless vendetta against Narud",
+        "vi": "Tư duy chiến thuật xuất chúng, Bị DuGalle phản bội bi kịch, Sức mạnh tâm linh lây nhiễm, Thù sâu với Narud"
+      }
+    },
+    "appearances": ["brood-war", "resurrection-iv", "hots", "lotv"],
+    "era": "brood-war"
+  },
+  {
+    "id": "dehaka",
+    "name": "Dehaka",
+    "role": "anti-hero",
+    "group": "neutral",
+    "avatar": "",
+    "color": "#16A34A",
+    "bio": {
+      "en": "Cunning pack leader of the Primal Zerg on Zerus who rejected hive-mind servitude in favor of pure individual evolution through collecting essence. When Sarah Kerrigan arrived on Zerus in Heart of the Swarm, Dehaka recognized her immense evolutionary potential and joined her campaign — not out of loyalty, but for the rich essence of battle on Korhal and beyond. Serving as Kerrigan's philosophical foil, Dehaka reminded her that true Zerg nature is change, choice, and survival rather than mindless obedience. After the End War, Dehaka returned to Zerus as its supreme Primal pack leader.",
+      "vi": "Thủ lĩnh bầy đàn khôn ngoan của Primal Zerg trên Zerus, kẻ khước từ sự nô dịch tâm trí bầy đàn để theo đuổi tiến hóa cá nhân thuần túy bằng cách thu thập tinh chất. Khi Sarah Kerrigan đặt chân lên Zerus trong Heart of the Swarm, Dehaka nhìn thấy tiềm năng tiến hóa khổng lồ của cô và theo cô chinh chiến — không phải vì trung thành, mà vì nguồn tinh chất dồi dào từ chiến trường Korhal. Đóng vai trò đối trọng triết học cho Kerrigan, Dehaka nhắc cô rằng bản chất thực sự của Zerg là biến đổi, lựa chọn và sinh tồn chứ không phải phục tùng mù quáng."
+    },
+    "stats": {
+      "firstAppearance": "Heart of the Swarm (2013)",
+      "affiliation": {
+        "en": "Primal Zerg (Independent Pack Leader)",
+        "vi": "Primal Zerg (Thủ Lĩnh Bầy Độc Lập)"
+      },
+      "status": {
+        "en": "Active (Pack Leader on Zerus)",
+        "vi": "Còn hoạt động (Thủ lĩnh bầy trên Zerus)"
+      },
+      "keyTraits": {
+        "en": "Obsessed with essence, Independent of hive mind, Brutal pragmatist, Primal evolutionist",
+        "vi": "Ám ảnh thu thập tinh chất, Độc lập khỏi tâm trí bầy đàn, Thực dụng lạnh lùng, Triết gia tiến hóa nguyên thủy"
+      }
+    },
+    "appearances": ["hots"],
+    "era": "second-great-war"
+  },
+  {
+    "id": "gabriel-tosh",
+    "name": "Gabriel Tosh",
+    "aliases": ["Tosh"],
+    "role": "anti-hero",
+    "group": "neutral",
+    "avatar": "",
+    "color": "#CA8A04",
+    "bio": {
+      "en": "Charismatic, enigmatic black-market smuggler and founder of the Spectre program — psionic super-soldiers enhanced by volatile terrazine gas. Formerly a top Dominion Ghost who trained alongside Nova Terra (Ghost Academy / Spectres novel), Tosh uncovered Mengsk's Project Shadowblade abuses and defected to liberate imprisoned psionics. In Wings of Liberty, he forged an uneasy alliance with Jim Raynor; in canon continuity, Raynor sided with Tosh over Nova to liberate the Spectres imprisoned at New Folsom, winning Tosh's lasting loyalty against Mengsk.",
+      "vi": "Kẻ buôn lậu chợ đen đầy sức hút và người sáng lập lực lượng Spectre — siêu chiến binh tâm linh cường hóa bằng khí terrazine cực mạnh. Từng là Ghost hàng đầu của Đế Chế cùng huấn luyện với Nova Terra (tiểu thuyết Ghost Academy / Spectres), Tosh phát hiện tội ác Dự Án Shadowblade của Mengsk và đào ngũ để giải phóng những người tâm linh bị giam cầm. Trong Wings of Liberty, anh liên minh với Jim Raynor; theo chính sử, Raynor chọn đứng về phía Tosh thay vì Nova để giải phóng các Spectre tại nhà tù New Folsom, giành được lòng trung thành bền vững của Tosh chống lại Mengsk."
+    },
+    "stats": {
+      "firstAppearance": "StarCraft: Ghost Academy / Wings of Liberty (2010)",
+      "affiliation": {
+        "en": "Dominion Ghost (Former) → Spectres / Raynor's Raiders",
+        "vi": "Ghost Đế Chế (Cũ) → Spectres / Raynor's Raiders"
+      },
+      "status": {
+        "en": "Active (Leader of the Spectres)",
+        "vi": "Còn hoạt động (Thủ lĩnh lực lượng Spectre)"
+      },
+      "keyTraits": {
+        "en": "Terrazine-enhanced psionics, Voodoo-tinged swagger, Liberator of Spectres, Nova's rival",
+        "vi": "Tâm linh cường hóa terrazine, Phong thái bí ẩn đầy cá tính, Người giải phóng Spectre, Kỳ phùng địch thủ của Nova"
+      }
+    },
+    "appearances": ["ghost-academy", "spectres", "wol"],
+    "era": "interbellum"
+  },
+  {
+    "id": "jake-ramsey",
+    "name": "Jake Ramsey",
+    "aliases": ["Ramsey", "Jacob Ramsey"],
+    "role": "protagonist",
+    "group": "neutral",
+    "avatar": "",
+    "color": "#0284C7",
+    "bio": {
+      "en": "Tarsonian xenoarchaeologist and central protagonist of Christie Golden's canonical Dark Templar Saga (Firstborn, Shadow Hunters, Twilight). Hired by Crown Prince Valerian Mengsk in 2503 to excavate a Xel'Naga temple on Nemaka, Ramsey touched the dying Protoss Preserver Zamara — absorbing her consciousness and millennia of Protoss racial memory into his human brain. Hunted across the galaxy by the Dominion, Zerg, and the seven-soul Dark Archon Ulrezaj, Ramsey teamed with bodyguard Rosemary Dahl and met Zeratul, ultimately preserving Zamara's legacy and helping trap Ulrezaj in a stasis crystal before Zamara's essence was safely extracted.",
+      "vi": "Nhà khảo cổ ngoại hành tinh người Tarsonis và nhân vật chính của bộ ba tiểu thuyết chính sử The Dark Templar Saga của Christie Golden (Firstborn, Shadow Hunters, Twilight). Được Hoàng Thái Tử Valerian Mengsk thuê năm 2503 khai quật ngôi đền Xel'Naga trên Nemaka, Ramsey chạm vào Preserver Protoss hấp hối Zamara — tiếp nhận ý thức bà cùng hàng nghìn năm ký ức chủng tộc Protoss vào não bộ con người. Bị Dominion, Zerg và Dark Archon bảy linh hồn Ulrezaj truy sát khắp thiên hà, Ramsey sát cánh cùng vệ sĩ Rosemary Dahl và gặp Zeratul, cuối cùng bảo toàn di sản Zamara và góp công giam cầm Ulrezaj trong tinh thể tĩnh trước khi tách ý thức Zamara an toàn."
+    },
+    "stats": {
+      "firstAppearance": "StarCraft: Firstborn (2007)",
+      "affiliation": {
+        "en": "Independent Xenoarchaeologist / Vessel of Preserver Zamara",
+        "vi": "Nhà Khảo Cổ Độc Lập / Vật Chứa Của Preserver Zamara"
+      },
+      "status": {
+        "en": "Active (Survived extraction; retired from Dominion)",
+        "vi": "Còn hoạt động (Sống sót sau khi tách ký ức; rời khỏi Dominion)"
+      },
+      "keyTraits": {
+        "en": "Xel'Naga scholar, Shared mind with Zamara, Bridge between Terran & Protoss lore, Survivor of Ulrezaj",
+        "vi": "Học giả Xel'Naga, Chia sẻ tâm trí với Zamara, Cầu nối lịch sử Terran–Protoss, Sống sót trước Ulrezaj"
+      }
+    },
+    "appearances": ["dark-templar-saga"],
+    "era": "interbellum"
+  },
+  {
+    "id": "rohana",
+    "name": "Rohana",
+    "role": "supporting",
+    "group": "neutral",
+    "avatar": "",
+    "color": "#EAB308",
+    "bio": {
+      "en": "Ancient Grand Preserver who voluntarily entered millennia-long stasis aboard the Spear of Adun alongside her sisters to safeguard the memory of the Golden Age of Expansion. Awakened in Legacy of the Void, Rohana initially clung to old Conclave prejudices against the Nerazim and Purifiers — and refused to sever her nerve cords even as Amon used the Khala to spy on Artanis's war council. Through her courage in mentally resisting Amon and witnessing Artanis's leadership, Rohana came to embrace the new Daelaam and severed her own cords during the liberation of Aiur.",
+      "vi": "Đại Lưu Giữ Ký Ức cổ đại từng tự nguyện ngủ đông hàng thiên niên kỷ trên siêu tàu Spear of Adun cùng các chị em để bảo tồn ký ức Thời Hoàng Kim Mở Rộng. Thức tỉnh trong Legacy of the Void, Rohana ban đầu mang nặng định kiến cũ của Conclave với Nerazim và Purifiers — thậm chí từ chối cắt dây thần kinh dù Amon lợi dụng Khala để do thám hội đồng chiến tranh của Artanis. Bằng bản lĩnh kháng cự tinh thần trước Amon và chứng kiến tầm vóc của Artanis, Rohana chấp nhận Daelaam mới và tự cắt dây thần kinh trong trận giải phóng Aiur."
+    },
+    "stats": {
+      "firstAppearance": "Legacy of the Void (2015)",
+      "affiliation": {
+        "en": "Grand Preserver → The Daelaam",
+        "vi": "Đại Lưu Giữ Ký Ức → Daelaam"
+      },
+      "status": {
+        "en": "Active (Advisor to the Daelaam)",
+        "vi": "Còn hoạt động (Cố vấn Daelaam)"
+      },
+      "keyTraits": {
+        "en": "Living archive of Protoss history, Resisted Amon's psychic link, Overcame ancient prejudice",
+        "vi": "Kho lưu trữ sống lịch sử Protoss, Kháng cự liên kết tâm linh của Amon, Vượt qua định kiến cổ đại"
+      }
+    },
+    "appearances": ["lotv"],
+    "era": "end-war"
+  },
+  {
+    "id": "arcturus-mengsk",
+    "name": "Arcturus Mengsk",
+    "aliases": ["Mengsk", "Emperor Mengsk"],
+    "role": "antagonist",
+    "group": "villains",
+    "avatar": "",
+    "color": "#B91C1C",
+    "bio": {
+      "en": "The defining human villain of StarCraft. Once a privileged Korhalian prospector whose father Angus led Korhal's secession, Arcturus became a fanatical revolutionary after Confederate Ghosts assassinated his family and nuclear missiles turned Korhal IV into radioactive glass (2491). Leading the Sons of Korhal, he recruited Jim Raynor and Sarah Kerrigan — then revealed his boundless ruthlessness by using Psi Emitters to feed Tarsonis to the Zerg, abandoning Kerrigan, and crowning himself Emperor of the Terran Dominion. Master of UNN propaganda, Ghost mind-wipes, and black-ops (including blackmailing Tychus Findlay), Mengsk clung to absolute power until Kerrigan and Raynor stormed Augustgrad in Heart of the Swarm and Kerrigan executed him in his own palace.",
+      "vi": "Phản diện nhân loại định hình cả series StarCraft. Từng là nhà thăm dò quý tộc người Korhal có cha là Angus lãnh đạo phong trào ly khai, Arcturus biến thành kẻ cách mạng cuồng tín sau khi Ghost Liên Bang ám sát gia đình hắn và tên lửa hạt nhân biến Korhal IV thành sa mạc phóng xạ (2491). Lãnh đạo Sons of Korhal, hắn chiêu mộ Jim Raynor và Sarah Kerrigan — rồi bộc lộ sự tàn nhẫn không giới hạn khi dùng Psi Emitter hiến Tarsonis cho Zerg, bỏ rơi Kerrigan và tự phong Hoàng Đế Đế Chế Terran. Bậc thầy tuyên truyền UNN, tẩy não Ghost và mật vụ (gồm cả ép buộc Tychus Findlay), Mengsk bám víu quyền lực tuyệt đối cho đến khi Kerrigan và Raynor công phá Augustgrad trong Heart of the Swarm và Kerrigan tự tay xử tử hắn ngay trong cung điện."
+    },
+    "stats": {
+      "firstAppearance": "StarCraft (1998)",
+      "affiliation": {
+        "en": "Sons of Korhal → Terran Dominion (Founder & Emperor)",
+        "vi": "Sons of Korhal → Đế Chế Terran (Người sáng lập & Hoàng Đế)"
+      },
+      "status": {
+        "en": "Deceased (Killed by Sarah Kerrigan on Korhal, 2505)",
+        "vi": "Đã chết (Bị Sarah Kerrigan giết trên Korhal, 2505)"
+      },
+      "keyTraits": {
+        "en": "Machiavellian tyrant, Propaganda master, Revolutionary turned dictator, Architect of Tarsonis atrocity",
+        "vi": "Bạo chúa mưu lược, Bậc thầy tuyên truyền, Nhà cách mạng hóa độc tài, Chủ mưu thảm họa Tarsonis"
+      }
+    },
+    "appearances": ["i-mengsk", "sc1", "brood-war", "dark-templar-saga", "wol", "flashpoint", "hots"],
+    "era": "great-war"
+  },
+  {
+    "id": "amon",
+    "name": "Amon",
+    "aliases": ["The Fallen One", "Dark Voice"],
+    "role": "antagonist",
+    "group": "villains",
+    "avatar": "",
+    "color": "#991B1B",
+    "bio": {
+      "en": "Fallen Xel'Naga god of the Void and overarching cosmic antagonist of the entire StarCraft universe. Despising the Infinite Cycle that birthed him, Amon broke Xel'Naga law millennia ago by forcibly uplifting the Protoss on Aiur (seeding the Khala as a future snare) and corrupting the Zerg on Zerus through the Overmind, before slaughtering his fellow Xel'Naga at Ulnar. Though his physical body was destroyed, his consciousness endured in the Void, manipulating Samir Duran / Emil Narud to breed Protoss–Zerg Hybrids and siphon Kerrigan's energy via the Keystone to return in 2506. Seizing the Golden Armada and corrupting the Khala in Legacy of the Void, Amon was banished back to the Void by Artanis and permanently obliterated by the ascended Xel'Naga Sarah Kerrigan in Into the Void.",
+      "vi": "Vị thần Xel'Naga sa ngã của Hư Không và phản diện vũ trụ tối thượng xuyên suốt toàn bộ vũ trụ StarCraft. Căm ghét Chu Kỳ Vô Tận đã sinh ra mình, Amon phá luật Xel'Naga hàng thiên niên kỷ trước bằng cách cưỡng ép khai sáng Protoss trên Aiur (cài Khala làm cái bẫy tương lai) và tha hóa Zerg trên Zerus qua Overmind, rồi tàn sát đồng loại tại Ulnar. Dù thân xác vật lý bị hủy, ý thức hắn tồn tại trong Hư Không, giật dây Samir Duran / Emil Narud lai tạo Hybrid và hút năng lượng Kerrigan qua Keystone để trở lại năm 2506. Chiếm Hạm Đội Hoàng Kim và tha hóa Khala trong Legacy of the Void, Amon bị Artanis đày ngược về Hư Không và bị Xel'Naga thăng hoa Sarah Kerrigan xóa sổ vĩnh viễn trong Into the Void."
+    },
+    "stats": {
+      "firstAppearance": "Wings of Liberty (as Dark Voice, 2010) / Legacy of the Void (2015)",
+      "affiliation": {
+        "en": "Fallen Xel'Naga / Forces of the Void & Hybrids",
+        "vi": "Xel'Naga Sa Ngã / Thế Lực Hư Không & Hybrid"
+      },
+      "status": {
+        "en": "Deceased (Obliterated in the Void by Kerrigan, 2506)",
+        "vi": "Đã chết (Bị Kerrigan xóa sổ trong Hư Không, 2506)"
+      },
+      "keyTraits": {
+        "en": "Cosmic nihilist, Creator of the Overmind & Hybrids, Corruptor of the Khala, Breaker of the Infinite Cycle",
+        "vi": "Kẻ hư vô vũ trụ, Kẻ tạo ra Overmind & Hybrid, Kẻ tha hóa Khala, Kẻ phá vỡ Chu Kỳ Vô Tận"
+      }
+    },
+    "appearances": ["wol", "hots", "whispers-of-oblivion", "lotv"],
+    "era": "ancient-origins"
+  },
+  {
+    "id": "the-overmind",
+    "name": "The Overmind",
+    "aliases": ["Overmind"],
+    "role": "antagonist",
+    "group": "villains",
+    "avatar": "",
+    "color": "#7F1D1D",
+    "bio": {
+      "en": "Colossal sentient hive-mind created by Amon on Zerus to unite the Zerg into a relentless galactic Swarm and assimilate the Protoss. Throughout StarCraft I, the Overmind appeared as an implacable cosmic devourer that infested Sarah Kerrigan and invaded Aiur before being destroyed by Tassadar's sacrifice. In Wings of Liberty, Zeratul's psychic reading of the Overmind's corpse revealed a breathtaking tragic twist: the Overmind had secretly realized Amon's directives would eventually destroy the Zerg too, and intentionally created the free-willed Queen of Blades as its desperate gambit to liberate the Swarm from Amon's control.",
+      "vi": "Tâm trí bầy đàn khổng lồ có ý thức do Amon tạo ra trên Zerus để hợp nhất Zerg thành Bầy Đàn chinh phạt thiên hà và đồng hóa Protoss. Suốt StarCraft I, Overmind hiện lên như thực thể thôn tính vô tình đã lây nhiễm Sarah Kerrigan và xâm lược Aiur trước khi bị Tassadar hy sinh tiêu diệt. Trong Wings of Liberty, khi Zeratul đọc ký ức từ xác Overmind, một cú ngoặt bi tráng được hé lộ: Overmind âm thầm nhận ra mệnh lệnh của Amon cuối cùng sẽ diệt vong chính loài Zerg, nên cố tình tạo ra Nữ Hoàng Lưỡi Kiếm có ý chí tự do như nước cờ tuyệt vọng nhằm giải phóng Swarm khỏi xiềng xích Amon."
+    },
+    "stats": {
+      "firstAppearance": "StarCraft (1998)",
+      "affiliation": {
+        "en": "Zerg Swarm (Creator & First Hive-Mind)",
+        "vi": "Bầy Đàn Zerg (Tâm Trí Bầy Đàn Đầu Tiên)"
+      },
+      "status": {
+        "en": "Deceased (Destroyed by Tassadar on Aiur, 2500)",
+        "vi": "Đã chết (Bị Tassadar tiêu diệt trên Aiur, 2500)"
+      },
+      "keyTraits": {
+        "en": "Bound by Amon's override, Infested Sarah Kerrigan, Tragic secret rebellion, Invader of Aiur",
+        "vi": "Bị trói bởi mệnh lệnh Amon, Lây nhiễm Sarah Kerrigan, Cuộc nổi loạn bí mật bi tráng, Kẻ xâm lược Aiur"
+      }
+    },
+    "appearances": ["sc1", "wol-vision"],
+    "era": "great-war"
+  },
+  {
+    "id": "samir-duran-narud",
+    "name": "Samir Duran / Emil Narud",
+    "aliases": ["Samir Duran", "Emil Narud", "Dr. Narud", "Duran", "Narud"],
+    "role": "antagonist",
+    "group": "villains",
+    "avatar": "",
+    "color": "#581C87",
+    "bio": {
+      "en": "Ancient, shapeshifting Xel'Naga servant of Amon who orchestrated decades of galactic manipulation under countless aliases. In Brood War, posing as Terran lieutenant Samir Duran, he infiltrated the UED, engineered Alexei Stukov's murder, served Kerrigan as an infested advisor, and secretly bred Protoss–Zerg Hybrids (uncovered by Zeratul in Dark Origin). Re-emerging as Dr. Emil Narud — head of the Moebius Foundation — he tricked Valerian Mengsk and Jim Raynor into assembling the Keystone to siphon Kerrigan's energy and resurrect Amon. In Heart of the Swarm, Kerrigan and Alexei Stukov assaulted Skygeirr Station and killed his physical form; in Into the Void, Stukov finished him off permanently inside the Void.",
+      "vi": "Kẻ hầu cận Xel'Naga biến hình cổ đại của Amon, kẻ giật dây hàng thập kỷ thao túng thiên hà dưới vô số danh tính. Trong Brood War, giả dạng trung úy Terran Samir Duran, hắn xâm nhập UED, dàn dựng cái chết của Alexei Stukov, làm cố vấn nhiễm Zerg cho Kerrigan và bí mật lai tạo Hybrid Protoss–Zerg (bị Zeratul phát hiện trong Dark Origin). Tái xuất dưới lốt Tiến Sĩ Emil Narud — giám đốc Tổ Chức Moebius — hắn lừa Valerian Mengsk và Jim Raynor lắp ghép Keystone để hút năng lượng Kerrigan hồi sinh Amon. Trong Heart of the Swarm, Kerrigan và Alexei Stukov đánh phá trạm Skygeirr giết thân xác hắn; trong Into the Void, Stukov kết liễu hắn vĩnh viễn ngay trong Hư Không."
+    },
+    "stats": {
+      "firstAppearance": "StarCraft: Brood War (1998)",
+      "affiliation": {
+        "en": "Amon / UED (infiltrator) → Moebius Foundation & Corps",
+        "vi": "Amon / UED (nội gián) → Tổ Chức & Quân Đoàn Moebius"
+      },
+      "status": {
+        "en": "Deceased (Killed permanently in the Void by Stukov, 2506)",
+        "vi": "Đã chết (Bị Stukov kết liễu vĩnh viễn trong Hư Không, 2506)"
+      },
+      "keyTraits": {
+        "en": "Shapeshifting Xel'Naga servant, Architect of the Hybrids, Master manipulator, Killer of Stukov",
+        "vi": "Tay sai Xel'Naga biến hình, Kiến trúc sư của Hybrid, Bậc thầy thao túng, Kẻ sát hại Stukov"
+      }
+    },
+    "appearances": ["brood-war", "wol", "hots", "lotv"],
+    "era": "brood-war"
+  },
+  {
+    "id": "gerard-dugalle",
+    "name": "Gerard DuGalle",
+    "aliases": ["DuGalle", "Admiral DuGalle"],
+    "role": "antagonist",
+    "group": "villains",
+    "avatar": "",
+    "color": "#475569",
+    "bio": {
+      "en": "Decorated Admiral of the United Earth Directorate (UED) sent from Earth in 2500 to conquer the Koprulu Sector and enslave the Zerg Swarm. Brilliant yet fatally prideful, DuGalle conquered Korhal IV and captured the second Overmind on Char — but fell prey to Samir Duran's deception, ordering the assassination of his lifelong best friend, Vice Admiral Alexei Stukov. Realizing his catastrophic mistake too late, DuGalle watched Kerrigan shatter the entire UED Expeditionary Fleet over Char. Writing a final heartbreaking letter to his wife Helena, DuGalle took his own life aboard the Aleksander before the Zerg overran the fleet.",
+      "vi": "Đô Đốc lừng danh của Liên Minh Chỉ Đạo Trái Đất (UED) được phái tới năm 2500 nhằm chinh phạt Koprulu Sector và nô dịch Bầy Đàn Zerg. Tài giỏi nhưng kiêu ngạo chết người, DuGalle chiếm được Korhal IV và khống chế Overmind thứ hai trên Char — nhưng sập bẫy lừa dối của Samir Duran, ra lệnh ám sát người bạn thân suốt đời là Phó Đô Đốc Alexei Stukov. Nhận ra sai lầm khủng khiếp quá muộn, DuGalle chứng kiến Kerrigan nghiền nát toàn bộ Hạm Đội Viễn Chinh UED trên bầu trời Char. Viết lá thư tuyệt mệnh đầy day dứt gửi vợ Helena, DuGalle tự sát trên kỳ hạm Aleksander trước khi Zerg xóa sổ hạm đội."
+    },
+    "stats": {
+      "firstAppearance": "StarCraft: Brood War (1998)",
+      "affiliation": {
+        "en": "United Earth Directorate (Admiral)",
+        "vi": "Liên Minh Chỉ Đạo Trái Đất (Đô Đốc)"
+      },
+      "status": {
+        "en": "Deceased (Suicide aboard the Aleksander, 2501)",
+        "vi": "Đã chết (Tự sát trên chiến hạm Aleksander, 2501)"
+      },
+      "keyTraits": {
+        "en": "Imperial arrogance, Tactical genius, Tragic betrayal of Stukov, Doomed conqueror",
+        "vi": "Ngạo mạn đế quốc, Thiên tài chiến thuật, Phản bội Stukov bi thảm, Kẻ chinh phạt đoản mệnh"
+      }
+    },
+    "appearances": ["brood-war"],
+    "era": "brood-war"
+  },
+  {
+    "id": "edmund-duke",
+    "name": "Edmund Duke",
+    "aliases": ["Duke", "General Duke"],
+    "role": "antagonist",
+    "group": "villains",
+    "avatar": "",
+    "color": "#9A3412",
+    "bio": {
+      "en": "Blustering, fiercely ambitious Confederate general of Alpha Squadron who fought in the Guild Wars before defecting to Arcturus Mengsk's Sons of Korhal after Raynor rescued his downed battlecruiser Norad II on Antiga Prime. As General of the Terran Dominion, Duke eagerly carried out Mengsk's Tarsonis Psi Emitter atrocity and commanded the Dominion fleet against both the Protoss and the UED. During the Brood War, after temporarily allying with Kerrigan to retake Korhal from the UED, Duke was caught off-guard by Kerrigan's sudden betrayal and killed when Zerg swarms tore apart the Norad III.",
+      "vi": "Vị tướng Liên Bang huênh hoang và đầy tham vọng của Phi Đội Alpha từng chinh chiến trong Chiến Tranh Nghiệp Đoàn trước khi đầu quân cho Sons of Korhal của Arcturus Mengsk sau khi Raynor giải cứu chiến hạm Norad II gặp nạn trên Antiga Prime. Trở thành Đại Tướng Đế Chế Terran, Duke sốt sắng thực thi tội ác đặt Psi Emitter trên Tarsonis và chỉ huy hạm đội Dominion đối đầu Protoss lẫn UED. Trong Brood War, sau khi tạm liên minh với Kerrigan giành lại Korhal từ tay UED, Duke bị đánh úp trong màn phản bội bất ngờ của Kerrigan và bỏ mạng khi bầy Zerg xé xác chiến hạm Norad III."
+    },
+    "stats": {
+      "firstAppearance": "StarCraft (1998)",
+      "affiliation": {
+        "en": "Confederate Alpha Squadron → Terran Dominion",
+        "vi": "Phi Đội Alpha Liên Bang → Đế Chế Terran"
+      },
+      "status": {
+        "en": "Deceased (Killed by Kerrigan's Swarm on Korhal, 2501)",
+        "vi": "Đã chết (Bị Swarm của Kerrigan giết trên Korhal, 2501)"
+      },
+      "keyTraits": {
+        "en": "Opportunistic turncoat, Arrogant military commander, Battlecruiser veteran, Mengsk's enforcer",
+        "vi": "Kẻ trở cờ cơ hội, Chỉ huy quân sự kiêu căng, Cựu binh chiến hạm, Cánh tay thép của Mengsk"
+      }
+    },
+    "appearances": ["sc1", "brood-war", "libertys-crusade"],
+    "era": "great-war"
+  },
+  {
+    "id": "ulrezaj",
+    "name": "Ulrezaj",
+    "role": "antagonist",
+    "group": "villains",
+    "avatar": "",
+    "color": "#4C1D95",
+    "bio": {
+      "en": "Fanatical Dark Templar extremist and primary antagonist of Enslavers II: Dark Vengeance and Christie Golden's Dark Templar Saga. Formerly a scholar of the Alysaar guarding memory crystals on Ehlna, Ulrezaj consumed forbidden knowledge and became consumed by genocidal hatred toward the Khalai Protoss taking refuge on Shakuras. Fusing with six radical followers into a monstrous seven-soul Dark Archon of terrifying stability and power, Ulrezaj allied with smuggler Alan Schezar, manipulated the Tal'darim, and hunted archaeologist Jake Ramsey (carrying Preserver Zamara) to seize Xel'Naga power before being trapped inside a stasis crystal on Ehlna.",
+      "vi": "Kẻ cực đoan Dark Templar cuồng tín và phản diện chính của chiến dịch Enslavers II: Dark Vengeance cùng bộ ba tiểu thuyết The Dark Templar Saga của Christie Golden. Từng là học giả hội Alysaar canh giữ tinh thể ký ức trên mặt trăng Ehlna, Ulrezaj hấp thụ tri thức cấm và nuôi lòng thù hận diệt chủng đối với người Khalai tị nạn trên Shakuras. Hợp thể cùng sáu tín đồ cuồng tín thành một Dark Archon bảy linh hồn có sức mạnh ổn định đáng sợ, Ulrezaj bắt tay tên buôn lậu Alan Schezar, thao túng Tal'darim và truy sát nhà khảo cổ Jake Ramsey (mang ký ức Zamara) hòng chiếm sức mạnh Xel'Naga trước khi bị phong ấn trong tinh thể tĩnh trên Ehlna."
+    },
+    "stats": {
+      "firstAppearance": "Enslavers II: Dark Vengeance (2001) / Dark Templar Saga (2007–2009)",
+      "affiliation": {
+        "en": "Rogue Nerazim / Radical Dark Archon",
+        "vi": "Nerazim Ly Khai / Dark Archon Cực Đoan"
+      },
+      "status": {
+        "en": "Missing (Imprisoned in stasis crystal on Ehlna, 2503)",
+        "vi": "Mất tích (Bị giam trong tinh thể tĩnh trên Ehlna, 2503)"
+      },
+      "keyTraits": {
+        "en": "Seven-soul Dark Archon, Anti-Khalai xenophobia, Forbidden crystal lore, Mastermind of Dark Vengeance",
+        "vi": "Dark Archon bảy linh hồn, Bài ngoại chống Khalai, Tri thức tinh thể cấm, Chủ mưu Dark Vengeance"
+      }
+    },
+    "appearances": ["enslavers-2", "dark-templar-saga"],
+    "era": "interbellum"
+  },
+  {
+    "id": "abathur",
+    "name": "Abathur",
+    "role": "antagonist",
+    "group": "villains",
+    "avatar": "",
+    "color": "#84CC16",
+    "bio": {
+      "en": "Evolution Master of the Zerg Swarm, woven directly by the Overmind from countless organisms to spin DNA sequences in pursuit of genetic perfection. Served Kerrigan faithfully throughout Heart of the Swarm — crafting upgraded broods and mentoring Zagara's tactical mind — while viewing emotion and peace as evolutionary flaws. After Kerrigan's ascension, Abathur violently rejected Overqueen Zagara's diplomatic peace with Terrans and Protoss. In StarCraft: Evolution (2511), he became the hidden mastermind sabotaging the Gystt peace summit with engineered bioweapons (Psyolisks and Adostra) to reignite three-way galactic war, escaping aboard a Leviathan when exposed.",
+      "vi": "Bậc Thầy Tiến Hóa của Bầy Đàn Zerg, được chính Overmind đan dệt từ vô số sinh vật để tái cấu trúc chuỗi DNA nhằm vươn tới sự hoàn mỹ di truyền. Phục vụ Kerrigan tận tụy suốt Heart of the Swarm — chế tạo các chủng Zerg tối ưu và nâng cao trí tuệ cho Zagara — nhưng luôn xem cảm xúc và hòa bình là khiếm khuyết tiến hóa. Sau khi Kerrigan thăng hoa, Abathur kịch liệt phản đối đường lối hòa bình ngoại giao của Nữ Hoàng Zagara với Terran và Protoss. Trong StarCraft: Evolution (2511), hắn trở thành kẻ chủ mưu ngầm phá hoại hội nghị hòa bình Gystt bằng các chủng quái vật chế tạo riêng nhằm khơi lại chiến tranh ba phe, rồi tẩu thoát trên một Leviathan khi bị lật tẩy."
+    },
+    "stats": {
+      "firstAppearance": "Heart of the Swarm (2013)",
+      "affiliation": {
+        "en": "Zerg Swarm Evolution Master → Rogue Evolution Purist",
+        "vi": "Bậc Thầy Tiến Hóa Swarm → Kẻ Cực Đoan Tiến Hóa Ly Khai"
+      },
+      "status": {
+        "en": "Active (At large after StarCraft: Evolution, 2511)",
+        "vi": "Còn hoạt động (Đang lẩn trốn sau StarCraft: Evolution, 2511)"
+      },
+      "keyTraits": {
+        "en": "Genetic perfectionist, Clinical clipped speech, Architect of Swarm strains, Saboteur of galactic peace",
+        "vi": "Kẻ cầu toàn di truyền, Lối nói lạnh lùng gãy gọn, Kiến trúc sư các chủng Swarm, Kẻ phá hoại hòa bình thiên hà"
+      }
+    },
+    "appearances": ["hots", "evolution"],
+    "era": "second-great-war"
+  },
+  {
+    "id": "carolina-davis",
+    "name": "Carolina Davis",
+    "aliases": ["General Davis", "Davis"],
+    "role": "antagonist",
+    "group": "villains",
+    "avatar": "",
+    "color": "#E11D48",
+    "bio": {
+      "en": "High-ranking Dominion General and secret leader of the Defenders of Man insurgency in Nova Covert Ops (2509–2510). Viewing Emperor Valerian Mengsk's post-End War humanitarian reforms as dangerous weakness, Davis mirrored Arcturus Mengsk's darkest playbook: stealing Psi Emitters to trigger false-flag Zerg attacks on civilian worlds (like Tyrador IX) and provoking Alarak's Tal'darim so citizens would rally behind her coup. She even abducted and mind-wiped Nova Terra to deploy her as an unwitting pawn. Exposed by Nova and besieged by Alarak's Death Fleet, Davis piloted the war-mech Xanthos in a desperate last stand on Vardona before Nova executed her.",
+      "vi": "Nữ tướng cấp cao của Đế Chế và thủ lĩnh bí mật của tổ chức nổi loạn Defenders of Man trong Nova Covert Ops (2509–2510). Coi những cải cách nhân đạo hậu chiến của Hoàng Đế Valerian Mengsk là sự nhu nhược nguy hiểm, Davis lặp lại thủ đoạn đen tối nhất của Arcturus Mengsk: đánh cắp Psi Emitter dàn dựng các cuộc tấn công Zerg giả mạo vào hành tinh dân sự (như Tyrador IX) và khiêu khích Tal'darim của Alarak để dân chúng ủng hộ cuộc đảo chính. Bà thậm chí bắt cóc và xóa ký ức Nova Terra để biến cô thành quân cờ. Bị Nova vạch trần và bị Hạm Đội Tử Thần của Alarak bao vây, Davis lái cỗ máy chiến tranh Xanthos cố thủ trên Vardona trước khi bị Nova kết liễu."
+    },
+    "stats": {
+      "firstAppearance": "Nova Covert Ops (2016)",
+      "affiliation": {
+        "en": "Terran Dominion General / Defenders of Man (Leader)",
+        "vi": "Tướng Đế Chế Terran / Thủ Lĩnh Defenders of Man"
+      },
+      "status": {
+        "en": "Deceased (Executed by Nova Terra, 2510)",
+        "vi": "Đã chết (Bị Nova Terra hành quyết, 2510)"
+      },
+      "keyTraits": {
+        "en": "Arcturus Mengsk's ideological echo, False-flag Psi Emitter strategist, Master of propaganda, Xanthos pilot",
+        "vi": "Bóng ma tư tưởng Arcturus Mengsk, Chiến lược gia Psi Emitter giả mạo, Bậc thầy tuyên truyền, Phi công Xanthos"
+      }
+    },
+    "appearances": ["nova-covert-ops"],
+    "era": "post-end-war"
+  },
+  {
+    "id": "niadra",
+    "name": "Niadra",
+    "aliases": ["Broodmother Niadra"],
+    "role": "antagonist",
+    "group": "villains",
+    "avatar": "",
+    "color": "#BE185D",
+    "bio": {
+      "en": "Feral Zerg Broodmother spawned by Sarah Kerrigan in Heart of the Swarm to infiltrate and destroy a Protoss shuttle from within — then left adrift in deep space after Kerrigan lost psionic contact. Never receiving Zagara's post-war peace directives, Niadra operates forever under Kerrigan's single unrevoked final command: 'grow stronger, and destroy the Protoss.' Resurfacing years later in the War Chest comic series Shadow Wars on the mining world Adena, Niadra decimated illegal Dominion Jorium miners and clashed brutally with Terran mercenary Elms and Protoss Admiral Urun, remaining an uncontained genocidal wildcard lurking in the post-End War galaxy.",
+      "vi": "Broodmother Zerg hoang dã được Sarah Kerrigan sinh ra trong Heart of the Swarm để xâm nhập và tiêu diệt một con tàu Protoss từ bên trong — rồi bị bỏ lại trôi dạt ngoài không gian khi Kerrigan mất liên lạc tâm linh. Chưa từng nhận lệnh đình chiến hậu chiến của Zagara, Niadra mãi vận hành theo mệnh lệnh cuối cùng duy nhất chưa bao giờ bị hủy của Kerrigan: 'mạnh lên và tiêu diệt toàn bộ Protoss.' Tái xuất nhiều năm sau trong loạt truyện tranh War Chest Shadow Wars trên hành tinh mỏ Adena, Niadra tàn sát đám thợ mỏ Jorium phi pháp của Dominion và đụng độ khốc liệt với lính đánh thuê Terran Elms cùng Đô Đốc Protoss Urun, trở thành mối họa diệt chủng chưa thể kiểm soát."
+    },
+    "stats": {
+      "firstAppearance": "Heart of the Swarm (2013)",
+      "affiliation": {
+        "en": "Rogue Zerg Brood (Independent of Zagara's Swarm)",
+        "vi": "Bầy Zerg Hoang Dã (Độc lập khỏi Swarm của Zagara)"
+      },
+      "status": {
+        "en": "Active (Rogue anti-Protoss threat)",
+        "vi": "Còn hoạt động (Mối đe dọa hoang dã chống Protoss)"
+      },
+      "keyTraits": {
+        "en": "Unrevoked anti-Protoss directive, Severed from Zagara's Swarm, Relentless parasite strategist",
+        "vi": "Mệnh lệnh diệt Protoss bất biến, Tách rời khỏi Swarm của Zagara, Kẻ ký sinh chiến thuật tàn bạo"
+      }
+    },
+    "appearances": ["hots", "shadow-wars"],
+    "era": "post-end-war"
+  }
+]

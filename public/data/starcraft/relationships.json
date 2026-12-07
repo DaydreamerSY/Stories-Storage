@@ -1,0 +1,604 @@
+[
+  {
+    "id": "rel-raynor-kerrigan",
+    "source": "jim-raynor",
+    "target": "sarah-kerrigan",
+    "type": "romantic",
+    "label": { "en": "Soulmates across war & ascension", "vi": "Tình yêu xuyên chiến tranh & thăng hoa" },
+    "description": {
+      "en": "The emotional core of StarCraft. Fell in love as Sons of Korhal rebels before Mengsk abandoned Sarah on Tarsonis. Even after she murdered Fenix in Brood War and Raynor swore to kill her, he risked everything in Wings of Liberty to de-infest her on Char — and stood beside her through her Primal rebirth and Xel'Naga ascension. In 2508, she returned for him on Mar Sara and both departed together.",
+      "vi": "Trái tim cảm xúc của StarCraft. Yêu nhau khi còn là chiến binh Sons of Korhal trước khi Mengsk bỏ rơi Sarah trên Tarsonis. Dù cô từng sát hại Fenix trong Brood War khiến Raynor thề báo thù, anh vẫn đánh cược tất cả trong Wings of Liberty để giải nhiễm cho cô trên Char — rồi sát cánh bên cô qua hành trình tái sinh Nguyên Thủy và thăng hoa Xel'Naga. Năm 2508, cô quay lại đón anh trên Mar Sara và cả hai rời đi cùng nhau."
+    },
+    "strength": 5,
+    "tone": "complex",
+    "evolution": [
+      { "game": "StarCraft", "change": "Fall in love in Sons of Korhal; torn apart by Tarsonis betrayal" },
+      { "game": "Brood War", "change": "Kerrigan kills Fenix; Raynor vows to kill her" },
+      { "game": "Wings of Liberty", "change": "Raynor saves Kerrigan on Char using the Keystone" },
+      { "game": "Legacy of the Void", "change": "Fight side by side in the Void; reunite in 2508" }
+    ]
+  },
+  {
+    "id": "rel-raynor-mengsk",
+    "source": "jim-raynor",
+    "target": "arcturus-mengsk",
+    "type": "enemy",
+    "label": { "en": "Rebel vs. Tyrant", "vi": "Quân nổi dậy vs. Bạo chúa" },
+    "description": {
+      "en": "Raynor joined Mengsk believing in freedom from Confederate tyranny. Mengsk's use of Psi Emitters on Tarsonis and abandonment of Kerrigan turned Raynor into his lifelong nemesis — waging a six-year rebellion, exposing Mengsk's crimes on UNN, and helping end his empire on Korhal.",
+      "vi": "Raynor gia nhập Mengsk vì tin vào tự do khỏi Liên Bang. Việc Mengsk dùng Psi Emitter trên Tarsonis và bỏ rơi Kerrigan biến Raynor thành kẻ thù truyền kiếp — tiến hành cuộc kháng chiến sáu năm, vạch trần tội ác Mengsk trên UNN và góp phần kết thúc đế chế hắn trên Korhal."
+    },
+    "strength": 5,
+    "tone": "negative",
+    "evolution": [
+      { "game": "StarCraft", "change": "Allies against the Confederacy until Tarsonis betrayal" },
+      { "game": "Wings of Liberty", "change": "Raynor exposes Mengsk's Tarsonis atrocities across the sector" },
+      { "game": "Heart of the Swarm", "change": "Raynor raids Korhal; saves Kerrigan from Mengsk's Keystone trap" }
+    ]
+  },
+  {
+    "id": "rel-kerrigan-mengsk",
+    "source": "sarah-kerrigan",
+    "target": "arcturus-mengsk",
+    "type": "enemy",
+    "label": { "en": "Betrayed pawn → Executioner", "vi": "Quân cờ bị phản bội → Đao phủ" },
+    "description": {
+      "en": "Under Confederate conditioning, Kerrigan killed Mengsk's father; Mengsk freed her only to use her as a weapon and leave her to the Zerg on Tarsonis. Her decade-long hatred culminated in Heart of the Swarm when she stormed Augustgrad and personally obliterated Mengsk in his throne room.",
+      "vi": "Dưới sự tẩy não của Liên Bang, Kerrigan từng giết cha Mengsk; Mengsk giải phóng cô chỉ để lợi dụng rồi bỏ rơi cho Zerg trên Tarsonis. Mối thù kéo dài cả thập kỷ khép lại trong Heart of the Swarm khi cô công phá Augustgrad và tự tay thiêu rụi Mengsk ngay tại ngai vàng."
+    },
+    "strength": 5,
+    "tone": "negative",
+    "evolution": [
+      { "game": "StarCraft", "change": "Mengsk recruits then abandons Kerrigan on Tarsonis" },
+      { "game": "Brood War", "change": "Temporary alliance against UED followed by brutal betrayal" },
+      { "game": "Heart of the Swarm", "change": "Kerrigan executes Mengsk in Augustgrad" }
+    ]
+  },
+  {
+    "id": "rel-raynor-tychus",
+    "source": "jim-raynor",
+    "target": "tychus-findlay",
+    "type": "ally",
+    "label": { "en": "Outlaw brothers → Tragic duel", "vi": "Huynh đệ giang hồ → Kết cục bi thảm" },
+    "description": {
+      "en": "Bonded in Heaven's Devils and years of outlaw escapades (Devils' Due). Tychus took prison time while Raynor escaped. Nine years later, Mengsk forced Tychus into a sealed kill-suit to murder Kerrigan — ending with Raynor reluctantly shooting his oldest friend on Char to save her.",
+      "vi": "Gắn bó từ đơn vị Heaven's Devils và những năm tháng ngoài vòng pháp luật (Devils' Due). Tychus ngồi tù còn Raynor thoát thân. Chín năm sau, Mengsk ép Tychus mặc bộ giáp tử thần để ám sát Kerrigan — khép lại khi Raynor đớn đau bắn hạ người bạn lâu năm trên Char."
+    },
+    "strength": 5,
+    "tone": "complex",
+    "evolution": [
+      { "game": "Heaven's Devils / Devils' Due", "change": "Brothers-in-arms and outlaw partners" },
+      { "game": "Wings of Liberty", "change": "Reunited on Hyperion; Raynor kills Tychus on Char to save Kerrigan" }
+    ]
+  },
+  {
+    "id": "rel-raynor-horner",
+    "source": "jim-raynor",
+    "target": "matt-horner",
+    "type": "ally",
+    "label": { "en": "Commander & First Officer", "vi": "Chỉ huy & Phó tướng trung kiên" },
+    "description": {
+      "en": "Matt Horner stood beside Raynor from the founding of Raynor's Raiders through the End War, preserving the rebellion's idealism when Raynor lost hope and later inheriting leadership of the Dominion Fleet alongside Valerian.",
+      "vi": "Matt Horner sát cánh bên Raynor từ ngày lập Raynor's Raiders đến Cuộc Chiến Tận Thế, gìn giữ ngọn lửa lý tưởng khi Raynor suy sụp và sau này kế thừa quyền chỉ huy Hạm Đội Đế Chế cùng Valerian."
+    },
+    "strength": 5,
+    "tone": "positive",
+    "evolution": [
+      { "game": "Queen of Blades / Wings of Liberty", "change": "Horner keeps the Raiders together aboard the Hyperion" },
+      { "game": "Legacy of the Void", "change": "Fights beside Raynor as Dominion Admiral" }
+    ]
+  },
+  {
+    "id": "rel-raynor-fenix",
+    "source": "jim-raynor",
+    "target": "fenix-talandar",
+    "type": "ally",
+    "label": { "en": "Blood brothers across species", "vi": "Huynh đệ xuyên chủng tộc" },
+    "description": {
+      "en": "Forged an unbreakable friendship fighting together on Aiur and during the Brood War. Fenix's murder by Kerrigan shattered Raynor and drove his bitter vendetta for years.",
+      "vi": "Kết tình huynh đệ keo sơn khi cùng chiến đấu trên Aiur và trong Brood War. Cái chết của Fenix dưới tay Kerrigan làm Raynor tan nát và nung nấu mối thù suốt nhiều năm."
+    },
+    "strength": 5,
+    "tone": "positive",
+    "evolution": [
+      { "game": "StarCraft", "change": "Defend Aiur alongside Tassadar" },
+      { "game": "Brood War", "change": "Fenix killed by Kerrigan; Raynor swears vengeance" }
+    ]
+  },
+  {
+    "id": "rel-raynor-tassadar",
+    "source": "jim-raynor",
+    "target": "tassadar",
+    "type": "ally",
+    "label": { "en": "First Terran–Protoss bond", "vi": "Tình hữu nghị Terran–Protoss đầu tiên" },
+    "description": {
+      "en": "Raynor respected Tassadar for refusing to glass Terran worlds unnecessarily. Together with Zeratul and Fenix, they broke the Conclave's dogma and destroyed the Overmind on Aiur.",
+      "vi": "Raynor kính trọng Tassadar vì ông từ chối thiêu rụi vô cớ các hành tinh Terran. Cùng Zeratul và Fenix, họ phá vỡ giáo điều Conclave và tiêu diệt Overmind trên Aiur."
+    },
+    "strength": 4,
+    "tone": "positive",
+    "evolution": [
+      { "game": "StarCraft", "change": "Meet on Char; fight together in the final assault on the Overmind" }
+    ]
+  },
+  {
+    "id": "rel-raynor-zeratul",
+    "source": "jim-raynor",
+    "target": "zeratul",
+    "type": "ally",
+    "label": { "en": "Bearer of prophecy", "vi": "Người trao lời tiên tri" },
+    "description": {
+      "en": "Longtime comrades from the Great War. In Wings of Liberty, Zeratul entrusted the Ihan Crystal to Raynor, convincing him that Kerrigan's survival was the galaxy's only hope against Amon.",
+      "vi": "Chiến hữu lâu năm từ Đại Chiến. Trong Wings of Liberty, Zeratul trao tinh thể Ihan cho Raynor, thuyết phục anh rằng sự sống của Kerrigan là hy vọng duy nhất của thiên hà trước Amon."
+    },
+    "strength": 4,
+    "tone": "positive",
+    "evolution": [
+      { "game": "StarCraft", "change": "Allies on Char and Aiur" },
+      { "game": "Wings of Liberty", "change": "Zeratul delivers the Ihan Crystal prophecy aboard Hyperion" }
+    ]
+  },
+  {
+    "id": "rel-raynor-valerian",
+    "source": "jim-raynor",
+    "target": "valerian-mengsk",
+    "type": "ally",
+    "label": { "en": "Unlikely alliance → Mutual trust", "vi": "Liên minh bất ngờ → Tin tưởng sâu sắc" },
+    "description": {
+      "en": "Despite hating Valerian's father, Raynor trusted the Crown Prince enough to invade Char together and restore Kerrigan. Their partnership laid the foundation for the reformed Terran Dominion.",
+      "vi": "Dù căm ghét cha Valerian, Raynor tin tưởng Hoàng Thái Tử đủ để cùng tiến công Char cứu Kerrigan. Sự hợp tác này đặt nền móng cho Đế Chế Terran cải cách."
+    },
+    "strength": 4,
+    "tone": "positive",
+    "evolution": [
+      { "game": "Wings of Liberty", "change": "Partner to assemble the Keystone and invade Char" },
+      { "game": "Legacy of the Void", "change": "Raynor serves as Commander under Emperor Valerian" }
+    ]
+  },
+  {
+    "id": "rel-arcturus-valerian",
+    "source": "arcturus-mengsk",
+    "target": "valerian-mengsk",
+    "type": "family",
+    "label": { "en": "Tyrant father & Reformist son", "vi": "Cha bạo chúa & Con trai cải cách" },
+    "description": {
+      "en": "Arcturus viewed Valerian as soft and unworthy; Valerian feared becoming his father. Valerian's quiet rebellion — allying with Raynor to save Kerrigan — broke the Mengsk cycle of tyranny and transformed the Dominion after Arcturus's death.",
+      "vi": "Arcturus xem Valerian yếu mềm không xứng kế vị; còn Valerian sợ hãi trở thành bản sao của cha. Cuộc nổi dậy thầm lặng của Valerian — liên minh với Raynor cứu Kerrigan — đã chấm dứt vòng lặp bạo chúa nhà Mengsk sau cái chết của Arcturus."
+    },
+    "strength": 4,
+    "tone": "complex",
+    "evolution": [
+      { "game": "Dark Templar Saga", "change": "Valerian secretly hunts Xel'Naga relics to prove himself" },
+      { "game": "Wings of Liberty / Flashpoint", "change": "Valerian openly defies Arcturus to save Kerrigan" },
+      { "game": "Heart of the Swarm", "change": "Valerian ascends the throne after Arcturus's death" }
+    ]
+  },
+  {
+    "id": "rel-tassadar-zeratul",
+    "source": "tassadar",
+    "target": "zeratul",
+    "type": "ally",
+    "label": { "en": "Khala & Void bridge", "vi": "Nhịp cầu Khala & Hư Không" },
+    "description": {
+      "en": "Their meeting on Char ended centuries of mutual hatred between Khalai and Nerazim. Zeratul taught Tassadar to wield Void energy alongside the Khala — the exact synthesis needed to destroy the Overmind.",
+      "vi": "Cuộc hội ngộ của họ trên Char chấm dứt hàng thế kỷ thù hận giữa Khalai và Nerazim. Zeratul dạy Tassadar điều khiển năng lượng Hư Không song hành cùng Khala — sự hợp nhất duy nhất đủ sức diệt Overmind."
+    },
+    "strength": 5,
+    "tone": "positive",
+    "evolution": [
+      { "game": "StarCraft", "change": "Unite Khalai and Dark Templar to defeat the Overmind" }
+    ]
+  },
+  {
+    "id": "rel-zeratul-artanis",
+    "source": "zeratul",
+    "target": "artanis",
+    "type": "ally",
+    "label": { "en": "Mentor & Heir of Unity", "vi": "Người thầy & Người kế thừa đoàn kết" },
+    "description": {
+      "en": "Zeratul mentored Artanis from Brood War through Legacy of the Void. When Amon enslaved Artanis through the Khala on Aiur, Zeratul gave his life to sever Artanis's nerve cords — passing the mantle of Protoss salvation directly to him.",
+      "vi": "Zeratul dìu dắt Artanis từ Brood War tới Legacy of the Void. Khi Amon khống chế Artanis qua Khala trên Aiur, Zeratul hy sinh sinh mạng để cắt dây thần kinh giải thoát anh — trao lại ngọn đuốc cứu rỗi dân tộc Protoss."
+    },
+    "strength": 5,
+    "tone": "positive",
+    "evolution": [
+      { "game": "Brood War", "change": "Activate the Shakuras Xel'Naga Temple together" },
+      { "game": "Legacy of the Void", "change": "Zeratul sacrifices himself on Aiur to free Artanis from Amon" }
+    ]
+  },
+  {
+    "id": "rel-artanis-vorazun",
+    "source": "artanis",
+    "target": "vorazun",
+    "type": "ally",
+    "label": { "en": "Hierarch & Nerazim Matriarch", "vi": "Đại Thủ Lĩnh & Nữ Tộc Trưởng Nerazim" },
+    "description": {
+      "en": "Initially wary of Khalai hegemony, Vorazun grew into Artanis's most trusted equal aboard the Spear of Adun, jointly sacrificing Shakuras and rebuilding the Daelaam without caste or tribal division.",
+      "vi": "Ban đầu đề phòng sự áp đặt của Khalai, Vorazun trở thành cộng sự bình đẳng đáng tin cậy nhất của Artanis trên Spear of Adun, cùng nhau hy sinh Shakuras và tái thiết Daelaam không phân biệt bộ tộc."
+    },
+    "strength": 4,
+    "tone": "positive",
+    "evolution": [
+      { "game": "Legacy of the Void", "change": "Sacrifice Shakuras together; lead the Daelaam into a new age" }
+    ]
+  },
+  {
+    "id": "rel-artanis-alarak",
+    "source": "artanis",
+    "target": "alarak",
+    "type": "professional",
+    "label": { "en": "Alliance of convenience", "vi": "Liên minh lợi ích sắc lạnh" },
+    "description": {
+      "en": "Polar opposites in morality — noble idealist versus ruthless Machiavellian — yet Artanis aided Alarak in overthrowing Ma'lash on Slayn so the Tal'darim Death Fleet would turn against Amon. After the war, they parted as wary rivals.",
+      "vi": "Trái ngược hoàn toàn về đạo đức — nhà lý tưởng cao quý đối lập kẻ thực dụng tàn nhẫn — nhưng Artanis giúp Alarak lật đổ Ma'lash trên Slayn để Hạm Đội Tử Thần quay mũi giáo chống Amon. Sau chiến tranh, họ chia tay như những đối thủ dè chừng."
+    },
+    "strength": 3,
+    "tone": "complex",
+    "evolution": [
+      { "game": "Legacy of the Void", "change": "Artanis backs Alarak in Rak'Shir; Tal'darim fight Amon then depart" }
+    ]
+  },
+  {
+    "id": "rel-artanis-talandar",
+    "source": "artanis",
+    "target": "fenix-talandar",
+    "type": "ally",
+    "label": { "en": "Reborn friend & Purifier champion", "vi": "Cố nhân tái sinh & Thủ lĩnh Purifiers" },
+    "description": {
+      "en": "Artanis awakened Fenix's preserved Purifier personality on Glacius. Though realizing he was not the original Fenix, Talandar forged a new brotherhood with Artanis and brought the Purifiers of Cybros into the Daelaam.",
+      "vi": "Artanis đánh thức bản sao ý thức Purifier của Fenix trên Glacius. Dù nhận ra mình không phải Fenix gốc, Talandar kết tình huynh đệ mới với Artanis và đưa phe Purifiers tại Cybros gia nhập Daelaam."
+    },
+    "strength": 5,
+    "tone": "positive",
+    "evolution": [
+      { "game": "Legacy of the Void", "change": "Talandar embraces his own identity and unites the Purifiers with the Daelaam" }
+    ]
+  },
+  {
+    "id": "rel-artanis-karax",
+    "source": "artanis",
+    "target": "karax",
+    "type": "ally",
+    "label": { "en": "Hierarch & Chief Phase-Smith", "vi": "Đại Thủ Lĩnh & Kỹ Sư Pha Trưởng" },
+    "description": {
+      "en": "Artanis valued Karax's brilliance regardless of caste, elevating the Khalai engineer into the Templar caste for his heroic work aboard the Spear of Adun and Cybros.",
+      "vi": "Artanis trọng dụng tài năng của Karax bất chấp đẳng cấp, phong người kỹ sư Khalai vào hàng ngũ chiến binh Templar vì những chiến công xuất sắc trên Spear of Adun và Cybros."
+    },
+    "strength": 4,
+    "tone": "positive",
+    "evolution": [
+      { "game": "Legacy of the Void", "change": "Karax inducted into the Templar caste by Artanis" }
+    ]
+  },
+  {
+    "id": "rel-artanis-rohana",
+    "source": "artanis",
+    "target": "rohana",
+    "type": "professional",
+    "label": { "en": "Hierarch & Grand Preserver", "vi": "Đại Thủ Lĩnh & Đại Lưu Giữ Ký Ức" },
+    "description": {
+      "en": "Rohana challenged Artanis's willingness to break ancient traditions, yet gradually came to respect his wisdom and severed her own nerve cords to break Amon's hold over the Khala.",
+      "vi": "Rohana ban đầu phản đối việc Artanis phá bỏ truyền thống cổ đại, nhưng dần khâm phục tầm nhìn của anh và tự cắt dây thần kinh để chấm dứt sự khống chế của Amon."
+    },
+    "strength": 4,
+    "tone": "positive",
+    "evolution": [
+      { "game": "Legacy of the Void", "change": "From tradition vs. reform tension to mutual respect" }
+    ]
+  },
+  {
+    "id": "rel-artanis-kerrigan",
+    "source": "artanis",
+    "target": "sarah-kerrigan",
+    "type": "ally",
+    "label": { "en": "Bitter foes → Allies of survival", "vi": "Kẻ thù truyền kiếp → Đồng minh sinh tử" },
+    "description": {
+      "en": "Artanis hated Kerrigan for the Brood War slaughters and Fenix's death. Inside the Xel'Naga temple of Ulnar, forced to fight back-to-back against Amon's forces, they forged a historic truce that saved the universe in Into the Void.",
+      "vi": "Artanis căm hận Kerrigan vì những cuộc thảm sát trong Brood War và cái chết của Fenix. Trong đền Xel'Naga ở Ulnar, buộc phải chiến đấu lưng tựa lưng chống quân Amon, họ lập nên liên minh lịch sử cứu lấy vũ trụ trong Into the Void."
+    },
+    "strength": 4,
+    "tone": "complex",
+    "evolution": [
+      { "game": "Brood War", "change": "Sworn enemies over Char and Shakuras" },
+      { "game": "Legacy of the Void", "change": "Forge a historic truce on Ulnar and invade the Void together" }
+    ]
+  },
+  {
+    "id": "rel-kerrigan-overmind",
+    "source": "sarah-kerrigan",
+    "target": "the-overmind",
+    "type": "professional",
+    "label": { "en": "Creator & Chosen Liberator", "vi": "Kẻ kiến tạo & Người giải phóng được chọn" },
+    "description": {
+      "en": "The Overmind infested Kerrigan on Char, stripping away her humanity to forge the Queen of Blades — yet secretly preserved her free will so she could one day break Amon's chains over the Zerg Swarm.",
+      "vi": "Overmind lây nhiễm Kerrigan trên Char, tước bỏ nhân tính để tạo nên Nữ Hoàng Lưỡi Kiếm — nhưng âm thầm giữ lại ý chí tự do của cô để một ngày phá vỡ xiềng xích của Amon trên Bầy Đàn Zerg."
+    },
+    "strength": 5,
+    "tone": "complex",
+    "evolution": [
+      { "game": "StarCraft", "change": "Overmind births Kerrigan as Queen of Blades" },
+      { "game": "Wings of Liberty", "change": "Zeratul discovers the Overmind created Kerrigan to defy Amon" }
+    ]
+  },
+  {
+    "id": "rel-kerrigan-amon",
+    "source": "sarah-kerrigan",
+    "target": "amon",
+    "type": "enemy",
+    "label": { "en": "Corrupted weapon → Godslayer", "vi": "Vũ khí bị tha hóa → Kẻ diệt thần" },
+    "description": {
+      "en": "Amon's corruption drove Kerrigan's darkest atrocities as the Queen of Blades, and his servant Narud siphoned her power via the Keystone to revive him. Reborn free of his taint on Zerus, Kerrigan ascended as a Xel'Naga and obliterated Amon in the Void.",
+      "vi": "Sự tha hóa của Amon thúc đẩy những tội ác tăm tối nhất của Nữ Hoàng Lưỡi Kiếm, còn tay sai Narud hút năng lượng cô qua Keystone để hồi sinh hắn. Tái sinh trong sạch trên Zerus, Kerrigan thăng hoa thành Xel'Naga và xóa sổ Amon trong Hư Không."
+    },
+    "strength": 5,
+    "tone": "negative",
+    "evolution": [
+      { "game": "Heart of the Swarm", "change": "Kerrigan purges Amon's corruption via Zerus and kills Narud's host" },
+      { "game": "Legacy of the Void", "change": "Ascends as Xel'Naga and obliterates Amon forever" }
+    ]
+  },
+  {
+    "id": "rel-kerrigan-ouros",
+    "source": "sarah-kerrigan",
+    "target": "ouros",
+    "type": "ally",
+    "label": { "en": "Last Xel'Naga → Ascended Heir", "vi": "Xel'Naga cuối cùng → Người kế thừa thăng hoa" },
+    "description": {
+      "en": "Ouros recognized that Kerrigan alone possessed both Purity of Essence and Purity of Form without Amon's taint, transferring his divine Xel'Naga essence to her inside the Void so she could end Amon.",
+      "vi": "Ouros nhận ra chỉ mình Kerrigan hội tụ cả Thuần Khiết Bản Chất lẫn Thuần Khiết Hình Hài mà không bị Amon vấy bẩn, nên trao tinh chất Xel'Naga thần thánh cho cô trong Hư Không để kết liễu Amon."
+    },
+    "strength": 5,
+    "tone": "positive",
+    "evolution": [
+      { "game": "Legacy of the Void", "change": "Ouros merges his essence into Kerrigan to birth a new Xel'Naga" }
+    ]
+  },
+  {
+    "id": "rel-kerrigan-zagara",
+    "source": "sarah-kerrigan",
+    "target": "zagara",
+    "type": "professional",
+    "label": { "en": "Queen & Chosen Heir", "vi": "Nữ Hoàng & Người kế vị" },
+    "description": {
+      "en": "After defeating Zagara on Char, Kerrigan deliberately expanded Zagara's intellect and groomed her to lead the Swarm beyond mindless destruction — passing the Swarm's crown to Zagara before ascending.",
+      "vi": "Sau khi khuất phục Zagara trên Char, Kerrigan chủ đích nâng cao trí tuệ và rèn giũa Zagara dẫn dắt Swarm vượt qua sự hủy diệt vô nghĩa — trao lại ngai vàng Bầy Đàn cho Zagara trước khi thăng hoa."
+    },
+    "strength": 4,
+    "tone": "positive",
+    "evolution": [
+      { "game": "Heart of the Swarm", "change": "Rivals on Char → Mentor and loyal heir" },
+      { "game": "Legacy of the Void / Evolution", "change": "Zagara inherits the Swarm and pursues peace" }
+    ]
+  },
+  {
+    "id": "rel-kerrigan-abathur",
+    "source": "sarah-kerrigan",
+    "target": "abathur",
+    "type": "professional",
+    "label": { "en": "Queen & Evolution Master", "vi": "Nữ Hoàng & Bậc Thầy Tiến Hóa" },
+    "description": {
+      "en": "Abathur revered Kerrigan as the apex of genetic engineering and served her loyally in Heart of the Swarm — though he could never accept the peaceful future her successor Zagara pursued.",
+      "vi": "Abathur tôn sùng Kerrigan như đỉnh cao kỹ thuật di truyền và phục vụ cô tận tụy trong Heart of the Swarm — nhưng không bao giờ chấp nhận tương lai hòa bình mà người kế nhiệm Zagara theo đuổi."
+    },
+    "strength": 4,
+    "tone": "complex",
+    "evolution": [
+      { "game": "Heart of the Swarm", "change": "Abathur engineers Kerrigan's Swarm strains" }
+    ]
+  },
+  {
+    "id": "rel-zagara-abathur",
+    "source": "zagara",
+    "target": "abathur",
+    "type": "enemy",
+    "label": { "en": "Overqueen vs. Saboteur", "vi": "Nữ Hoàng vs. Kẻ phá hoại hòa bình" },
+    "description": {
+      "en": "Once allies under Kerrigan, they fractured ideologically after the End War: Zagara sought coexistence and terraforming on Gystt, while Abathur sabotaged the 2511 peace summit in StarCraft: Evolution to force eternal war.",
+      "vi": "Từng là đồng sự dưới trướng Kerrigan, cả hai rạn nứt tư tưởng sau Cuộc Chiến Tận Thế: Zagara theo đuổi chung sống và cải tạo hệ sinh thái Gystt, còn Abathur phá hoại hội nghị hòa bình năm 2511 trong StarCraft: Evolution nhằm khơi lại chiến tranh vĩnh viễn."
+    },
+    "strength": 4,
+    "tone": "negative",
+    "evolution": [
+      { "game": "Heart of the Swarm", "change": "Abathur upgrades Zagara's intelligence" },
+      { "game": "StarCraft: Evolution", "change": "Abathur betrays Zagara's peace summit and flees" }
+    ]
+  },
+  {
+    "id": "rel-kerrigan-dehaka",
+    "source": "sarah-kerrigan",
+    "target": "dehaka",
+    "type": "ally",
+    "label": { "en": "Primal allies on Zerus", "vi": "Đồng minh Nguyên Thủy từ Zerus" },
+    "description": {
+      "en": "Dehaka guided Kerrigan's understanding of Primal Zerg essence and fought beside her through the Siege of Korhal in exchange for evolutionary essence.",
+      "vi": "Dehaka dẫn dắt Kerrigan thấu hiểu tinh chất Primal Zerg và chiến đấu bên cô suốt trận vây hãm Korhal để đổi lấy tinh chất tiến hóa."
+    },
+    "strength": 3,
+    "tone": "positive",
+    "evolution": [
+      { "game": "Heart of the Swarm", "change": "Allies from Zerus to the Siege of Korhal" }
+    ]
+  },
+  {
+    "id": "rel-kerrigan-niadra",
+    "source": "sarah-kerrigan",
+    "target": "niadra",
+    "type": "professional",
+    "label": { "en": "Creator & Abandoned Broodmother", "vi": "Người tạo ra & Broodmother bị bỏ quên" },
+    "description": {
+      "en": "Kerrigan spawned Niadra to wipe out a Protoss ship and lost contact. Never updated after the End War, Niadra still fanatically obeys Kerrigan's last order to exterminate all Protoss (Shadow Wars).",
+      "vi": "Kerrigan sinh ra Niadra để tiêu diệt một con tàu Protoss rồi mất liên lạc. Không bao giờ nhận lệnh mới sau chiến tranh, Niadra vẫn cuồng tín thi hành mệnh lệnh cuối cùng của Kerrigan là diệt sạch Protoss (Shadow Wars)."
+    },
+    "strength": 3,
+    "tone": "negative",
+    "evolution": [
+      { "game": "Heart of the Swarm", "change": "Spawned on a Protoss shuttle and left adrift" },
+      { "game": "Shadow Wars", "change": "Re-emerges on Adena as a feral anti-Protoss menace" }
+    ]
+  },
+  {
+    "id": "rel-amon-narud",
+    "source": "amon",
+    "target": "samir-duran-narud",
+    "type": "professional",
+    "label": { "en": "Dark God & Immortal Servant", "vi": "Ác Thần & Tay sai bất tử" },
+    "description": {
+      "en": "Narud (Samir Duran) served Amon for millennia, breeding Hybrids in secret, sabotaging the UED, manipulating Kerrigan and Mengsk, and using the Keystone to resurrect his dark master.",
+      "vi": "Narud (Samir Duran) phụng sự Amon suốt hàng thiên niên kỷ, bí mật lai tạo Hybrid, phá hoại UED, thao túng Kerrigan lẫn Mengsk và dùng Keystone hồi sinh chủ nhân hắc ám."
+    },
+    "strength": 5,
+    "tone": "negative",
+    "evolution": [
+      { "game": "Brood War / Wings of Liberty", "change": "Operates as Samir Duran and Dr. Narud to breed Hybrids and revive Amon" },
+      { "game": "Heart of the Swarm / Legacy of the Void", "change": "Killed by Kerrigan and Stukov" }
+    ]
+  },
+  {
+    "id": "rel-dugalle-stukov",
+    "source": "gerard-dugalle",
+    "target": "alexei-stukov",
+    "type": "ally",
+    "label": { "en": "Lifelong friends → Fatal deception", "vi": "Tri kỷ suốt đời → Phản bội chí mạng" },
+    "description": {
+      "en": "Lifelong friends leading the UED Expeditionary Fleet together. Manipulated by Samir Duran, DuGalle ordered Stukov's assassination on Braxis — a tragic error that doomed the entire UED campaign and drove DuGalle to suicide.",
+      "vi": "Đôi bạn tri kỷ cùng dẫn dắt Hạm Đội Viễn Chinh UED. Bị Samir Duran thao túng, DuGalle ra lệnh ám sát Stukov trên Braxis — sai lầm bi thảm đánh sập toàn bộ chiến dịch UED và đẩy DuGalle tới tự sát."
+    },
+    "strength": 5,
+    "tone": "complex",
+    "evolution": [
+      { "game": "Brood War", "change": "DuGalle orders Stukov's death; realizes Duran's treachery too late" }
+    ]
+  },
+  {
+    "id": "rel-stukov-narud",
+    "source": "alexei-stukov",
+    "target": "samir-duran-narud",
+    "type": "enemy",
+    "label": { "en": "Murderer & Torturer → Avenged", "vi": "Kẻ sát hại & Tra tấn → Báo thù" },
+    "description": {
+      "en": "Duran murdered Stukov on Braxis and later tortured his resurrected infested body at Skygeirr Station. Stukov finally avenged himself twice — killing Narud's physical host in Heart of the Swarm and ending his spirit in the Void.",
+      "vi": "Duran sát hại Stukov trên Braxis rồi tra tấn thân xác nhiễm Zerg tái sinh của ông tại Skygeirr Station. Stukov báo thù trọn vẹn hai lần — giết thân xác Narud trong Heart of the Swarm và kết liễu linh hồn hắn trong Hư Không."
+    },
+    "strength": 5,
+    "tone": "negative",
+    "evolution": [
+      { "game": "Brood War", "change": "Duran shoots Stukov on Braxis" },
+      { "game": "Heart of the Swarm", "change": "Stukov helps Kerrigan destroy Skygeirr and kill Narud" },
+      { "game": "Legacy of the Void", "change": "Stukov permanently destroys Narud in the Void" }
+    ]
+  },
+  {
+    "id": "rel-nova-tosh",
+    "source": "nova-terra",
+    "target": "gabriel-tosh",
+    "type": "enemy",
+    "label": { "en": "Ghost Academy peers → Rivals", "vi": "Bạn đồng môn Học Viện Ghost → Đối thủ" },
+    "description": {
+      "en": "Trained together at the Ghost Academy (Ghost Academy / Spectres) before Tosh defected over Project Shadowblade abuses. In Wings of Liberty, Nova hunted Tosh's Spectres while Tosh sought Jim Raynor's aid to free them.",
+      "vi": "Cùng huấn luyện tại Học Viện Ghost (Ghost Academy / Spectres) trước khi Tosh đào ngũ vì tội ác Dự Án Shadowblade. Trong Wings of Liberty, Nova truy săn phe Spectre còn Tosh nhờ Jim Raynor giải phóng họ."
+    },
+    "strength": 4,
+    "tone": "complex",
+    "evolution": [
+      { "game": "Ghost Academy / Spectres", "change": "Academy classmates fractured by Project Shadowblade" },
+      { "game": "Wings of Liberty", "change": "Compete for Raynor's allegiance over New Folsom prison" }
+    ]
+  },
+  {
+    "id": "rel-nova-davis",
+    "source": "nova-terra",
+    "target": "carolina-davis",
+    "type": "enemy",
+    "label": { "en": "Manipulator & Mind-wiped Ghost", "vi": "Kẻ thao túng & Ghost bị xóa ký ức" },
+    "description": {
+      "en": "General Davis abducted Nova, erased her memory, and framed her to serve the Defenders of Man conspiracy. Recovering her memories in Nova Covert Ops, Nova exposed Davis's Psi Emitter atrocities and executed her despite Valerian's order to take her alive.",
+      "vi": "Tướng Davis bắt cóc Nova, xóa ký ức và gài bẫy cô phục vụ âm mưu Defenders of Man. Khôi phục trí nhớ trong Nova Covert Ops, Nova vạch trần tội ác Psi Emitter của Davis và hành quyết bà bất chấp lệnh bắt sống của Valerian."
+    },
+    "strength": 5,
+    "tone": "negative",
+    "evolution": [
+      { "game": "Nova Covert Ops", "change": "Davis manipulates Nova → Nova exposes and executes Davis" }
+    ]
+  },
+  {
+    "id": "rel-nova-alarak",
+    "source": "nova-terra",
+    "target": "alarak",
+    "type": "professional",
+    "label": { "en": "Volatile pact against Davis", "vi": "Thỏa thuận nguy hiểm chống Davis" },
+    "description": {
+      "en": "When the Defenders of Man provoked the Tal'darim, Alarak threatened Dominion worlds until Nova provided terrazine to restore her memories and aligned their goals to crush Carolina Davis on Vardona.",
+      "vi": "Khi Defenders of Man khiêu khích Tal'darim, Alarak đe dọa các hành tinh Đế Chế cho đến khi Nova hợp tác đổi lấy terrazine khôi phục ký ức và cùng nhau nghiền nát Carolina Davis trên Vardona."
+    },
+    "strength": 3,
+    "tone": "complex",
+    "evolution": [
+      { "game": "Nova Covert Ops", "change": "Uneasy tactical alliance to destroy the Defenders of Man" }
+    ]
+  },
+  {
+    "id": "rel-nova-valerian",
+    "source": "nova-terra",
+    "target": "valerian-mengsk",
+    "type": "professional",
+    "label": { "en": "Emperor & Rogue Protector", "vi": "Hoàng Đế & Người bảo vệ ngoài vòng luật" },
+    "description": {
+      "en": "Valerian ended Ghost mind-wipes and trusted Nova as his top operative. Although Nova defied his order by killing Carolina Davis and went rogue with the Griffin, she continues protecting Valerian's Dominion from the shadows.",
+      "vi": "Valerian chấm dứt chính sách xóa ký ức Ghost và tin cậy Nova như đặc vụ hàng đầu. Dù Nova trái lệnh khi xử tử Carolina Davis và hoạt động độc lập cùng tàu Griffin, cô vẫn âm thầm bảo vệ Đế Chế của Valerian."
+    },
+    "strength": 4,
+    "tone": "complex",
+    "evolution": [
+      { "game": "Nova Covert Ops", "change": "Nova saves Valerian's regime then departs to act independently" }
+    ]
+  },
+  {
+    "id": "rel-ramsey-ulrezaj",
+    "source": "jake-ramsey",
+    "target": "ulrezaj",
+    "type": "enemy",
+    "label": { "en": "Preserver's vessel vs. Dark Archon", "vi": "Vật chứa Preserver vs. Dark Archon" },
+    "description": {
+      "en": "Across Christie Golden's Dark Templar Saga, Ulrezaj relentlessly hunted archaeologist Jake Ramsey to steal the ancient Protoss memories of Preserver Zamara trapped in his mind — until Ramsey and his allies sealed Ulrezaj inside a stasis crystal on Ehlna.",
+      "vi": "Xuyên suốt bộ ba The Dark Templar Saga của Christie Golden, Ulrezaj điên cuồng truy sát nhà khảo cổ Jake Ramsey để chiếm đoạt ký ức cổ đại của Preserver Zamara trong tâm trí anh — cho đến khi Ramsey cùng đồng đội phong ấn Ulrezaj trong tinh thể tĩnh trên Ehlna."
+    },
+    "strength": 5,
+    "tone": "negative",
+    "evolution": [
+      { "game": "Dark Templar Saga", "change": "Ulrezaj hunts Ramsey & Zamara → Trapped in stasis on Ehlna" }
+    ]
+  },
+  {
+    "id": "rel-ramsey-valerian",
+    "source": "jake-ramsey",
+    "target": "valerian-mengsk",
+    "type": "professional",
+    "label": { "en": "Patron & Fugitive Scholar", "vi": "Nhà bảo trợ & Học giả chạy trốn" },
+    "description": {
+      "en": "Valerian hired Ramsey to excavate the Nemaka temple where Ramsey absorbed Zamara. Though Dominion forces initially hunted Ramsey, their shared discoveries set Valerian on the path toward the Keystone and reform.",
+      "vi": "Valerian thuê Ramsey khai quật ngôi đền Nemaka nơi anh tiếp nhận ký ức Zamara. Dù lực lượng Dominion từng truy đuổi Ramsey, những khám phá chung đã dẫn lối Valerian tới cổ vật Keystone và con đường cải cách."
+    },
+    "strength": 3,
+    "tone": "complex",
+    "evolution": [
+      { "game": "Dark Templar Saga", "change": "Employer → Reluctant pursuit → Mutual understanding" }
+    ]
+  },
+  {
+    "id": "rel-mengsk-duke",
+    "source": "arcturus-mengsk",
+    "target": "edmund-duke",
+    "type": "professional",
+    "label": { "en": "Emperor & Enforcer General", "vi": "Hoàng Đế & Tướng quân thực thi" },
+    "description": {
+      "en": "Mengsk recruited Confederate General Duke after rescuing Norad II, turning a former enemy into the ruthless military enforcer of the Terran Dominion until Kerrigan killed Duke in Brood War.",
+      "vi": "Mengsk chiêu mộ Tướng Liên Bang Duke sau khi cứu chiến hạm Norad II, biến kẻ thù cũ thành cánh tay quân sự tàn nhẫn của Đế Chế Terran cho đến khi Kerrigan giết Duke trong Brood War."
+    },
+    "strength": 4,
+    "tone": "negative",
+    "evolution": [
+      { "game": "StarCraft", "change": "Duke defects to Sons of Korhal and becomes Dominion General" },
+      { "game": "Brood War", "change": "Killed by Kerrigan's Swarm on Korhal" }
+    ]
+  }
+]

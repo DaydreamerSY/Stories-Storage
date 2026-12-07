@@ -3,7 +3,8 @@
     "title": "Story Wiki",
     "subtitle": "Phân Tích Cốt Truyện Tương Tác",
     "search": "Tìm nhân vật, sự kiện, địa điểm...",
-    "loading": "Đang tải dữ liệu..."
+    "loading": "Đang tải dữ liệu...",
+    "selectStory": "Chọn cốt truyện"
   },
   "nav": {
     "graph": "Bản Đồ Quan Hệ",

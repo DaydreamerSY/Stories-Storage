@@ -1,0 +1,26 @@
+[
+  {
+    "id": "resident-evil",
+    "title": {
+      "en": "Resident Evil",
+      "vi": "Resident Evil"
+    },
+    "subtitle": {
+      "en": "Complete Story (1919–2037)",
+      "vi": "Toàn Bộ Cốt Truyện (1919–2037)"
+    },
+    "hasEntitiesFile": false
+  },
+  {
+    "id": "starcraft",
+    "title": {
+      "en": "StarCraft",
+      "vi": "StarCraft"
+    },
+    "subtitle": {
+      "en": "Complete Saga & Expanded Lore",
+      "vi": "Toàn Bộ Cốt Truyện & Lore Mở Rộng"
+    },
+    "hasEntitiesFile": true
+  }
+]

@@ -10,7 +10,49 @@ import { create } from 'zustand';
  * - storyData: loaded story JSON
  * - theme: 'dark' | 'light' — applied as data-theme on document root
  */
+const STORAGE_STORY_KEY = 'story-wiki-current-story';
+
+function getInitialStoryId() {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const fromUrl = params.get('story');
+    if (fromUrl) return fromUrl;
+    const saved = window.localStorage.getItem(STORAGE_STORY_KEY);
+    if (saved) return saved;
+  } catch {
+    // Ignore storage/URL access errors
+  }
+  return 'resident-evil';
+}
+
 const useStore = create((set) => ({
+  // Story registry & active story
+  stories: [],
+  setStories: (stories) => set({ stories }),
+
+  currentStoryId: getInitialStoryId(),
+  setCurrentStoryId: (storyId) => {
+    try {
+      window.localStorage.setItem(STORAGE_STORY_KEY, storyId);
+      const url = new URL(window.location.href);
+      url.searchParams.set('story', storyId);
+      window.history.replaceState({}, '', url);
+    } catch {
+      // Ignore storage/URL access errors
+    }
+    set({
+      currentStoryId: storyId,
+      storyData: null,
+      selectedNode: null,
+      hoveredNode: null,
+      panelOpen: false,
+      eraFilter: 'all',
+      groupFilter: 'all',
+      relationshipFilter: 'all',
+      searchQuery: '',
+    });
+  },
+
   // Data
   storyData: null,
   setStoryData: (data) => set({ storyData: data }),

@@ -1,0 +1,250 @@
+[
+  {
+    "id": "ancient-origins",
+    "name": {
+      "en": "Ancient Origins & Terran Exodus",
+      "vi": "Khởi Nguyên Cổ Đại & Cuộc Di Cư Terran"
+    },
+    "timeRange": "Millennia BCE – 2498",
+    "color": "#6366F1",
+    "games": [
+      "SC1 Manual Lore",
+      "Heaven's Devils",
+      "Devils' Due"
+    ],
+    "inGameTimespan": "Prehistory – 2498",
+    "overview": {
+      "en": "From the ancient Xel'Naga Infinite Cycle and Amon's primordial betrayal to the Protoss Aeon of Strife and humanity's accidental exile to the Koprulu Sector. Every seed of galactic tragedy — the Khala, the Overmind, the Confederacy's tyranny, and Korhal's nuclear ash — is planted here.",
+      "vi": "Từ Chu Kỳ Vô Tận cổ đại của Xel'Naga và sự phản bội nguyên thủy của Amon cho tới Kỷ Nguyên Hỗn Loạn của Protoss và cuộc lưu đày tình cờ của nhân loại tới Koprulu Sector. Mọi hạt mầm bi kịch thiên hà — Khala, Overmind, sự độc tài của Liên Bang và tro tàn hạt nhân Korhal — đều được gieo từ đây."
+    },
+    "themes": {
+      "en": "Hubris of creators and the trauma of exile. Amon's tampering twists evolution into enslavement for both Protoss and Zerg, while Earth's authoritarian UPL discards 40,000 undesirables who replicate the exact same oppression in the Terran Confederacy. Cycle after cycle, power corrupts those who claim to bring order.",
+      "vi": "Sự ngạo mạn của đấng sáng tạo và chấn thương của sự lưu đày. Sự can thiệp của Amon bẻ cong tiến hóa thành xiềng xích cho cả Protoss lẫn Zerg, trong khi chính quyền UPL độc tài trên Trái Đất vứt bỏ 40.000 kẻ bị ruồng bỏ — những người rồi lại tái lập chính sự áp bức ấy trong Liên Bang Terran. Hết chu kỳ này đến chu kỳ khác, quyền lực tha hóa những kẻ nhân danh trật tự."
+    },
+    "narrativeTechniques": {
+      "en": "Mythic prologue combined with gritty space-western prequels. Classic game manual histories establish cosmic-scale tragedy (the Fall of the Xel'Naga, Khas forging the Khala, Adun's sacrifice), while novels like Heaven's Devils and Devils' Due ground humanity's story in blue-collar soldiers (Jim Raynor, Tychus Findlay) disillusioned by corporate-military corruption.",
+      "vi": "Lời mở đầu mang âm hưởng thần thoại kết hợp tiểu thuyết tiền truyện đậm chất viễn Tây vũ trụ. Sách hướng dẫn kinh điển dựng nên bi kịch tầm vũ trụ (Xel'Naga sụp đổ, Khas lập Khala, sự hy sinh của Adun), còn các tiểu thuyết như Heaven's Devils và Devils' Due neo câu chuyện nhân loại vào những người lính bình dân (Jim Raynor, Tychus Findlay) vỡ mộng vì quân đội tham nhũng."
+    },
+    "antagonistStructure": {
+      "en": "Dual hidden and visible oppression: Amon operates as a mythic ghost manipulating Protoss and Zerg from deep antiquity, while the Terran Confederacy serves as the immediate human villain — culminating in the 2491 nuclear glassing of Korhal IV that turns Arcturus Mengsk from nobleman into ruthless revolutionary.",
+      "vi": "Hai tầng áp bức ẩn và hiện: Amon hoạt động như bóng ma thần thoại thao túng Protoss và Zerg từ thượng cổ, còn Liên Bang Terran là phản diện nhân loại trước mắt — đỉnh điểm là vụ ném bom hạt nhân thiêu rụi Korhal IV năm 2491 biến Arcturus Mengsk từ quý tộc thành kẻ cách mạng tàn nhẫn."
+    },
+    "transition": {
+      "en": "By December 2499, Zerg spores quietly infest Chau Sara and Mar Sara, Protoss warfleets arrive to incinerate infected worlds, and Arcturus Mengsk's Sons of Korhal prepare their coup — igniting the Great War.",
+      "vi": "Đến tháng 12/2499, bào tử Zerg âm thầm lây nhiễm Chau Sara và Mar Sara, hạm đội Protoss kéo đến thiêu rụi các hành tinh nhiễm bệnh, còn Sons of Korhal của Arcturus Mengsk chuẩn bị đảo chính — châm ngòi Đại Chiến Thứ Nhất."
+    }
+  },
+  {
+    "id": "great-war",
+    "name": {
+      "en": "The Great War",
+      "vi": "Đại Chiến Thứ Nhất (The Great War)"
+    },
+    "timeRange": "2499–2500",
+    "color": "#DC2626",
+    "games": [
+      "StarCraft (Ep. I–III)",
+      "Loomings",
+      "Liberty's Crusade",
+      "Enslavers"
+    ],
+    "inGameTimespan": "Dec 2499 – Mid 2500",
+    "overview": {
+      "en": "First contact explodes into a three-way war for survival. Arcturus Mengsk destroys the Confederacy by feeding Tarsonis to the Zerg and betraying Sarah Kerrigan — birthing the Queen of Blades — while the Overmind invades Aiur and Tassadar makes the ultimate sacrifice.",
+      "vi": "Cuộc chạm trán đầu tiên bùng nổ thành chiến tranh sinh tồn ba phe. Arcturus Mengsk tiêu diệt Liên Bang bằng cách hiến Tarsonis cho Zerg và phản bội Sarah Kerrigan — khai sinh Nữ Hoàng Lưỡi Kiếm — trong khi Overmind xâm lược Aiur và Tassadar hy sinh bản thân."
+    },
+    "themes": {
+      "en": "Betrayal as political currency, and unity born only from catastrophe. Mengsk proves revolutionaries become worse tyrants than the regimes they topple. Kerrigan's abandonment turns a victim into a monster. On Aiur, the Protoss Conclave's dogmatic pride nearly dooms their species until Tassadar and Zeratul bridge a millennia-old schism between Khalai and Dark Templar.",
+      "vi": "Sự phản bội như đồng tiền chính trị, và sự đoàn kết chỉ nảy sinh từ thảm họa. Mengsk chứng minh kẻ cách mạng có thể trở thành bạo chúa tàn ác hơn chế độ cũ. Việc bỏ rơi Kerrigan biến một nạn nhân thành ác quỷ. Trên Aiur, sự kiêu ngạo giáo điều của Hội Đồng Conclave suýt diệt vong cả chủng tộc cho đến khi Tassadar và Zeratul hàn gắn rạn nứt hàng nghìn năm giữa Khalai và Dark Templar."
+    },
+    "narrativeTechniques": {
+      "en": "Three sequential faction campaigns (Terran → Zerg → Protoss) told through the eyes of silent player-commanders (Magistrate, Cerebrate, Executor) framed by military briefings and dramatic cinematics. Each act flips the moral perspective: the human rebel you aid in Episode I becomes the tyrant you flee; the monster birthed in Episode II haunts the entire franchise; the alien zealots of Episode I become tragic heroes in Episode III.",
+      "vi": "Ba chiến dịch nối tiếp theo phe (Terran → Zerg → Protoss) kể qua góc nhìn chỉ huy im lặng (Magistrate, Cerebrate, Executor) với các buổi họp chiến thuật và phim cắt cảnh kịch tính. Mỗi hồi đảo ngược góc nhìn đạo đức: phe nổi dậy bạn giúp ở Hồi I thành bạo chúa; quái vật ra đời ở Hồi II ám ảnh cả series; chủng tộc ngoài hành tinh lạnh lùng ở Hồi I hóa thành bi tráng anh hùng ở Hồi III."
+    },
+    "antagonistStructure": {
+      "en": "Rotating antagonists reflecting shifting power: the Terran Confederacy falls to Arcturus Mengsk, who immediately replaces it with the Dominion; the Zerg Overmind acts as an implacable cosmic plague; and the Protoss Conclave (Aldaris) serves as an internal reactionary antagonist blocking Tassadar's salvation.",
+      "vi": "Phản diện luân chuyển theo cán cân quyền lực: Liên Bang Terran sụp đổ dưới tay Arcturus Mengsk để nhường chỗ cho Đế Chế Dominion; Overmind hành động như đại dịch vũ trụ vô tình; còn Hội Đồng Conclave Protoss (Aldaris) đóng vai phản diện bảo thủ nội bộ cản trở con đường cứu rỗi của Tassadar."
+    },
+    "transition": {
+      "en": "Tassadar's sacrifice kills the Overmind, but leaves Aiur in ruins, the Zerg fractured, Mengsk entrenched on Korhal — and Earth's long-silent United Earth Directorate finally launching its fleet to conquer the Koprulu Sector.",
+      "vi": "Sự hy sinh của Tassadar tiêu diệt Overmind nhưng để lại Aiur hoang tàn, Zerg phân tán, Mengsk củng cố quyền lực trên Korhal — và Liên Minh Chỉ Đạo Trái Đất (UED) im lặng hàng thế kỷ cuối cùng xuất quân chinh phạt Koprulu Sector."
+    }
+  },
+  {
+    "id": "brood-war",
+    "name": {
+      "en": "The Brood War",
+      "vi": "Chiến Tranh Bầy Đàn (The Brood War)"
+    },
+    "timeRange": "2500–2501",
+    "color": "#9333EA",
+    "games": [
+      "StarCraft: Brood War (Ep. IV–VI)",
+      "Dark Origin",
+      "Enslavers II: Dark Vengeance"
+    ],
+    "inGameTimespan": "Late 2500 – 2501",
+    "overview": {
+      "en": "The darkest chapter of StarCraft: Earth's UED invades to enslave the Sector, Protoss refugees flee to Shakuras, and Sarah Kerrigan executes the greatest Machiavellian triumph in gaming — manipulating, allying with, and systematically betraying every faction to reign supreme as the Queen of Blades.",
+      "vi": "Chương đen tối nhất của StarCraft: hạm đội UED từ Trái Đất xâm lược hòng nô dịch toàn vùng, người Protoss tị nạn tới Shakuras, và Sarah Kerrigan thực hiện thắng lợi mưu lược tàn nhẫn bậc nhất lịch sử game — thao túng, liên minh rồi phản bội từng phe một để độc tôn ngôi vị Nữ Hoàng Lưỡi Kiếm."
+    },
+    "themes": {
+      "en": "Pure Machiavellian realpolitik and the triumph of villainy. Idealism is brutally punished: Fenix is murdered by an ally he trusted, Alexei Stukov is assassinated by his best friend's orders, Matriarch Raszagal is corrupted into a puppet, and Gerard DuGalle dies by his own hand. Meanwhile, Samir Duran whispers of a cosmic puppeteer behind everything.",
+      "vi": "Chính trị thực dụng tàn khốc và chiến thắng tuyệt đối của cái ác. Chủ nghĩa lý tưởng bị trừng phạt phũ phàng: Fenix bị sát hại bởi đồng minh anh tin tưởng, Alexei Stukov chết dưới lệnh người bạn thân nhất, Nữ Tộc Trưởng Raszagal bị tha hóa thành con rối, còn Gerard DuGalle tự sát trong tuyệt vọng. Giữa hỗn loạn, Samir Duran hé lộ bàn tay thao túng vũ trụ ẩn sau tất cả."
+    },
+    "narrativeTechniques": {
+      "en": "Inverted three-act tragedy (Protoss → Terran UED → Zerg) culminating in a villain victory. Rather than ending with heroic catharsis, Brood War ends with the antagonist standing alone atop a mountain of corpses while Jim Raynor swears a bitter oath of vengeance. The secret mission Dark Origin plants the Hybrid mystery that drives StarCraft II.",
+      "vi": "Bi kịch ba hồi đảo ngược (Protoss → Terran UED → Zerg) kết thúc bằng chiến thắng của phản diện. Thay vì giải tỏa anh hùng, Brood War khép lại với kẻ phản diện đứng một mình trên núi xác trong khi Jim Raynor thề báo thù cay đắng. Màn bí mật Dark Origin gieo bí ẩn Hybrid dẫn lối cho toàn bộ StarCraft II."
+    },
+    "antagonistStructure": {
+      "en": "Sarah Kerrigan evolves from pawn into apex mastermind — outplaying the UED, Dominion, Raiders, and Protoss simultaneously. Behind her lurks Samir Duran (secretly Amon's shapeshifting servant Emil Narud), sabotaging the UED from within and secretly breeding Protoss–Zerg Hybrids.",
+      "vi": "Sarah Kerrigan tiến hóa từ quân cờ thành bộ não tối thượng — đánh bại UED, Dominion, Raiders và Protoss cùng lúc. Đứng sau bóng tối là Samir Duran (thực chất là tay sai biến hình Emil Narud của Amon), phá hoại UED từ nội bộ và bí mật lai tạo Hybrid Protoss–Zerg."
+    },
+    "transition": {
+      "en": "After crushing all three opposing fleets over Char, Kerrigan unexpectedly withdraws the Swarm into four years of eerie silence — leaving shattered factions to rebuild, conspire, and uncover ancient Xel'Naga secrets.",
+      "vi": "Sau khi nghiền nát cả ba hạm đội đối địch trên quỹ đạo Char, Kerrigan bất ngờ rút Swarm vào bốn năm im lặng kỳ bí — để lại các phe phái tan tác tái thiết, âm mưu và khám phá bí mật Xel'Naga cổ đại."
+    }
+  },
+  {
+    "id": "interbellum",
+    "name": {
+      "en": "The Interbellum & Shadow Lore",
+      "vi": "Thời Kỳ Giữa Hai Cuộc Chiến & Lore Mở Rộng"
+    },
+    "timeRange": "2501–2504",
+    "color": "#0EA5E9",
+    "games": [
+      "Ghost: Nova",
+      "Spectres",
+      "The Dark Templar Saga",
+      "Frontline Comics"
+    ],
+    "inGameTimespan": "2501–2504",
+    "overview": {
+      "en": "Four years of tense cold war bridged by canonical novels and comics. While Raynor drowns in guilt and Zeratul vanishes in self-exile, Nova Terra rises through the brutal Ghost Academy, Gabriel Tosh creates the Spectre program, and archaeologist Jake Ramsey carries Preserver Zamara's memories against the Dark Archon Ulrezaj.",
+      "vi": "Bốn năm chiến tranh lạnh căng thẳng được nối liền bởi các tiểu thuyết và truyện tranh chính sử. Khi Raynor chìm trong mặc cảm và Zeratul tự lưu đày, Nova Terra trỗi dậy từ Học Viện Ghost tàn khốc, Gabriel Tosh lập chương trình Spectre, còn nhà khảo cổ Jake Ramsey mang ký ức của Preserver Zamara chống lại Dark Archon Ulrezaj."
+    },
+    "themes": {
+      "en": "Memory, identity, and the hidden machinery of empire. Nova Terra's mind is wiped to turn a traumatized heiress into a state assassin; Jake Ramsey literally shares his mind with millennia of Protoss history through Zamara; Valerian Mengsk begins quietly searching for Xel'Naga artifacts to step out from his tyrannical father's shadow.",
+      "vi": "Ký ức, bản sắc và guồng máy ngầm của đế chế. Tâm trí Nova Terra bị xóa sạch để biến tiểu thư chấn thương thành sát thủ nhà nước; Jake Ramsey chia sẻ tâm trí với hàng nghìn năm lịch sử Protoss qua Zamara; Valerian Mengsk âm thầm săn tìm cổ vật Xel'Naga để thoát khỏi cái bóng bạo chúa của cha mình."
+    },
+    "narrativeTechniques": {
+      "en": "Expanded-universe multimedia storytelling — espionage thrillers (Ghost: Nova, Spectres), archaeological sci-fi trilogy (Christie Golden's Dark Templar Saga: Firstborn, Shadow Hunters, Twilight), and anthology comics (Frontline). These works flesh out the civilian, scientific, and mystical layers of the Koprulu Sector rarely seen in RTS battles.",
+      "vi": "Kể chuyện đa phương tiện trong vũ trụ mở rộng — trinh thám gián điệp (Ghost: Nova, Spectres), bộ ba khoa học viễn tưởng khảo cổ (The Dark Templar Saga của Christie Golden: Firstborn, Shadow Hunters, Twilight) và tuyển tập truyện tranh (Frontline). Những tác phẩm này khắc họa chiều sâu dân sự, khoa học và huyền bí của Koprulu Sector vốn ít thấy trên chiến trường RTS."
+    },
+    "antagonistStructure": {
+      "en": "Shadow threats replacing open war: Dark Archon Ulrezaj (a seven-soul Nerazim extremist hunting Khalai survivors), Dominion covert black-ops (Project Shadowblade / Ghost Program), and early Moebius/Hybrid experiments orchestrating the coming apocalypse.",
+      "vi": "Các mối đe dọa ngầm thay thế chiến tranh công khai: Dark Archon Ulrezaj (kẻ cực đoan Nerazim hợp thể từ bảy linh hồn săn lùng người Khalai), các dự án mật của Dominion (Project Shadowblade / Chương trình Ghost) và những thí nghiệm Moebius/Hybrid đầu tiên chuẩn bị cho ngày tận thế."
+    },
+    "transition": {
+      "en": "With Zamara's revelations pointing toward Xel'Naga relics, Valerian Mengsk funds the Moebius Foundation to assemble the Keystone — right as the Zerg Swarm suddenly erupts from Char in 2504.",
+      "vi": "Khi những tiết lộ của Zamara hướng tới thánh vật Xel'Naga, Valerian Mengsk tài trợ Tổ Chức Moebius thu thập Keystone — đúng lúc Bầy Đàn Zerg bất ngờ tràn ra từ Char năm 2504."
+    }
+  },
+  {
+    "id": "second-great-war",
+    "name": {
+      "en": "The Second Great War",
+      "vi": "Đại Chiến Thứ Hai (The Second Great War)"
+    },
+    "timeRange": "2504–2505",
+    "color": "#EA580C",
+    "games": [
+      "SC2: Wings of Liberty",
+      "Flashpoint",
+      "SC2: Heart of the Swarm"
+    ],
+    "inGameTimespan": "2504–2505",
+    "overview": {
+      "en": "A sweeping tale of revolution, redemption, and vengeance. Jim Raynor assembles the Xel'Naga Keystone to restore Sarah Kerrigan's humanity on Char — only for Arcturus Mengsk's relentless hunt to drive Kerrigan to Zerus, where she becomes the Primal Queen of Blades and finally ends Mengsk's tyrannical reign on Korhal.",
+      "vi": "Bản anh hùng ca về cách mạng, cứu chuộc và báo thù. Jim Raynor lắp ghép Keystone Xel'Naga để trả lại nhân tính cho Sarah Kerrigan trên Char — nhưng cuộc truy sát điên cuồng của Arcturus Mengsk đẩy Kerrigan tới Zerus, nơi cô hóa thành Nữ Hoàng Lưỡi Kiếm Nguyên Thủy và chấm dứt triều đại bạo chúa của Mengsk trên Korhal."
+    },
+    "themes": {
+      "en": "Free will versus destiny, and the moral cost of vengeance. Raynor must choose between his Brood War vow to kill Kerrigan and Zeratul's prophecy that only she can save the galaxy. In Heart of the Swarm, Kerrigan chooses to reclaim Zerg power on her own terms — proving power itself is not evil when divorced from Amon's corruption, yet grappling with how much humanity she must sacrifice to kill Mengsk.",
+      "vi": "Ý chí tự do đối lập định mệnh, và cái giá đạo đức của báo thù. Raynor phải chọn giữa lời thề giết Kerrigan từ Brood War và lời tiên tri của Zeratul rằng chỉ cô mới cứu được thiên hà. Trong Heart of the Swarm, Kerrigan chủ động giành lại sức mạnh Zerg theo ý chí tự do — chứng minh sức mạnh không hẳn xấu xa khi thoát khỏi xiềng xích Amon, nhưng vẫn giằng xé trước phần nhân tính phải đánh đổi để hạ bệ Mengsk."
+    },
+    "narrativeTechniques": {
+      "en": "Character-driven space opera with interactive hub worlds (the Hyperion cantina/armory in Wings of Liberty; the Leviathan evolution pit in Heart of the Swarm), branching player choices (Tosh vs. Nova, Haven's fate), and Christie Golden's bridge novel Flashpoint filling the emotional aftermath between Char and the Umojan lab.",
+      "vi": "Sử thi vũ trụ xoay quanh nhân vật với không gian tương tác trung tâm (quán rượu/kho vũ khí trên Hyperion trong Wings of Liberty; hố tiến hóa trên Leviathan trong Heart of the Swarm), các lựa chọn rẽ nhánh (Tosh hay Nova, số phận Haven) và tiểu thuyết cầu nối Flashpoint của Christie Golden lấp đầy khoảng trống cảm xúc giữa Char và phòng thí nghiệm Umojan."
+    },
+    "antagonistStructure": {
+      "en": "Arcturus Mengsk reaches his zenith as the saga's defining human villain — manipulating Tychus Findlay's sealed suit, controlling UNN propaganda, and unleashing the Keystone's counter-weapon — while Emil Narud (Samir Duran) operates behind Moebius Foundation to secretly siphon Kerrigan's energy and resurrect Amon.",
+      "vi": "Arcturus Mengsk đạt đỉnh cao phản diện nhân loại của cả series — khống chế bộ giáp tử thần của Tychus Findlay, thao túng truyền thông UNN và sử dụng vũ khí khắc chế từ Keystone — trong khi Emil Narud (Samir Duran) giật dây sau Tổ Chức Moebius để âm thầm hút năng lượng Kerrigan nhằm hồi sinh Amon."
+    },
+    "transition": {
+      "en": "With Arcturus Mengsk dead and his reform-minded son Valerian crowned Emperor, Kerrigan bids farewell to Raynor and leads the Swarm into the void-touched depths of space — because Amon has already awakened.",
+      "vi": "Khi Arcturus Mengsk bỏ mạng và người con trai cấp tiến Valerian lên ngôi Hoàng Đế, Kerrigan từ biệt Raynor dẫn Swarm tiến vào vùng không gian sâu thẳm — bởi Amon đã thực sự thức tỉnh."
+    }
+  },
+  {
+    "id": "end-war",
+    "name": {
+      "en": "The End War",
+      "vi": "Cuộc Chiến Tận Thế (The End War)"
+    },
+    "timeRange": "2506–2508",
+    "color": "#EAB308",
+    "games": [
+      "Whispers of Oblivion",
+      "SC2: Legacy of the Void",
+      "Into the Void (Epilogue)"
+    ],
+    "inGameTimespan": "2506–2508",
+    "overview": {
+      "en": "Amon corrupts the Khala and seizes the Golden Armada on Aiur. Hierarch Artanis rallies every fractured Protoss faction aboard the ancient arkship Spear of Adun, severs the Khala to free his people, and joins Raynor and Kerrigan inside the Void itself to destroy Amon and end the Infinite Cycle forever.",
+      "vi": "Amon tha hóa mạng Khala và chiếm đoạt Hạm Đội Hoàng Kim ngay trên Aiur. Đại Thủ Lĩnh Artanis quy tụ mọi phe phái Protoss chia rẽ trên siêu tàu cổ Spear of Adun, cắt đứt Khala để giải phóng dân tộc, rồi cùng Raynor và Kerrigan tiến thẳng vào Hư Không tiêu diệt Amon và chấm dứt Chu Kỳ Vô Tận mãi mãi."
+    },
+    "themes": {
+      "en": "Breaking inherited chains and finding unity in diversity. To defeat Amon, the Protoss must relinquish the Khala — the very bond that defined their civilization for millennia — and accept former outcasts (Nerazim), enslaved machines (Purifiers), and ruthless rivals (Tal'darim) as equals. Kerrigan's final ascension transforms a life defined by victimization and wrath into cosmic creation.",
+      "vi": "Phá bỏ xiềng xích truyền thống và tìm thấy sức mạnh trong đa dạng. Để đánh bại Amon, người Protoss phải từ bỏ Khala — sợi dây định hình nền văn minh hàng nghìn năm — và thừa nhận kẻ bị lưu đày (Nerazim), cỗ máy nô lệ (Purifiers) cùng đối thủ tàn nhẫn (Tal'darim) là bình đẳng. Sự thăng hoa cuối cùng của Kerrigan biến cuộc đời đầy đau thương và phẫn nộ thành hành động kiến tạo vũ trụ."
+    },
+    "narrativeTechniques": {
+      "en": "Mythic ensemble finale structured around the Spear of Adun war council, pairing Zeratul's tragic prologue (Whispers of Oblivion) with Artanis's odyssey across Korhal, Shakuras, Ulnar, Cybros, and Slayn, before culminating in a three-faction playable epilogue (Into the Void) uniting Terran, Protoss, and Zerg gameplay into one final campaign.",
+      "vi": "Chương kết sử thi đa nhân vật xoay quanh hội đồng chiến tranh trên Spear of Adun, mở màn bằng bi kịch tiền truyện của Zeratul (Whispers of Oblivion), nối tiếp bằng hành trình của Artanis qua Korhal, Shakuras, Ulnar, Cybros và Slayn, trước khi bùng nổ ở chương kết ba phe có thể điều khiển (Into the Void) hợp nhất lối chơi Terran, Protoss và Zerg."
+    },
+    "antagonistStructure": {
+      "en": "Amon as a literal cosmic nihilist seeking to unmake all creation and end the flawed Infinite Cycle by force, commanding Hybrids, mind-controlled Moebius Corps, corrupted Golden Armada ships, and Tal'darim zealots under Highlord Ma'lash.",
+      "vi": "Amon hiện thân như kẻ hư vô vũ trụ muốn xóa sổ mọi tạo vật và dùng vũ lực kết liễu Chu Kỳ Vô Tận lỗi lầm, chỉ huy đội quân Hybrid, Moebius Corps bị tẩy não, Hạm Đội Hoàng Kim bị tha hóa và phe Tal'darim cuồng tín dưới trướng Ma'lash."
+    },
+    "transition": {
+      "en": "Amon is obliterated, Kerrigan vanishes after reuniting with Jim Raynor in 2508, and the Koprulu Sector enters its first true era of peace — yet peace proves far harder to keep than war.",
+      "vi": "Amon bị xóa sổ vĩnh viễn, Kerrigan biến mất sau khi hội ngộ Jim Raynor năm 2508, và Koprulu Sector bước vào kỷ nguyên hòa bình đích thực đầu tiên — nhưng giữ gìn hòa bình lại gian nan không kém chiến tranh."
+    }
+  },
+  {
+    "id": "post-end-war",
+    "name": {
+      "en": "Post-End War & Fragile Peace",
+      "vi": "Hậu Tận Thế & Hòa Bình Mong Manh"
+    },
+    "timeRange": "2508–2512+",
+    "color": "#10B981",
+    "games": [
+      "Nova Covert Ops",
+      "StarCraft: Evolution",
+      "Shadow Wars",
+      "Nature of the Beast"
+    ],
+    "inGameTimespan": "2509–2512+",
+    "overview": {
+      "en": "Without a cosmic god to unite against, old hatreds and hidden agendas resurface. Nova Terra unmasks the Defenders of Man conspiracy threatening Emperor Valerian; Overqueen Zagara's historic peace summit on Gystt is sabotaged by Abathur; and rogue Broodmother Niadra plus Arcturus Mengsk's buried secrets threaten to ignite a new galactic war.",
+      "vi": "Không còn ác thần vũ trụ để cùng chống lại, những hận thù cũ và âm mưu ngầm trỗi dậy. Nova Terra vạch trần âm mưu Defenders of Man đe dọa Hoàng Đế Valerian; hội nghị hòa bình lịch sử của Nữ Hoàng Zagara trên Gystt bị Abathur phá hoại; còn Broodmother hoang dã Niadra cùng bí mật chôn giấu của Arcturus Mengsk đe dọa châm ngòi cuộc chiến mới."
+    },
+    "themes": {
+      "en": "The fragility of post-war peace and the ghosts of old regimes. Can a species bred for conquest (Zerg) choose coexistence? Can an empire built on terror (Dominion) survive reform without nostalgic extremists pulling it back? Nova Covert Ops, Evolution, Shadow Wars, and Nature of the Beast shift StarCraft from cosmic myth back to grounded political espionage and survival.",
+      "vi": "Sự mong manh của hòa bình hậu chiến và bóng ma từ các chế độ cũ. Liệu một chủng tộc sinh ra để chinh phạt (Zerg) có thể chọn chung sống? Liệu một đế chế xây bằng khủng bố (Dominion) có thể cải cách mà không bị phe cực đoan kéo ngược lại? Nova Covert Ops, Evolution, Shadow Wars và Nature of the Beast đưa StarCraft từ thần thoại vũ trụ trở về gián điệp chính trị và sinh tồn sắc lạnh."
+    },
+    "narrativeTechniques": {
+      "en": "Episodic covert-ops thriller (Nova Covert Ops's 3-pack DLC with memory-loss mystery), political sci-fi mystery novel (Timothy Zahn's StarCraft: Evolution), and serialized War Chest graphic comics (Shadow Wars, Nature of the Beast) expanding street-level perspectives across mercenaries, journalists, and rogue broods.",
+      "vi": "Trinh thám đặc vụ nhiều kỳ (3 gói DLC Nova Covert Ops với bí ẩn mất trí nhớ), tiểu thuyết chính trị khoa học viễn tưởng (StarCraft: Evolution của Timothy Zahn) và loạt truyện tranh War Chest (Shadow Wars, Nature of the Beast) mở rộng góc nhìn tầng lớp dưới qua lính đánh thuê, nhà báo và các bầy Zerg ly khai."
+    },
+    "antagonistStructure": {
+      "en": "Decentralized ideological holdouts rather than a single dark lord: General Carolina Davis (Terran revanchism), Abathur (Zerg evolutionary fundamentalism), Broodmother Niadra (unrevoked genocide protocol against Protoss), and Alarak's volatile Tal'darim balancing on a knife-edge.",
+      "vi": "Những thế lực cố chấp phi tập trung thay vì một chúa tể bóng tối duy nhất: Tướng Carolina Davis (chủ nghĩa phục thù Terran), Abathur (chủ nghĩa tiến hóa cực đoan Zerg), Broodmother Niadra (mệnh lệnh diệt chủng Protoss chưa từng bị hủy) và phe Tal'darim thất thường của Alarak."
+    },
+    "transition": {
+      "en": "Ongoing canon frontier: Valerian, Artanis, and Zagara cling to a delicate three-way detente while Nova operates from the shadows, Abathur remains at large, and Niadra's rogue brood lurks at the edges of the sector.",
+      "vi": "Ranh giới chính sử đang mở: Valerian, Artanis và Zagara níu giữ nền hòa hoãn ba bên mong manh trong khi Nova hành động từ bóng tối, Abathur vẫn lẩn trốn và bầy Zerg của Niadra rình rập ngoài rìa thiên hà."
+    }
+  }
+]

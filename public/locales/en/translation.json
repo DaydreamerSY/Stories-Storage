@@ -3,7 +3,8 @@
     "title": "Story Wiki",
     "subtitle": "Interactive Story Analysis",
     "search": "Search characters, events, locations...",
-    "loading": "Loading story data..."
+    "loading": "Loading story data...",
+    "selectStory": "Select story"
   },
   "nav": {
     "graph": "Relationship Map",

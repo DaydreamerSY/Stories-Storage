@@ -1,0 +1,275 @@
+[
+  {
+    "id": "aiur",
+    "name": {
+      "en": "Aiur",
+      "vi": "Aiur"
+    },
+    "era": "ancient-origins",
+    "region": {
+      "en": "Core Protoss Space, Koprulu Sector",
+      "vi": "Vùng Lõi Protoss, Koprulu Sector"
+    },
+    "description": {
+      "en": "Lush jungle homeworld of the Protoss and cradle of their civilization. Uplifted by the Xel'Naga, ravaged by the Aeon of Strife, and unified under the Khala. Invaded by the Zerg Overmind in 2500 during the Great War; Tassadar sacrificed himself here to destroy the Overmind, forcing survivors to evacuate to Shakuras. Reclaimed in 2506 during Legacy of the Void when Artanis and the Daelaam severed the Khala to purge Amon's corruption.",
+      "vi": "Hành tinh rừng rậm trù phú — quê hương và cái nôi nền văn minh Protoss. Được Xel'Naga khai sáng, tàn phá bởi Kỷ Nguyên Hỗn Loạn và thống nhất dưới Khala. Bị Zerg Overmind xâm lược năm 2500 trong Đại Chiến; Tassadar hy sinh tại đây diệt Overmind, buộc người sống sót sơ tán tới Shakuras. Được giành lại năm 2506 trong Legacy of the Void khi Artanis và Daelaam cắt đứt Khala để thanh tẩy Amon."
+    },
+    "events": [
+      "aeon-of-strife",
+      "sc1-ep3-fall",
+      "sc2-lotv"
+    ],
+    "significance": {
+      "en": "The spiritual heart of the Protoss. Both their greatest fall and their rebirth occur on Aiur's soil, culminating in the liberation from the Khala and the rebuilding of a unified Daelaam homeland.",
+      "vi": "Trái tim tâm linh của người Protoss. Cả sự sụp đổ bi thảm nhất lẫn sự tái sinh của họ đều diễn ra trên mảnh đất Aiur, đỉnh điểm là việc giải thoát khỏi Khala và tái thiết quê hương Daelaam thống nhất."
+    }
+  },
+  {
+    "id": "zerus",
+    "name": {
+      "en": "Zerus",
+      "vi": "Zerus"
+    },
+    "era": "ancient-origins",
+    "region": {
+      "en": "Galactic Core (Far outside Koprulu Sector)",
+      "vi": "Lõi Thiên Hà (Xa ngoài Koprulu Sector)"
+    },
+    "description": {
+      "en": "Ash-choked volcanic primordial world where the Xel'Naga seeded Purity of Essence, creating the Zerg. When Amon enslaved most Zerg into the Overmind's hive mind, independent Primal Zerg survived in the jungles by hunting and absorbing essence. In 2505 (Heart of the Swarm), Sarah Kerrigan traveled here, entered the first Spawning Pool with guidance from the Ancient One Zurvan, and emerged as the Primal Queen of Blades — recruiting Dehaka's pack.",
+      "vi": "Hành tinh núi lửa nguyên thủy phủ đầy tro bụi nơi Xel'Naga gieo mầm Thuần Khiết Bản Chất, khai sinh loài Zerg. Khi Amon nô dịch đa số Zerg vào tâm trí bầy đàn Overmind, các Primal Zerg độc lập vẫn sinh tồn trong rừng rậm bằng cách săn mồi và hấp thụ tinh chất. Năm 2505 (Heart of the Swarm), Sarah Kerrigan tới đây, bước vào Hố Sinh Sản Đầu Tiên dưới dẫn dắt của Cổ Thú Zurvan và tái sinh thành Nữ Hoàng Lưỡi Kiếm Nguyên Thủy — thu phục bầy của Dehaka."
+    },
+    "events": [
+      "xelnaga-infinite-cycle",
+      "sc2-hots"
+    ],
+    "significance": {
+      "en": "Birthplace of the Zerg and symbolic forge of free will: where Kerrigan reclaimed Zerg power divorced from Amon's hive-mind corruption.",
+      "vi": "Nơi khai sinh loài Zerg và lò rèn biểu tượng của ý chí tự do: nơi Kerrigan giành lại sức mạnh Zerg hoàn toàn tách khỏi sự tha hóa của Amon."
+    }
+  },
+  {
+    "id": "tarsonis",
+    "name": {
+      "en": "Tarsonis",
+      "vi": "Tarsonis"
+    },
+    "era": "great-war",
+    "region": {
+      "en": "Core Terran Space, Koprulu Sector",
+      "vi": "Vùng Lõi Terran, Koprulu Sector"
+    },
+    "description": {
+      "en": "Landing site of the supercarrier Nagglfar in 2259 and capital of the Terran Confederacy for over two centuries. Home to the Old Families and Ghost Academy (birthplace of Nova Terra). In 2500, Arcturus Mengsk planted Confederate Psi Emitters on Tarsonis to lure the Zerg Swarm, slaughtering billions and abandoning Sarah Kerrigan on New Gettysburg to be captured by the Overmind.",
+      "vi": "Nơi hạ cánh của siêu tàu Nagglfar năm 2259 và thủ đô Liên Bang Terran suốt hơn hai thế kỷ. Quê hương các Đại Gia Tộc và Học Viện Ghost (nơi sinh Nova Terra). Năm 2500, Arcturus Mengsk đặt Psi Emitter lên Tarsonis dụ Bầy Đàn Zerg, thảm sát hàng tỷ người và bỏ rơi Sarah Kerrigan tại New Gettysburg để Overmind bắt giữ."
+    },
+    "events": [
+      "terran-exodus",
+      "sc1-ep1-rebel-yell",
+      "ghost-nova-spectres"
+    ],
+    "significance": {
+      "en": "The original sin of the Terran Dominion. Mengsk's atrocity on Tarsonis birthed the Queen of Blades, created Raynor's Raiders, and eventually exposed his tyranny to the galaxy in Wings of Liberty.",
+      "vi": "Tội lỗi nguyên thủy của Đế Chế Terran. Tội ác của Mengsk tại Tarsonis khai sinh Nữ Hoàng Lưỡi Kiếm, lập nên Raynor's Raiders và cuối cùng phơi bày chế độ bạo chúa của hắn trước toàn thiên hà trong Wings of Liberty."
+    }
+  },
+  {
+    "id": "mar-sara",
+    "name": {
+      "en": "Mar Sara",
+      "vi": "Mar Sara"
+    },
+    "era": "great-war",
+    "region": {
+      "en": "Sara System, Koprulu Sector",
+      "vi": "Hệ Sao Sara, Koprulu Sector"
+    },
+    "description": {
+      "en": "Dusty frontier colony where Jim Raynor served as colonial marshal after his outlaw years with Tychus Findlay. Site of humanity's early clash with the Zerg in December 2499 before Protoss fleets glassed the surface. Re-colonized by the Dominion for mining, it became the launchpad of Raynor's rebellion in 2504 (Wings of Liberty) — and home to Joeyray's Bar, where Raynor vanished with Kerrigan in 2508.",
+      "vi": "Hành tinh thuộc địa biên giới đầy cát bụi nơi Jim Raynor làm cảnh sát trưởng sau những năm tháng ngoài vòng pháp luật cùng Tychus Findlay. Nơi nhân loại sớm đụng độ Zerg tháng 12/2499 trước khi hạm đội Protoss thiêu rụi bề mặt. Được Dominion tái khai thác, hành tinh này thành điểm khởi phát cuộc nổi dậy của Raynor năm 2504 (Wings of Liberty) — và có quán rượu Joeyray's Bar, nơi Raynor biến mất cùng Kerrigan năm 2508."
+    },
+    "events": [
+      "guild-wars-korhal-outlaws",
+      "sc1-ep1-rebel-yell",
+      "sc2-wol",
+      "sc2-into-the-void"
+    ],
+    "significance": {
+      "en": "The narrative bookend of Jim Raynor's journey — where his war against corruption began in 2499 and where his story finally came to rest in 2508.",
+      "vi": "Điểm đầu và điểm cuối trong hành trình của Jim Raynor — nơi cuộc chiến chống áp bức của anh bắt đầu năm 2499 và nơi câu chuyện của anh khép lại năm 2508."
+    }
+  },
+  {
+    "id": "korhal-iv",
+    "name": {
+      "en": "Korhal IV (Augustgrad)",
+      "vi": "Korhal IV (Augustgrad)"
+    },
+    "era": "great-war",
+    "region": {
+      "en": "Core Terran Space, Koprulu Sector",
+      "vi": "Vùng Lõi Terran, Koprulu Sector"
+    },
+    "description": {
+      "en": "Once a prosperous Confederate world reduced to a radioactive desert by 1,000 nuclear missiles in 2491 after Senator Angus Mengsk's rebellion. Rebuilt by Arcturus Mengsk as the glittering fortress capital of the Terran Dominion (Augustgrad). Captured briefly by the UED in Brood War, stormed by Kerrigan's Swarm in 2505 to execute Arcturus Mengsk, defended against Moebius Corps in 2506, and later targeted by the Defenders of Man.",
+      "vi": "Từng là hành tinh thịnh vượng của Liên Bang nhưng bị biến thành sa mạc phóng xạ bởi 1.000 tên lửa hạt nhân năm 2491 sau cuộc nổi dậy của Nghị Sĩ Angus Mengsk. Được Arcturus Mengsk tái thiết thành pháo đài thủ đô hoa lệ của Đế Chế Terran (Augustgrad). Từng bị UED chiếm trong Brood War, bị Swarm của Kerrigan công phá năm 2505 xử tử Arcturus Mengsk, được bảo vệ trước Moebius Corps năm 2506 và sau đó bị Defenders of Man đe dọa."
+    },
+    "events": [
+      "guild-wars-korhal-outlaws",
+      "bw-ep5-iron-fist",
+      "sc2-hots",
+      "sc2-lotv",
+      "nova-covert-ops"
+    ],
+    "significance": {
+      "en": "The throne of Terran power — a monument both to Confederate brutality and to the Mengsk dynasty's rise, fall, and fragile redemption under Valerian.",
+      "vi": "Ngai vàng quyền lực của nhân loại — vừa là chứng tích cho sự tàn bạo của Liên Bang vừa khắc ghi sự trỗi dậy, sụp đổ và nỗ lực chuộc lỗi mong manh của triều đại Mengsk dưới thời Valerian."
+    }
+  },
+  {
+    "id": "char",
+    "name": {
+      "en": "Char",
+      "vi": "Char"
+    },
+    "era": "great-war",
+    "region": {
+      "en": "Volcanic Frontier, Koprulu Sector",
+      "vi": "Vùng Biên Giới Núi Lửa, Koprulu Sector"
+    },
+    "description": {
+      "en": "Scorched volcanic hellscape that served as the primary hive-world of the Zerg Swarm. Site of Sarah Kerrigan's chrysalis transformation into the Queen of Blades (2500), the second Overmind's enslavement by the UED and Kerrigan's three-fleet triumph (2501), Raynor and Valerian's invasion using the Keystone to de-infest Kerrigan (2504), and later Zagara's seat of power as Overqueen.",
+      "vi": "Hành tinh núi lửa địa ngục đóng vai trò tổ chính của Bầy Đàn Zerg. Nơi kén của Sarah Kerrigan nở ra Nữ Hoàng Lưỡi Kiếm (2500), nơi Overmind thứ hai bị UED khống chế và Kerrigan đánh bại cả ba hạm đội (2501), nơi Raynor cùng Valerian dùng Keystone giải nhiễm Kerrigan (2504), và về sau là đại bản doanh của Nữ Hoàng Zagara."
+    },
+    "events": [
+      "sc1-ep2-overmind",
+      "bw-ep6-queen-of-blades",
+      "sc2-wol",
+      "sc2-hots"
+    ],
+    "significance": {
+      "en": "The crucible of Sarah Kerrigan's destiny — she was reborn as a monster here, crowned as queen here, redeemed as a human here, and passed the Swarm's crown to Zagara here.",
+      "vi": "Lò luyện định mệnh của Sarah Kerrigan — cô tái sinh thành quái vật tại đây, đăng quang nữ hoàng tại đây, được cứu chuộc thành người tại đây và truyền ngôi Swarm cho Zagara cũng từ đây."
+    }
+  },
+  {
+    "id": "shakuras",
+    "name": {
+      "en": "Shakuras",
+      "vi": "Shakuras"
+    },
+    "era": "brood-war",
+    "region": {
+      "en": "Twilight Realm, Koprulu Sector",
+      "vi": "Vùng Chạng Vạng, Koprulu Sector"
+    },
+    "description": {
+      "en": "Perpetually twilight world colonized by the exiled Nerazim (Dark Templar) centuries before the Great War. Became the refuge for Aiur's Khalai survivors in Brood War after Artanis and Zeratul activated its ancient Xel'Naga Temple to purge invading Zerg. Plagued by Ulrezaj's extremism in the Interbellum, Shakuras was ultimately detonated by Matriarch Vorazun and Artanis in 2506 to deny Amon's Zerg broods a foothold.",
+      "vi": "Hành tinh chìm trong hoàng hôn vĩnh cửu do người Nerazim (Dark Templar) lưu đày khai phá hàng thế kỷ trước Đại Chiến. Trở thành nơi nương náu cho người Khalai sống sót từ Aiur trong Brood War sau khi Artanis và Zeratul kích hoạt Đền Xel'Naga thanh tẩy Zerg. Bị Ulrezaj khuấy đảo thời Interbellum, Shakuras cuối cùng bị Tộc Trưởng Vorazun và Artanis kích nổ năm 2506 để chặn đứng bầy Zerg của Amon."
+    },
+    "events": [
+      "bw-ep4-stand",
+      "enslavers-dark-vengeance",
+      "dark-templar-saga",
+      "sc2-lotv"
+    ],
+    "significance": {
+      "en": "Symbol of Nerazim resilience and the painful reconciliation between Dark Templar and Khalai — sacrificed to ensure the Daelaam could reclaim Aiur.",
+      "vi": "Biểu tượng cho sức bền của người Nerazim và cuộc hòa giải đầy trắc trở giữa Dark Templar với Khalai — bị hy sinh để Daelaam có thể giành lại Aiur."
+    }
+  },
+  {
+    "id": "ulnar",
+    "name": {
+      "en": "Ulnar (Temple of the Xel'Naga)",
+      "vi": "Ulnar (Đền Thờ Xel'Naga)"
+    },
+    "era": "end-war",
+    "region": {
+      "en": "Border of the Void (Dimensional Rift)",
+      "vi": "Biên Giới Hư Không (Khe Nứt Không Gian)"
+    },
+    "description": {
+      "en": "Colossal temple-world floating at the threshold of the Void where the Xel'Naga slumbered between Infinite Cycles. Amon slaughtered his kin here millennia ago. In 2506, Artanis and Sarah Kerrigan forged a historic alliance inside Ulnar's halls, uncovering the truth of the Infinite Cycle and the doorway into the Void.",
+      "vi": "Hành tinh đền thờ khổng lồ trôi nổi ngay ranh giới Hư Không nơi các Xel'Naga ngủ đông giữa các Chu Kỳ Vô Tận. Amon đã tàn sát đồng loại của hắn tại đây hàng thiên niên kỷ trước. Năm 2506, Artanis và Sarah Kerrigan kết liên minh lịch sử trong đại sảnh Ulnar, khám phá sự thật về Chu Kỳ Vô Tận và cánh cổng tiến vào Hư Không."
+    },
+    "events": [
+      "xelnaga-infinite-cycle",
+      "sc2-lotv",
+      "sc2-into-the-void"
+    ],
+    "significance": {
+      "en": "The cosmological nexus of StarCraft — where the myth of the Xel'Naga is demystified and the path to defeating Amon permanently is revealed.",
+      "vi": "Giao điểm vũ trụ học của StarCraft — nơi huyền thoại Xel'Naga được giải mã và con đường tiêu diệt vĩnh viễn Amon lộ diện."
+    }
+  },
+  {
+    "id": "slayn",
+    "name": {
+      "en": "Slayn",
+      "vi": "Slayn"
+    },
+    "era": "end-war",
+    "region": {
+      "en": "Tal'darim Space",
+      "vi": "Không Gian Tal'darim"
+    },
+    "description": {
+      "en": "Harsh, terrazine-rich stronghold world of the Tal'darim Protoss. Home to the Pit of Sacrifice where Rak'Shir — ritual combat for leadership in the Chain of Ascension — is fought. In 2506, Artanis aided Alarak in defeating Highlord Ma'lash here, turning the entire Tal'darim Death Fleet against Amon.",
+      "vi": "Hành tinh pháo đài khắc nghiệt giàu khí terrazine của phe Protoss Tal'darim. Nơi có Hố Hiến Tế diễn ra nghi thức quyết đấu Rak'Shir để tranh quyền trong Chuỗi Thăng Tiến. Năm 2506, Artanis hỗ trợ Alarak đánh bại Cao Lãnh Chúa Ma'lash tại đây, xoay chuyển toàn bộ Hạm Đội Tử Thần Tal'darim quay mũi giáo chống lại Amon."
+    },
+    "events": [
+      "sc2-lotv"
+    ],
+    "significance": {
+      "en": "Crucible of Tal'darim liberation — turning Amon's fiercest Protoss fanatics into decisive allies during the End War.",
+      "vi": "Lò lửa giải phóng Tal'darim — biến những tín đồ Protoss cuồng nhiệt nhất của Amon thành đồng minh quyết định trong Cuộc Chiến Tận Thế."
+    }
+  },
+  {
+    "id": "cybros",
+    "name": {
+      "en": "Cybros",
+      "vi": "Cybros"
+    },
+    "era": "end-war",
+    "region": {
+      "en": "Endion Orbit, Koprulu Sector",
+      "vi": "Quỹ Đạo Endion, Koprulu Sector"
+    },
+    "description": {
+      "en": "Massive orbital station built by the ancient Protoss Conclave to lock away the Purifiers — robotic warriors housing preserved Templar personalities — after they rebelled against being treated as tools rather than equals. Awakened by Artanis, Karax, and Talandar (Fenix's digitized mind) in 2506 to fight Amon.",
+      "vi": "Trạm quỹ đạo khổng lồ do Hội Đồng Conclave Protoss cổ đại xây để giam giữ các Purifiers — chiến binh cơ khí lưu giữ nhân cách Templar — sau khi họ nổi dậy phản đối bị đối xử như công cụ. Được Artanis, Karax và Talandar (ý thức số hóa của Fenix) đánh thức năm 2506 để chiến đấu chống Amon."
+    },
+    "events": [
+      "sc2-lotv"
+    ],
+    "significance": {
+      "en": "Monuments to the Protoss's buried sins — liberating Cybros proved the Daelaam would no longer repeat the Conclave's oppression.",
+      "vi": "Chứng tích về tội lỗi bị chôn giấu của Protoss — giải phóng Cybros chứng minh Daelaam sẽ không lặp lại sự áp bức của Conclave."
+    }
+  },
+  {
+    "id": "gystt-adena",
+    "name": {
+      "en": "Gystt & Adena (Post-War Frontier)",
+      "vi": "Gystt & Adena (Biên Giới Hậu Chiến)"
+    },
+    "era": "post-end-war",
+    "region": {
+      "en": "Disputed Koprulu Borderworlds",
+      "vi": "Các Hành Tinh Biên Giới Tranh Chấp, Koprulu"
+    },
+    "description": {
+      "en": "Two worlds defining the fragile post-End War frontier. Gystt — an incinerated wasteland miraculously terraformed into lush life by Zagara's Swarm — hosted the 2511 three-faction peace summit sabotaged by Abathur in StarCraft: Evolution. Adena — a fringe mining world rich in Jorium — became the battleground in Shadow Wars where rogue Broodmother Niadra clashed with Terran mercenaries and Protoss under Admiral Urun.",
+      "vi": "Hai hành tinh định hình vùng biên giới mong manh hậu Cuộc Chiến Tận Thế. Gystt — vùng đất bị thiêu rụi được Swarm của Zagara hồi sinh thần kỳ thành hệ sinh thái trù phú — là nơi diễn ra hội nghị hòa bình ba phe năm 2511 bị Abathur phá hoại trong StarCraft: Evolution. Adena — hành tinh khai mỏ giàu Jorium — thành chiến trường trong Shadow Wars nơi Broodmother hoang dã Niadra đụng độ lính đánh thuê Terran và Protoss của Đô Đốc Urun."
+    },
+    "events": [
+      "post-war-evolution-shadow-wars"
+    ],
+    "significance": {
+      "en": "Proof that even after Amon's defeat, lasting peace across Terrans, Protoss, and Zerg remains an ongoing struggle against greed and evolutionary dogma.",
+      "vi": "Bằng chứng cho thấy ngay cả khi Amon đã bị tiêu diệt, hòa bình bền vững giữa Terran, Protoss và Zerg vẫn là cuộc đấu tranh không ngừng trước lòng tham và chủ nghĩa tiến hóa cực đoan."
+    }
+  }
+]

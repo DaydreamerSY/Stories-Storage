@@ -1,0 +1,340 @@
+{
+  "id": "starcraft",
+  "title": {
+    "en": "StarCraft - Complete Saga & Expanded Lore",
+    "vi": "StarCraft - Toàn Bộ Cốt Truyện & Lore Mở Rộng"
+  },
+  "description": {
+    "en": "The complete galactic chronicle spanning from the ancient Xel'Naga Infinite Cycle to 2512+, covering StarCraft, Brood War, StarCraft II trilogy, Nova Covert Ops, and canonical novels & comics.",
+    "vi": "Toàn bộ biên niên sử thiên hà từ Chu Kỳ Vô Tận cổ đại của Xel'Naga đến sau năm 2512, bao gồm StarCraft, Brood War, bộ ba StarCraft II, Nova Covert Ops cùng các tiểu thuyết và truyện tranh chính sử."
+  },
+  "coverImage": "",
+  "tags": [
+    "sci-fi",
+    "space-opera",
+    "strategy",
+    "cosmic-war",
+    "expanded-lore"
+  ],
+  "infiniteCycleChain": {
+    "en": "Every conflict in StarCraft traces back to the Infinite Cycle of the Xel'Naga: cosmic shepherds who nurture two species — one of Purity of Form (the Protoss on Aiur) and one of Purity of Essence (the Zerg on Zerus) — until both naturally merge in the Void to birth new Xel'Naga. Millennia ago, the fallen Xel'Naga Amon broke the Cycle, forcibly uplifting both races, enslaving the Zerg through the Overmind, and seeding the Protoss with the Khala as a future snare. From the Aeon of Strife to the Great War, Brood War, Second Great War, and End War, every betrayal and alliance feeds into Amon's engineered Hybrid apocalypse — until Terran, Protoss, and Zerg unite to break the Cycle forever through Sarah Kerrigan's ascension.",
+    "vi": "Mọi xung đột trong StarCraft đều bắt nguồn từ Chu Kỳ Vô Tận của Xel'Naga: những người dẫn dắt vũ trụ nuôi dưỡng hai chủng tộc — một mang Thuần Khiết Hình Hài (Protoss trên Aiur) và một mang Thuần Khiết Bản Chất (Zerg trên Zerus) — cho đến khi cả hai tự nhiên hợp nhất trong Hư Không để khai sinh thế hệ Xel'Naga mới. Hàng thiên niên kỷ trước, Xel'Naga sa ngã Amon đã phá vỡ Chu Kỳ, cưỡng ép khai sáng cả hai chủng tộc, nô dịch Zerg qua Overmind và biến Khala của Protoss thành cái bẫy tương lai. Từ Kỷ Nguyên Hỗn Loạn đến Đại Chiến, Brood War, Đại Chiến Thứ Hai và Cuộc Chiến Tận Thế, mọi phản bội lẫn liên minh đều dẫn tới thảm họa Hybrid do Amon dàn dựng — cho đến khi Terran, Protoss và Zerg hợp lực chấm dứt Chu Kỳ mãi mãi qua sự thăng hoa của Sarah Kerrigan."
+  },
+  "lore": {
+    "species": [
+      {
+        "id": "xelnaga",
+        "name": {
+          "en": "Xel'Naga",
+          "vi": "Xel'Naga"
+        },
+        "origin": {
+          "en": "The Void (extra-dimensional realm between universes)",
+          "vi": "Hư Không (chiều không gian ngoài vũ trụ)"
+        },
+        "era": "ancient-origins",
+        "description": {
+          "en": "Ancient cosmic beings born in the Void who seed life across galaxies to perpetuate the Infinite Cycle. Unable to reproduce naturally, they guide two distinct species toward Purity of Form and Purity of Essence so their willing union creates the next generation of Xel'Naga. Nearly annihilated by the renegade Amon at Ulnar, leaving Ouros as the last surviving benevolent Xel'Naga until Sarah Kerrigan's ascension.",
+          "vi": "Những thực thể vũ trụ cổ đại sinh ra từ Hư Không, gieo mầm sự sống khắp các thiên hà để duy trì Chu Kỳ Vô Tận. Không thể sinh sản tự nhiên, họ dẫn dắt hai chủng tộc đạt tới Thuần Khiết Hình Hài và Thuần Khiết Bản Chất để sự hợp nhất tự nguyện tạo ra thế hệ Xel'Naga kế tiếp. Gần như bị Xel'Naga phản nghịch Amon xóa sổ tại Ulnar, chỉ còn Ouros sống sót cho đến khi Sarah Kerrigan thăng hoa."
+        }
+      },
+      {
+        "id": "protoss",
+        "name": {
+          "en": "Protoss (Firstborn)",
+          "vi": "Protoss (Kẻ Đầu Sinh)"
+        },
+        "origin": {
+          "en": "Aiur (jungled homeworld in the Koprulu Sector)",
+          "vi": "Aiur (hành tinh rừng rậm quê hương tại Koprulu Sector)"
+        },
+        "era": "ancient-origins",
+        "description": {
+          "en": "Psionically gifted warriors and mystics representing Purity of Form. Divided for centuries into the Khalai (united by the psionic Khala via nerve cords), the exiled Nerazim (Dark Templar who severed their cords to draw upon Void energy), the fanatical Tal'darim (who worshipped Amon before Alarak's rebellion), and the Purifiers (robotic constructs housing preserved Templar minds). United under Hierarch Artanis as the Daelaam after severing the Khala to defeat Amon.",
+          "vi": "Chủng tộc chiến binh và tu sĩ có năng lực tâm linh siêu việt, đại diện cho Thuần Khiết Hình Hài. Từng chia rẽ hàng thế kỷ thành Khalai (gắn kết bởi mạng tâm linh Khala qua dây thần kinh), Nerazim bị lưu đày (Dark Templar cắt dây thần kinh để dùng năng lượng Hư Không), Tal'darim cuồng tín (từng tôn thờ Amon trước cuộc nổi dậy của Alarak), và Purifiers (cơ thể máy lưu giữ ý thức Templar cổ). Hợp nhất dưới quyền Đại Thủ Lĩnh Artanis thành Daelaam sau khi cắt đứt Khala để đánh bại Amon."
+        }
+      },
+      {
+        "id": "zerg",
+        "name": {
+          "en": "Zerg (The Swarm & Primal Zerg)",
+          "vi": "Zerg (Bầy Đàn & Zerg Nguyên Thủy)"
+        },
+        "origin": {
+          "en": "Zerus (volcanic primordial world)",
+          "vi": "Zerus (hành tinh núi lửa nguyên thủy)"
+        },
+        "era": "ancient-origins",
+        "description": {
+          "en": "Hyper-adaptive biological organisms representing Purity of Essence. Originally individual predators on Zerus absorbing genetic essence to evolve (Primal Zerg), the majority were forcibly bound into a hive-mind Swarm by Amon through the Overmind. After Tassadar killed the Overmind, Sarah Kerrigan seized the Swarm and later restored her individuality using Primal essence. Following Kerrigan's ascension, Overqueen Zagara leads the mainstream Swarm toward coexistence — opposed by evolution purists like Abathur and feral remnants like Broodmother Niadra.",
+          "vi": "Sinh vật thích nghi sinh học siêu tốc đại diện cho Thuần Khiết Bản Chất. Ban đầu là những kẻ săn mồi độc lập trên Zerus hấp thụ tinh chất gen để tiến hóa (Primal Zerg), đa số bị Amon cưỡng ép trói buộc vào tâm trí bầy đàn Swarm qua Overmind. Sau khi Tassadar diệt Overmind, Sarah Kerrigan chiếm quyền Swarm và về sau khôi phục ý chí độc lập bằng tinh chất Nguyên Thủy. Sau khi Kerrigan thăng hoa, Nữ Hoàng Zagara dẫn dắt Swarm hướng tới chung sống hòa bình — vấp phải sự chống đối của những kẻ cực đoan như Abathur và tàn dư hoang dã như Broodmother Niadra."
+        }
+      },
+      {
+        "id": "terran",
+        "name": {
+          "en": "Terrans (Humanity in Koprulu & Earth)",
+          "vi": "Terran (Nhân Loại tại Koprulu & Trái Đất)"
+        },
+        "origin": {
+          "en": "Earth → Exiled to the Koprulu Sector (2259)",
+          "vi": "Trái Đất → Bị lưu đày tới Koprulu Sector (2259)"
+        },
+        "era": "ancient-origins",
+        "description": {
+          "en": "Descendants of 40,000 political prisoners, dissidents, and cybernetic outcasts exiled from Earth aboard four supercarriers in the 23rd century. Though lacking ancient Xel'Naga engineering, Terrans possess fierce adaptability, pragmatic ingenuity, and latent psionic potential (harnessed through Ghost and Spectre programs). Never part of Amon's grand design, humanity became the decisive wildcard that shattered the Infinite Cycle.",
+          "vi": "Hậu duệ của 40.000 tù nhân chính trị, phần tử bất đồng và người đột biến bị lưu đày khỏi Trái Đất trên bốn siêu tàu sân bay vào thế kỷ 23. Dù không được Xel'Naga cổ đại kiến tạo, người Terran sở hữu khả năng thích nghi mãnh liệt, óc thực dụng và tiềm năng tâm linh tiềm ẩn (khai thác qua chương trình Ghost và Spectre). Không nằm trong kế hoạch của Amon, nhân loại trở thành quân bài biến số quyết định đập tan Chu Kỳ Vô Tận."
+        }
+      },
+      {
+        "id": "hybrid",
+        "name": {
+          "en": "Protoss–Zerg Hybrids",
+          "vi": "Hybrid (Lai Tạo Protoss–Zerg)"
+        },
+        "origin": {
+          "en": "Engineered secretly by Samir Duran / Emil Narud on Amon's orders",
+          "vi": "Được Samir Duran / Emil Narud bí mật lai tạo theo lệnh Amon"
+        },
+        "era": "brood-war",
+        "description": {
+          "en": "Monstrous artificial fusions of Protoss form and Zerg essence bred in hidden laboratories across the Koprulu Sector (first uncovered by Zeratul in Dark Origin). Serving as Amon's vanguard during the End War and as a vessel for Amon's physical host body, Hybrids represented a corrupted, forced parody of the true Xel'Naga union.",
+          "vi": "Những quái vật lai ghép nhân tạo giữa hình hài Protoss và bản chất Zerg được nuôi cấy trong các phòng thí nghiệm bí mật khắp Koprulu Sector (lần đầu bị Zeratul phát hiện trong Dark Origin). Đóng vai trò đội tiên phong của Amon trong Cuộc Chiến Tận Thế và vật chủ cho thân xác vật lý của hắn, Hybrid là bản nhái cưỡng ép méo mó của sự hợp nhất Xel'Naga đích thực."
+        }
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "keystone",
+        "name": {
+          "en": "The Keystone (Xel'Naga Artifact)",
+          "vi": "Keystone (Cổ Vật Xel'Naga)"
+        },
+        "origin": {
+          "en": "Ancient Xel'Naga relic scattered into five pieces across the Koprulu Sector",
+          "vi": "Thánh vật Xel'Naga cổ đại phân tán thành năm mảnh khắp Koprulu Sector"
+        },
+        "era": "second-great-war",
+        "description": {
+          "en": "The single most pivotal artifact in StarCraft II. Assembled by Raynor's Raiders for Valerian Mengsk in Wings of Liberty, it discharged a psionic nova on Char that de-infested Sarah Kerrigan — while secretly siphoning her immense psionic energy to resurrect Amon (per Emil Narud's hidden design). Later recovered by Artanis in Legacy of the Void to trap Amon's essence during the Battle of Aiur, enabling the Khalai to sever their nerve cords and banish him to the Void.",
+          "vi": "Cổ vật quan trọng nhất trong StarCraft II. Được Raynor's Raiders thu thập cho Valerian Mengsk trong Wings of Liberty, nó phát xung tâm linh trên Char giải nhiễm Sarah Kerrigan — đồng thời âm thầm hút năng lượng tâm linh khổng lồ của cô để hồi sinh Amon (theo mưu đồ ẩn của Emil Narud). Sau đó Artanis thu hồi nó trong Legacy of the Void để giam giữ linh hồn Amon tại trận chiến Aiur, giúp người Khalai cắt dây thần kinh và đày hắn trở về Hư Không."
+        }
+      },
+      {
+        "id": "psi-emitter",
+        "name": {
+          "en": "Psi Emitter & Psi Disrupter",
+          "vi": "Máy Phát Sóng Tâm Linh (Psi Emitter) & Máy Nhiễu Tâm Linh (Psi Disrupter)"
+        },
+        "origin": {
+          "en": "Terran Confederacy black-ops technology derived from Ghost neural research",
+          "vi": "Công nghệ tuyệt mật của Liên Bang Terran phát triển từ nghiên cứu thần kinh Ghost"
+        },
+        "era": "great-war",
+        "description": {
+          "en": "Confederate devices capable of broadcasting amplified Ghost psionic signatures across light-years to lure Zerg broods onto targeted worlds. Arcturus Mengsk stole them to bait the Zerg onto Tarsonis, sacrificing billions to destroy the Confederacy; years later, General Carolina Davis repeated the same atrocity for the Defenders of Man. Its counterpart, the Psi Disrupter, scrambled Zerg hive signals and was weaponized by the UED during the Brood War.",
+          "vi": "Thiết bị của Liên Bang có khả năng phát khuếch đại sóng tâm linh Ghost xuyên nhiều năm ánh sáng để dụ bầy Zerg tới các hành tinh mục tiêu. Arcturus Mengsk đánh cắp chúng để dụ Zerg hủy diệt Tarsonis, hy sinh hàng tỷ sinh mạng nhằm lật đổ Liên Bang; nhiều năm sau, Tướng Carolina Davis lặp lại tội ác tương tự cho Defenders of Man. Khắc tinh của nó, Psi Disrupter, gây nhiễu tín hiệu bầy đàn Zerg và bị UED lợi dụng trong Brood War."
+        }
+      },
+      {
+        "id": "khaydarin-crystals",
+        "name": {
+          "en": "Khaydarin Crystals (Uraj, Khalis & Ihan)",
+          "vi": "Tinh Thể Khaydarin (Uraj, Khalis & Ihan)"
+        },
+        "origin": {
+          "en": "Left behind by the Xel'Naga across Aiur, Braxis, Char, and Shakuras",
+          "vi": "Do Xel'Naga để lại khắp Aiur, Braxis, Char và Shakuras"
+        },
+        "era": "ancient-origins",
+        "description": {
+          "en": "Psionic focusing crystals capable of storing memories, channeling cosmic energies, and powering Protoss technology. Khas used them to establish the Khala and end the Aeon of Strife; the twin crystals Uraj and Khalis powered the Shakuras Xel'Naga Temple in Brood War; Ihan crystals carried Zeratul's apocalyptic visions to Jim Raynor; and corrupted memory crystals on Ehlna radicalized Ulrezaj.",
+          "vi": "Những tinh thể hội tụ tâm linh có khả năng lưu trữ ký ức, dẫn truyền năng lượng vũ trụ và cấp nguồn cho công nghệ Protoss. Khas dùng chúng lập nên Khala chấm dứt Kỷ Nguyên Hỗn Loạn; cặp tinh thể Uraj và Khalis kích hoạt Đền Xel'Naga trên Shakuras trong Brood War; tinh thể Ihan truyền khải tượng tận thế của Zeratul cho Jim Raynor; còn tinh thể ký ức trên Ehlna đã làm tha hóa Ulrezaj."
+        }
+      }
+    ],
+    "organizations": [
+      {
+        "id": "terran-confederacy",
+        "name": {
+          "en": "Terran Confederacy",
+          "vi": "Liên Bang Terran (Terran Confederacy)"
+        },
+        "type": "government",
+        "era": "ancient-origins",
+        "status": {
+          "en": "Collapsed (2500 — Fall of Tarsonis)",
+          "vi": "Sụp đổ (2500 — Tarsonis thất thủ)"
+        },
+        "description": {
+          "en": "Corrupt oligarchic superpower founded by the Old Families of Tarsonis after the Terran Exodus. Won the Guild Wars, created the abusive Ghost Program, and nuked Korhal IV in 2491 to crush dissent — directly radicalizing Arcturus Mengsk. Annihilated in 2500 when Mengsk lured the Zerg onto Tarsonis with its own Psi Emitters.",
+          "vi": "Siêu cường đầu sỏ tham nhũng do các Đại Gia Tộc Tarsonis lập nên sau Cuộc Di Cư Terran. Thắng Chiến Tranh Nghiệp Đoàn, lập Chương Trình Ghost tàn bạo và ném bom hạt nhân xóa sổ Korhal IV năm 2491 để đàn áp nổi dậy — trực tiếp cực đoan hóa Arcturus Mengsk. Bị tiêu diệt năm 2500 khi Mengsk dùng chính Psi Emitter của Liên Bang dụ Zerg san phẳng Tarsonis."
+        },
+        "keyMembers": [
+          "edmund-duke",
+          "jim-raynor",
+          "sarah-kerrigan"
+        ]
+      },
+      {
+        "id": "terran-dominion",
+        "name": {
+          "en": "Terran Dominion",
+          "vi": "Đế Chế Terran (Terran Dominion)"
+        },
+        "type": "empire",
+        "era": "great-war",
+        "status": {
+          "en": "Active (Reformed under Emperor Valerian Mengsk)",
+          "vi": "Đang hoạt động (Cải cách dưới thời Hoàng Đế Valerian Mengsk)"
+        },
+        "description": {
+          "en": "Founded by Arcturus Mengsk in 2500 atop the ashes of the Confederacy, headquartered on rebuilt Korhal IV. Ruled as an authoritarian propaganda state until Kerrigan killed Arcturus in 2505. Under Emperor Valerian Mengsk and Admiral Matt Horner, the Dominion transitioned toward constitutional reform and galactic peace — facing resistance from hardliners like the Defenders of Man.",
+          "vi": "Do Arcturus Mengsk thành lập năm 2500 trên đống tro tàn Liên Bang, đóng đô tại Korhal IV tái thiết. Cai trị như một nhà nước độc tài tuyên truyền cho đến khi Kerrigan giết Arcturus năm 2505. Dưới thời Hoàng Đế Valerian Mengsk và Đô Đốc Matt Horner, Đế Chế chuyển mình cải cách và tìm kiếm hòa bình thiên hà — đối mặt sự chống phá từ phe cứng rắn như Defenders of Man."
+        },
+        "keyMembers": [
+          "arcturus-mengsk",
+          "valerian-mengsk",
+          "edmund-duke",
+          "nova-terra",
+          "matt-horner"
+        ]
+      },
+      {
+        "id": "raynors-raiders",
+        "name": {
+          "en": "Raynor's Raiders",
+          "vi": "Quân Kháng Chiến Raynor (Raynor's Raiders)"
+        },
+        "type": "rebel-force",
+        "era": "great-war",
+        "status": {
+          "en": "Integrated into Valerian's Reformed Dominion (2506)",
+          "vi": "Sáp nhập vào Đế Chế Cải Cách của Valerian (2506)"
+        },
+        "description": {
+          "en": "Rebel fleet formed by Jim Raynor and Matt Horner aboard the stolen battlecruiser Hyperion after Arcturus Mengsk betrayed Sarah Kerrigan on Tarsonis. Fought alongside Protoss heroes in the Great War and Brood War, spearheaded the rebellion in Wings of Liberty, and fought at the frontlines of the End War.",
+          "vi": "Hạm đội kháng chiến do Jim Raynor và Matt Horner thành lập trên chiến hạm Hyperion cướp được sau khi Arcturus Mengsk phản bội Sarah Kerrigan tại Tarsonis. Sát cánh cùng các anh hùng Protoss trong Đại Chiến và Brood War, dẫn đầu cuộc nổi dậy trong Wings of Liberty và chiến đấu ở tiền tuyến Cuộc Chiến Tận Thế."
+        },
+        "keyMembers": [
+          "jim-raynor",
+          "matt-horner",
+          "tychus-findlay",
+          "gabriel-tosh"
+        ]
+      },
+      {
+        "id": "ued",
+        "name": {
+          "en": "United Earth Directorate (UED)",
+          "vi": "Liên Minh Chỉ Đạo Trái Đất (UED)"
+        },
+        "type": "interstellar-empire",
+        "era": "brood-war",
+        "status": {
+          "en": "Expeditionary Fleet Destroyed (2501); Earth Government Active",
+          "vi": "Hạm Đội Viễn Chinh Bị Xóa Sổ (2501); Chính Quyền Trái Đất Vẫn Tồn Tại"
+        },
+        "description": {
+          "en": "Authoritarian government of Earth that monitored the Koprulu Sector for centuries before dispatching an Expeditionary Fleet under Admiral Gerard DuGalle and Vice Admiral Alexei Stukov during the Brood War. Briefly conquered Korhal and enslaved the second Overmind before Kerrigan annihilated the entire fleet — none ever returned to Earth.",
+          "vi": "Chính quyền chuyên chế của Trái Đất đã theo dõi Koprulu Sector hàng thế kỷ trước khi phái Hạm Đội Viễn Chinh dưới quyền Đô Đốc Gerard DuGalle và Phó Đô Đốc Alexei Stukov trong Brood War. Từng chiếm đóng Korhal và khống chế Overmind thứ hai trước khi Kerrigan xóa sổ toàn bộ hạm đội — không một con tàu nào trở về được Trái Đất."
+        },
+        "keyMembers": [
+          "gerard-dugalle",
+          "alexei-stukov",
+          "samir-duran-narud"
+        ]
+      },
+      {
+        "id": "daelaam",
+        "name": {
+          "en": "The Daelaam (Unified Protoss)",
+          "vi": "Daelaam (Liên Minh Protoss Thống Nhất)"
+        },
+        "type": "civilization",
+        "era": "brood-war",
+        "status": {
+          "en": "Active (Rebuilding Aiur under Hierarch Artanis)",
+          "vi": "Đang hoạt động (Tái thiết Aiur dưới quyền Artanis)"
+        },
+        "description": {
+          "en": "The reunited Protoss society forged after the fall of Aiur, merging the Khalai and Nerazim on Shakuras and later embracing the Purifiers (and temporarily allying with Alarak's Tal'darim) during the End War. Represents the triumph of unity through choice over enforced dogma.",
+          "vi": "Xã hội Protoss tái thống nhất hình thành sau khi Aiur thất thủ, hợp nhất Khalai và Nerazim trên Shakuras rồi đón nhận Purifiers (và tạm liên minh với Tal'darim của Alarak) trong Cuộc Chiến Tận Thế. Đại diện cho chiến thắng của sự đoàn kết tự nguyện trước giáo điều áp đặt."
+        },
+        "keyMembers": [
+          "artanis",
+          "zeratul",
+          "vorazun",
+          "karax",
+          "rohana",
+          "fenix-talandar"
+        ]
+      },
+      {
+        "id": "zerg-swarm",
+        "name": {
+          "en": "The Zerg Swarm",
+          "vi": "Bầy Đàn Zerg (The Zerg Swarm)"
+        },
+        "type": "hive-collective",
+        "era": "great-war",
+        "status": {
+          "en": "Active (Led by Overqueen Zagara; Splinter Broods Exist)",
+          "vi": "Đang hoạt động (Do Nữ Hoàng Zagara lãnh đạo; Tồn tại bầy ly khai)"
+        },
+        "description": {
+          "en": "Galactic superorganism originally engineered by Amon via the Overmind to assimilate the Protoss, later forged into an autonomous empire by Sarah Kerrigan. After the End War, Overqueen Zagara inherited the Swarm on Char and pursued unprecedented diplomatic coexistence — challenged internally by Abathur and externally by feral broodmothers like Niadra.",
+          "vi": "Siêu sinh vật thiên hà ban đầu do Amon tạo qua Overmind để đồng hóa Protoss, sau được Sarah Kerrigan rèn thành đế chế tự chủ. Sau Cuộc Chiến Tận Thế, Nữ Hoàng Zagara kế thừa Swarm trên Char và theo đuổi hòa bình ngoại giao chưa từng có — nhưng bị thách thức từ bên trong bởi Abathur và bên ngoài bởi các broodmother hoang dã như Niadra."
+        },
+        "keyMembers": [
+          "the-overmind",
+          "sarah-kerrigan",
+          "zagara",
+          "abathur",
+          "niadra"
+        ]
+      },
+      {
+        "id": "taldarim",
+        "name": {
+          "en": "Tal'darim (The Forged)",
+          "vi": "Tal'darim (Kẻ Được Tôi Luyện)"
+        },
+        "type": "faction",
+        "era": "interbellum",
+        "status": {
+          "en": "Active (Independent under Highlord Alarak)",
+          "vi": "Đang hoạt động (Độc lập dưới quyền Cao Lãnh Chúa Alarak)"
+        },
+        "description": {
+          "en": "Ruthless, terrazine-fueled Protoss faction governed by the brutal Chain of Ascension. Originally enslaved by Amon's false promises of godhood, they were liberated by Highlord Alarak after he overthrew Ma'lash with Artanis's aid. Refusing to join the Daelaam after the End War, the Tal'darim departed aboard the Death Fleet as an independent galactic power.",
+          "vi": "Phe phái Protoss tàn nhẫn sử dụng khí terrazine, vận hành theo Chuỗi Thăng Tiến đẫm máu. Ban đầu bị Amon mê hoặc bằng lời hứa thần thánh giả dối, họ được Cao Lãnh Chúa Alarak giải phóng sau khi lật đổ Ma'lash với sự hỗ trợ của Artanis. Từ chối gia nhập Daelaam sau Cuộc Chiến Tận Thế, Tal'darim rời đi cùng Hạm Đội Tử Thần như một cường quốc độc lập."
+        },
+        "keyMembers": [
+          "alarak"
+        ]
+      },
+      {
+        "id": "defenders-of-man",
+        "name": {
+          "en": "Defenders of Man",
+          "vi": "Defenders of Man (Người Bảo Vệ Nhân Loại)"
+        },
+        "type": "insurgency",
+        "era": "post-end-war",
+        "status": {
+          "en": "Dismantled (2510 — Death of Carolina Davis)",
+          "vi": "Bị triệt phá (2510 — Carolina Davis bị hạ sát)"
+        },
+        "description": {
+          "en": "Human-supremacist conspiracy led secretly by Dominion General Carolina Davis after the End War. Used stolen Psi Emitters to orchestrate false-flag Zerg attacks on Dominion worlds to frame Emperor Valerian as weak and seize control. Exposed and destroyed by Nova Terra and Alarak's Tal'darim.",
+          "vi": "Tổ chức âm mưu thượng tôn nhân loại do Tướng Đế Chế Carolina Davis bí mật lãnh đạo sau Cuộc Chiến Tận Thế. Dùng Psi Emitter đánh cắp dàn dựng các vụ tấn công Zerg giả mạo lên hành tinh Đế Chế nhằm bôi nhọ Hoàng Đế Valerian yếu kém và đoạt quyền. Bị Nova Terra và Tal'darim của Alarak phơi bày và tiêu diệt."
+        },
+        "keyMembers": [
+          "carolina-davis",
+          "nova-terra"
+        ]
+      }
+    ]
+  }
+}

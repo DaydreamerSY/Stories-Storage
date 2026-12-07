@@ -197,6 +197,24 @@ body {
   font-weight: 400;
 }
 
+.story-select {
+  padding: 5px 12px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.story-select:hover,
+.story-select:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
 .header-tabs {
   display: flex;
   gap: 4px;
@@ -1437,6 +1455,22 @@ body {
   color: #C084FC;
   text-decoration-color: #C084FC;
 }
+.entity-species {
+  color: #FB7185;
+  text-decoration-color: #FB7185;
+}
+.entity-artifact {
+  color: #38BDF8;
+  text-decoration-color: #38BDF8;
+}
+.entity-concept {
+  color: #C084FC;
+  text-decoration-color: #C084FC;
+}
+.entity-ship {
+  color: #2DD4BF;
+  text-decoration-color: #2DD4BF;
+}
 
 /* Light theme adjustments — deeper tones for cream background */
 [data-theme="light"] .entity-org    { color: #92400E; text-decoration-color: #92400E; }
@@ -1444,6 +1478,10 @@ body {
 [data-theme="light"] .entity-location { color: #065F46; text-decoration-color: #065F46; }
 [data-theme="light"] .entity-team   { color: #1D4ED8; text-decoration-color: #1D4ED8; }
 [data-theme="light"] .entity-bow    { color: #6D28D9; text-decoration-color: #6D28D9; }
+[data-theme="light"] .entity-species  { color: #BE123C; text-decoration-color: #BE123C; }
+[data-theme="light"] .entity-artifact { color: #0369A1; text-decoration-color: #0369A1; }
+[data-theme="light"] .entity-concept  { color: #6D28D9; text-decoration-color: #6D28D9; }
+[data-theme="light"] .entity-ship     { color: #0F766E; text-decoration-color: #0F766E; }
 
 /* ===== Entity Tooltip (portal — appended to document.body) ===== */
 .entity-tooltip {

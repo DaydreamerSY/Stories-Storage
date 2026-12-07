@@ -69,7 +69,9 @@ export default function Timeline() {
                 style={{ color: era.color, borderColor: era.color }}
                 onClick={() => toggleEra(era.id)}
               >
-                {expandedEras[era.id] ? '▲ Thu gọn phân tích' : '▼ Xem phân tích narrative'}
+                {expandedEras[era.id]
+                  ? (lang === 'vi' ? '▲ Thu gọn phân tích' : '▲ Hide narrative analysis')
+                  : (lang === 'vi' ? '▼ Xem phân tích narrative' : '▼ View narrative analysis')}
               </button>
             )}
           </div>

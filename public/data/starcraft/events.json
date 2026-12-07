@@ -1,0 +1,636 @@
+[
+  {
+    "id": "xelnaga-infinite-cycle",
+    "name": {
+      "en": "The Xel'Naga Infinite Cycle & Amon's Betrayal",
+      "vi": "Chu Kỳ Vô Tận Của Xel'Naga & Sự Phản Bội Của Amon"
+    },
+    "date": "Millennia BCE",
+    "era": "ancient-origins",
+    "game": "SC1 / LotV Lore",
+    "description": {
+      "en": "Extra-dimensional Xel'Naga guide life across galaxies toward Purity of Form (Protoss on Aiur) and Purity of Essence (Zerg on Zerus) so their natural union in the Void births new Xel'Naga. Renegade Xel'Naga Amon defies the Cycle: he forcibly uplifts the Protoss, enslaves the Zerg through the Overmind on Zerus, and slaughters his fellow Xel'Naga at Ulnar — leaving only Ouros imprisoned in the Void.",
+      "vi": "Các Xel'Naga ngoài chiều không gian dẫn dắt sự sống khắp thiên hà đạt Thuần Khiết Hình Hài (Protoss trên Aiur) và Thuần Khiết Bản Chất (Zerg trên Zerus) để sự hợp nhất tự nhiên trong Hư Không khai sinh thế hệ Xel'Naga mới. Xel'Naga phản nghịch Amon phá vỡ Chu Kỳ: cưỡng ép khai sáng Protoss, nô dịch Zerg qua Overmind trên Zerus và tàn sát đồng loại tại Ulnar — chỉ còn Ouros bị giam trong Hư Không."
+    },
+    "characters": ["amon", "ouros", "the-overmind"],
+    "location": "Ulnar, Aiur & Zerus"
+  },
+  {
+    "id": "aeon-of-strife",
+    "name": {
+      "en": "The Aeon of Strife, Birth of the Khala & Exile of the Nerazim",
+      "vi": "Kỷ Nguyên Hỗn Loạn, Sự Ra Đời Của Khala & Cuộc Lưu Đày Nerazim"
+    },
+    "date": "c. 1500 BCE – 1500 CE",
+    "era": "ancient-origins",
+    "game": "SC1 Manual Lore",
+    "description": {
+      "en": "After Amon's departure shatters Protoss unity, Aiur plunges into a millennia-long tribal civil war known as the Aeon of Strife. The mystic Khas discovers Xel'Naga Khaydarin Crystals and unites the tribes under the communal psionic link called the Khala, establishing the caste system. Centuries later, dissidents who refuse the Khala sever their nerve cords — protected at the cost of Executor Adun's life — and are exiled into space as the Dark Templar (Nerazim), eventually settling on Shakuras.",
+      "vi": "Sau khi sự rời đi của Amon phá tan đoàn kết Protoss, Aiur rơi vào cuộc nội chiến bộ tộc kéo dài hàng nghìn năm gọi là Kỷ Nguyên Hỗn Loạn. Nhà huyền học Khas tìm ra Tinh Thể Khaydarin Xel'Naga và thống nhất các bộ tộc dưới mạng tâm linh Khala cùng hệ thống đẳng cấp. Nhiều thế kỷ sau, những kẻ bất đồng từ chối Khala cắt bỏ dây thần kinh — được Chấp Hành Quan Adun hy sinh bảo vệ — và bị lưu đày vào không gian trở thành Dark Templar (Nerazim), cuối cùng định cư trên Shakuras."
+    },
+    "characters": ["zeratul", "rohana"],
+    "location": "Aiur → Shakuras"
+  },
+  {
+    "id": "terran-exodus",
+    "name": {
+      "en": "The Terran Exodus to the Koprulu Sector",
+      "vi": "Cuộc Di Cư Terran Đến Koprulu Sector"
+    },
+    "date": "2259",
+    "era": "ancient-origins",
+    "game": "SC1 Manual Lore",
+    "description": {
+      "en": "Earth's authoritarian United Powers League (UPL) loads 40,000 political dissidents, criminals, and cybernetic outcasts onto four experimental supercarriers (Nagglfar, Argo, Sarengo, Reagan) guided by the ATLAS supercomputer. After a catastrophic navigation failure sends them drifting for 28 years, the ships crash-land 60,000 light-years away in the Koprulu Sector on Tarsonis, Moria, and Umoja — founding the Terran Confederacy, Kel-Morian Combine, and Umojan Protectorate.",
+      "vi": "Chính quyền chuyên chế UPL trên Trái Đất đẩy 40.000 tù nhân chính trị, tội phạm và người đột biến lên bốn siêu tàu sân bay (Nagglfar, Argo, Sarengo, Reagan) do siêu máy tính ATLAS điều hướng. Sau lỗi định vị khiến hạm đội trôi dạt 28 năm, các tàu rơi xuống Koprulu Sector cách Trái Đất 60.000 năm ánh sáng tại Tarsonis, Moria và Umoja — khai sinh Liên Bang Terran, Liên Minh Kel-Morian và Quốc Gia Bảo Hộ Umojan."
+    },
+    "characters": [],
+    "location": "Earth → Tarsonis, Moria & Umoja (Koprulu Sector)"
+  },
+  {
+    "id": "guild-wars-korhal-outlaws",
+    "name": {
+      "en": "The Guild Wars, Nuclear Destruction of Korhal IV & Outlaw Years",
+      "vi": "Chiến Tranh Nghiệp Đoàn, Hủy Diệt Hạt Nhân Korhal IV & Năm Tháng Ngoài Vòng Pháp Luật"
+    },
+    "date": "2485–2496",
+    "era": "ancient-origins",
+    "game": "Heaven's Devils / Devils' Due",
+    "description": {
+      "en": "The Terran Confederacy crushes the Kel-Morian Combine in the bloody Guild Wars (2485–2489), where young soldiers Jim Raynor and Tychus Findlay bond inside the elite Heaven's Devils before deserting in disgust at Confederate corruption (Heaven's Devils, Devils' Due). In 2491, after Senator Angus Mengsk leads Korhal IV in rebellion, Confederate Ghosts (including conditioned Sarah Kerrigan) assassinate Angus — and the Confederacy unleashes 1,000 nuclear missiles to incinerate Korhal, radicalizing Arcturus Mengsk to found the Sons of Korhal.",
+      "vi": "Liên Bang Terran nghiền nát Kel-Morian Combine trong Chiến Tranh Nghiệp Đoàn đẫm máu (2485–2489), nơi hai binh sĩ trẻ Jim Raynor và Tychus Findlay gắn kết trong đơn vị Heaven's Devils trước khi đào ngũ vì sự mục nát của Liên Bang (Heaven's Devils, Devils' Due). Năm 2491, sau khi Nghị Sĩ Angus Mengsk lãnh đạo Korhal IV nổi dậy, các Ghost Liên Bang (gồm Sarah Kerrigan bị tẩy não) ám sát Angus — và Liên Bang phóng 1.000 tên lửa hạt nhân thiêu rụi Korhal, biến Arcturus Mengsk thành kẻ cuồng tín lập nên Sons of Korhal."
+    },
+    "characters": ["jim-raynor", "tychus-findlay", "arcturus-mengsk", "sarah-kerrigan", "edmund-duke"],
+    "location": "Korhal IV & Confederate Frontier"
+  },
+  {
+    "id": "sc1-ep1-rebel-yell",
+    "name": {
+      "en": "Episode I: Rebel Yell — Fall of Tarsonis & Betrayal of Kerrigan",
+      "vi": "Hồi I: Rebel Yell — Tarsonis Thất Thủ & Sự Phản Bội Kerrigan"
+    },
+    "date": "Dec 2499 – Early 2500",
+    "era": "great-war",
+    "game": "SC1 Ep. I",
+    "description": {
+      "en": "Zerg infestation erupts across the Sara system while Protoss warfleets sterilize Chau Sara. Marshal Jim Raynor joins Arcturus Mengsk's Sons of Korhal alongside Ghost Sarah Kerrigan — only to witness Mengsk lure the Zerg onto Tarsonis with Psi Emitters, abandon Kerrigan to the Swarm, and crown himself Emperor of the Terran Dominion.",
+      "vi": "Dịch Zerg bùng phát tại hệ sao Sara trong khi hạm đội Protoss thiêu rụi Chau Sara. Cảnh sát trưởng Jim Raynor gia nhập Sons of Korhal của Arcturus Mengsk cùng đặc vụ Ghost Sarah Kerrigan — để rồi chứng kiến Mengsk dùng Psi Emitter dụ Zerg san phẳng Tarsonis, bỏ rơi Kerrigan cho Bầy Đàn và tự phong Hoàng Đế Đế Chế Terran."
+    },
+    "storyBeats": {
+      "en": [
+        "December 2499 (Loomings & Mar Sara): Mysterious alien Zerg spores infest Chau Sara; a golden Protoss fleet under Executor Tassadar arrives and incinerates the planet's surface from orbit. On neighboring Mar Sara, colonial marshal Jim Raynor and the local Magistrate fight to evacuate civilians while the Terran Confederacy arrests Raynor for destroying an infested Confederate outpost.",
+        "Arcturus Mengsk's Sons of Korhal rescue the colonists and free Raynor, joined by journalist Michael Liberty (chronicled in Liberty's Crusade) and Mengsk's top psychic operative, former Confederate Ghost Sarah Kerrigan. Raynor and Kerrigan quickly forge a deep romantic bond amid the rebellion.",
+        "On Mar Sara, Raynor raids a Confederate facility and recovers classified blueprints for the Psi Emitter — a black-ops beacon capable of amplifying Ghost psionic signals to attract Zerg swarms across light-years.",
+        "On Antiga Prime, Mengsk sparks an anti-Confederate uprising. When Confederate General Edmund Duke's flagship Norad II crashes amid a Zerg onslaught, Mengsk orders Raynor to rescue Duke — leveraging the rescue to force Duke and Alpha Squadron to defect to the Sons of Korhal.",
+        "Breaking all moral restraint, Mengsk orders Kerrigan to plant a Psi Emitter inside the Confederate base on Antiga Prime. The Zerg swarm destroys the Confederates, followed by Protoss orbital bombardment — shocking both Kerrigan and Raynor.",
+        "Final assault on Tarsonis: Mengsk deploys Psi Emitters directly onto the Confederate capital world to guarantee its annihilation, sacrificing billions of civilians. When Protoss forces under Tassadar arrive to burn the Zerg before they overrun the planet, Mengsk sends Kerrigan to the orbital platform New Gettysburg to stop the Protoss — protecting the Zerg long enough to finish off the Confederacy.",
+        "The Great Betrayal: After Kerrigan defeats the Protoss vanguard, massive Zerg broods surge onto New Gettysburg. Ignoring Kerrigan's desperate evacuation pleas and Raynor's furious protests, Arcturus Mengsk orders the fleet to pull back and leaves Sarah Kerrigan behind to be overwhelmed by the Swarm.",
+        "Aftermath: Tarsonis falls; the Terran Confederacy collapses. Mengsk proclaims the birth of the Terran Dominion with himself as Emperor on rebuilt Korhal IV. Disgusted and heartbroken, Jim Raynor steals Mengsk's flagship Hyperion alongside young officer Matt Horner, founding Raynor's Raiders to oppose the new tyrant."
+      ],
+      "vi": [
+        "Tháng 12/2499 (Loomings & Mar Sara): Bào tử Zerg bí ẩn lây nhiễm Chau Sara; hạm đội Protoss vàng rực dưới quyền Chấp Hành Quan Tassadar xuất hiện và thiêu rụi bề mặt hành tinh từ quỹ đạo. Trên hành tinh láng giềng Mar Sara, cảnh sát trưởng Jim Raynor cùng quan chức địa phương chiến đấu sơ tán dân thường nhưng lại bị Liên Bang Terran bắt giữ vì phá hủy tiền đồn nhiễm Zerg.",
+        "Tổ chức Sons of Korhal của Arcturus Mengsk giải cứu dân thuộc địa và thả Raynor, có sự đồng hành của nhà báo Michael Liberty (ghi chép trong Liberty's Crusade) cùng đặc vụ tâm linh hàng đầu của Mengsk là cựu Ghost Sarah Kerrigan. Raynor và Kerrigan nhanh chóng nảy sinh tình yêu sâu đậm giữa chiến hỏa.",
+        "Trên Mar Sara, Raynor đột kích cơ sở mật của Liên Bang và thu hồi bản thiết kế Psi Emitter — thiết bị tuyệt mật khuếch đại sóng tâm linh Ghost để dụ các bầy Zerg xuyên nhiều năm ánh sáng.",
+        "Tại Antiga Prime, Mengsk châm ngòi nổi dậy chống Liên Bang. Khi kỳ hạm Norad II của Tướng Liên Bang Edmund Duke rơi giữa biển Zerg, Mengsk lệnh cho Raynor giải cứu Duke — dùng đó làm đòn bẩy ép Duke và Phi Đội Alpha đầu quân cho Sons of Korhal.",
+        "Phá bỏ mọi giới hạn đạo đức, Mengsk ra lệnh cho Kerrigan đặt Psi Emitter ngay trong căn cứ Liên Bang trên Antiga Prime. Bầy Zerg xóa sổ quân Liên Bang, tiếp nối bằng hỏa lực thiêu rụi từ quỹ đạo của Protoss — khiến cả Kerrigan lẫn Raynor bàng hoàng.",
+        "Đòn kết liễu Tarsonis: Mengsk thả Psi Emitter trực tiếp xuống thủ đô Liên Bang nhằm bảo đảm sự hủy diệt hoàn toàn, đánh đổi hàng tỷ thường dân. Khi hạm đội Protoss của Tassadar tới thiêu Zerg, Mengsk điều Kerrigan xuống nền tảng New Gettysburg chặn đánh Protoss — để Zerg kịp tiêu diệt Liên Bang.",
+        "Vụ Phản Bội Lịch Sử: Sau khi Kerrigan đẩy lùi quân tiên phong Protoss, biển Zerg khổng lồ tràn ngập New Gettysburg. Phớt lờ lời cầu cứu tuyệt vọng của Kerrigan và sự phẫn nộ của Raynor, Arcturus Mengsk lệnh cho hạm đội rút lui, bỏ mặc Sarah Kerrigan bị Bầy Đàn nuốt chửng.",
+        "Hậu quả: Tarsonis sụp đổ; Liên Bang Terran diệt vong. Mengsk tuyên bố thành lập Đế Chế Terran và tự xưng Hoàng Đế trên Korhal IV. Phẫn uất và tan nát, Jim Raynor cùng sĩ quan trẻ Matt Horner đánh cắp kỳ hạm Hyperion, thành lập Raynor's Raiders chống lại tên bạo chúa mới."
+      ]
+    },
+    "characters": ["jim-raynor", "sarah-kerrigan", "arcturus-mengsk", "edmund-duke", "matt-horner", "tassadar"],
+    "location": "Mar Sara, Antiga Prime & Tarsonis"
+  },
+  {
+    "id": "sc1-ep2-overmind",
+    "name": {
+      "en": "Episode II: Overmind — Birth of the Queen of Blades & Invasion of Aiur",
+      "vi": "Hồi II: Overmind — Nữ Hoàng Lưỡi Kiếm Ra Đời & Cuộc Xâm Lược Aiur"
+    },
+    "date": "Early – Mid 2500",
+    "era": "great-war",
+    "game": "SC1 Ep. II",
+    "description": {
+      "en": "Rather than killing Sarah Kerrigan, the Zerg Overmind cocoons her in a chrysalis on volcanic Char and births the Queen of Blades. Drawn by her psychic distress, Raynor, Tassadar, and Dark Templar Zeratul converge on Char — where Zeratul's permanent killing of Cerebrate Zasz inadvertently hands Aiur's coordinates to the Overmind.",
+      "vi": "Thay vì giết Sarah Kerrigan, Zerg Overmind bọc cô trong kén trên hành tinh núi lửa Char và khai sinh Nữ Hoàng Lưỡi Kiếm. Bị thu hút bởi tín hiệu tâm linh của cô, Raynor, Tassadar và Dark Templar Zeratul hội tụ trên Char — nơi cú đòn kết liễu Cerebrate Zasz của Zeratul vô tình trao tọa độ Aiur cho Overmind."
+    },
+    "storyBeats": {
+      "en": [
+        "Sensing Sarah Kerrigan's unprecedented Class-12 psionic power on Tarsonis, the Zerg Overmind spares her life and encases her inside a bio-chrysalis, transporting her across space to the volcanic hive-world of Char.",
+        "The chrysalis broadcasts unconscious psychic distress calls across the sector, drawing three forces straight to Char: Jim Raynor's Raiders (hoping to save Sarah), Edmund Duke's Dominion fleet (hoping to eliminate her), and Executor Tassadar's Protoss ships (drawn by a kindred psychic aura).",
+        "Defended fiercely by the Overmind's Cerebrates, the chrysalis hatches. Sarah Kerrigan emerges irrevocably transformed — infested with Zerg biology yet retaining her intellect and amplified psionic wrath: the Queen of Blades.",
+        "Kerrigan crushes Duke's Dominion forces and confronts Jim Raynor directly. Contemptuous yet faintly tethered to her past, she spares Raynor's life as a warning before raiding the Terran science vessel Amerigo to erase lingering Confederate neural conditioning and unlock her full psychic might.",
+        "On Char's ash wastes, High Templar Tassadar encounters exiled Dark Templar prelate Zeratul. Learning that only Dark Templar Void energies can permanently slay the Overmind's immortal Cerebrates, Tassadar distracts Kerrigan while Zeratul strikes and permanently kills Cerebrate Zasz.",
+        "The Fatal Mind-Link: At the instant of Zasz's death, Zeratul's mind briefly touches the Overmind itself. Through that fleeting psychic link, the Overmind rips the long-hidden coordinates of the Protoss homeworld Aiur directly from Zeratul's memory — fulfilling Amon's ancient directive to assimilate Purity of Form.",
+        "While Kerrigan remains on Char to hunt down Tassadar and Zeratul, the Overmind opens a colossal warp rift and descends upon Aiur with the full fury of the Zerg Swarm.",
+        "Carving through Aiur's outer defenses, the Overmind plants its massive organic body directly atop the ancient Xel'Naga Temple ruins on Aiur, turning the Protoss paradise into a nightmare battleground."
+      ],
+      "vi": [
+        "Cảm nhận sức mạnh tâm linh cấp 12 chưa từng có của Sarah Kerrigan trên Tarsonis, Zerg Overmind tha mạng và bọc cô trong một chiếc kén sinh học, đưa cô vượt không gian tới hành tinh núi lửa Char.",
+        "Chiếc kén vô thức phát đi lời cầu cứu tâm linh khắp thiên hà, kéo ba thế lực tới Char: Raynor's Raiders (hy vọng cứu Sarah), hạm đội Dominion của Edmund Duke (muốn thủ tiêu cô) và hạm đội Protoss của Tassadar (bị thu hút bởi luồng khí tâm linh kỳ lạ).",
+        "Được các Cerebrate của Overmind bảo vệ quyết liệt, chiếc kén nở ra. Sarah Kerrigan bước ra hoàn toàn biến đổi — mang thân xác lây nhiễm Zerg nhưng giữ nguyên trí tuệ sắc bén cùng cơn thịnh nộ tâm linh khổng lồ: Nữ Hoàng Lưỡi Kiếm.",
+        "Kerrigan nghiền nát quân Dominion của Duke và đối mặt trực diện Jim Raynor. Lạnh lùng nhưng còn vương vấn quá khứ, cô tha mạng cho Raynor như lời cảnh cáo rồi đột kích tàu khoa học Amerigo phá bỏ khóa thần kinh cũ của Liên Bang để giải phóng toàn bộ sức mạnh tâm linh.",
+        "Trên vùng tro tàn Char, High Templar Tassadar gặp giáo trưởng Dark Templar lưu đày Zeratul. Biết chỉ năng lượng Hư Không của Dark Templar mới diệt vĩnh viễn được các Cerebrate bất tử, Tassadar đánh lạc hướng Kerrigan để Zeratul ra đòn kết liễu Cerebrate Zasz.",
+        "Liên Kết Tâm Linh Chí Mạng: Đúng khoảnh khắc Zasz chết, tâm trí Zeratul thoáng chạm vào chính Overmind. Qua cầu nối chớp nhoáng đó, Overmind cướp lấy tọa độ ẩn giấu hàng thiên niên kỷ của quê hương Protoss Aiur ngay từ ký ức Zeratul — thực thi mệnh lệnh cổ đại của Amon hòng đồng hóa Thuần Khiết Hình Hài.",
+        "Trong khi Kerrigan ở lại Char truy lùng Tassadar và Zeratul, Overmind mở cánh cổng không gian khổng lồ và đổ bộ toàn bộ Bầy Đàn Zerg xuống Aiur.",
+        "Xé toang tuyến phòng thủ Aiur, Overmind cắm thân xác hữu cơ đồ sộ ngay trên phế tích Đền Xel'Naga cổ đại của Aiur, biến thiên đường Protoss thành địa ngục chiến trường."
+      ]
+    },
+    "characters": ["sarah-kerrigan", "the-overmind", "jim-raynor", "tassadar", "zeratul", "edmund-duke"],
+    "location": "Char & Aiur"
+  },
+  {
+    "id": "sc1-ep3-fall",
+    "name": {
+      "en": "Episode III: The Fall — Protoss Civil War & Tassadar's Sacrifice",
+      "vi": "Hồi III: The Fall — Nội Chiến Protoss & Sự Hy Sinh Của Tassadar"
+    },
+    "date": "Mid 2500",
+    "era": "great-war",
+    "game": "SC1 Ep. III",
+    "description": {
+      "en": "With Aiur burning, the dogmatic Protoss Conclave brands Tassadar a heretic for allying with the exiled Dark Templar. Uniting Praetor Fenix, Zeratul's Nerazim, and Jim Raynor's Raiders, Tassadar breaks the Conclave's folly and channels both Khala and Void energies to ram his carrier Gantrithor into the Overmind.",
+      "vi": "Khi Aiur rực cháy, Hội Đồng Conclave bảo thủ kết tội Tassadar dị giáo vì liên minh với Dark Templar lưu đày. Hợp nhất Chấp Chính Quan Fenix, người Nerazim của Zeratul và Raynor's Raiders, Tassadar chấm dứt sự mù quáng của Conclave rồi hội tụ cả Khala lẫn Hư Không lao kỳ hạm Gantrithor vào Overmind."
+    },
+    "storyBeats": {
+      "en": [
+        "Under Judicator Aldaris and the rigid Protoss Conclave, Praetor Fenix and the newly appointed Executor (later confirmed to be Artanis) defend Antioch and Scion against the Zerg invasion. Overwhelmed when his psi-blades fail in combat, Fenix falls heroically — only to be preserved inside a mechanical Dragoon walker to keep fighting.",
+        "Contacting Aiur from Char, Tassadar warns that conventional warfare cannot kill the Overmind's regenerating Cerebrates — only the Dark Templar's Void energy can. Outraged by this heresy, Aldaris orders the Executor to Char to arrest Tassadar.",
+        "Arriving on Char, the Executor defies Aldaris and joins Tassadar and Jim Raynor to rescue Zeratul and his Dark Templar brethren trapped inside a Terran installation.",
+        "Returning to Aiur, Tassadar's coalition is branded traitorous by the Conclave. Forced into a tragic Protoss civil war alongside Dragoon Fenix and Raynor's Raiders, Tassadar refuses to slaughter his own kin endlessly — choosing to surrender himself to the Conclave to stop Protoss blood from spilling.",
+        "Fenix and Raynor stage a daring prison break to free Tassadar from stasis. Before Aldaris can execute them, Zeratul steps from the shadows and confronts the Conclave, proving the Dark Templar still love Aiur despite centuries of exile.",
+        "With Zeratul permanently slaying the Overmind's protective Cerebrates, Aldaris finally humbles himself and concedes Tassadar was right, uniting Khalai, Nerazim, and Terran rebels for one decisive strike on the Overmind.",
+        "Final Assault: Breaking through the Overmind's outer carapace, Tassadar realizes conventional weapons cannot finish it before it escapes into space. Bidding farewell to Zeratul and Raynor, Tassadar channels the combined energies of the Khala and the Void through his supercarrier Gantrithor and dives straight into the Overmind.",
+        "The resulting cosmic detonation obliterates the Overmind and saves the Protoss species from assimilation — at the cost of Tassadar's life and over 70% of Aiur's population. Leaderless Zerg run rampant across Aiur as the surviving Protoss face evacuation."
+      ],
+      "vi": [
+        "Dưới quyền Phán Quan Aldaris và Hội Đồng Conclave cứng nhắc, Chấp Chính Quan Fenix cùng tân Chấp Hành Quan (sau này xác nhận là Artanis) tử thủ Antioch và Scion trước cuộc xâm lược Zerg. Bị áp đảo khi kiếm tâm linh tắt giữa trận, Fenix anh dũng ngã xuống — rồi được đặt vào khung giáp cơ khí Dragoon để tiếp tục chiến đấu.",
+        "Liên lạc từ Char về Aiur, Tassadar cảnh báo vũ khí thông thường không thể diệt các Cerebrate tái sinh của Overmind — chỉ năng lượng Hư Không của Dark Templar mới làm được. Phẫn nộ vì sự dị giáo ấy, Aldaris lệnh cho Chấp Hành Quan tới Char bắt giữ Tassadar.",
+        "Đặt chân lên Char, Chấp Hành Quan bất tuân Aldaris và đứng về phía Tassadar cùng Jim Raynor để giải cứu Zeratul và các chiến binh Dark Templar bị kẹt trong căn cứ Terran.",
+        "Trở về Aiur, liên minh của Tassadar bị Conclave tuyên bố phản quốc. Bị ép vào cuộc nội chiến Protoss đẫm lệ cùng Dragoon Fenix và Raynor's Raiders, Tassadar từ chối tiếp tục đổ máu đồng bào — chủ động giao nộp bản thân cho Conclave để chấm dứt huynh đệ tương tàn.",
+        "Fenix và Raynor mở cuộc giải cứu táo bạo phá ngục giải phóng Tassadar. Trước khi Aldaris kịp hành quyết, Zeratul bước ra từ bóng tối đối chất Conclave, chứng minh Dark Templar vẫn yêu quê hương Aiur bất chấp hàng thế kỷ bị lưu đày.",
+        "Khi Zeratul diệt vĩnh viễn các Cerebrate bảo vệ Overmind, Aldaris cuối cùng cúi đầu thừa nhận Tassadar đúng, hợp nhất Khalai, Nerazim và quân nổi dậy Terran trong đòn đánh quyết định vào Overmind.",
+        "Đòn Đánh Cuối Cùng: Phá vỡ lớp giáp ngoài của Overmind, Tassadar nhận ra hỏa lực thường không đủ kết liễu nó trước khi nó dịch chuyển bỏ trốn. Nói lời từ biệt Zeratul và Raynor, Tassadar dẫn truyền đồng thời năng lượng Khala và Hư Không vào siêu tàu Gantrithor rồi lao thẳng vào lõi Overmind.",
+        "Vụ nổ vũ trụ xóa sổ hoàn toàn Overmind và cứu chủng tộc Protoss khỏi bị đồng hóa — nhưng đánh đổi bằng sinh mạng Tassadar và hơn 70% dân số Aiur. Lũ Zerg mất chủ hoành hành khắp Aiur, buộc những người Protoss sống sót phải tìm đường di tản."
+      ]
+    },
+    "characters": ["tassadar", "zeratul", "fenix-talandar", "jim-raynor", "artanis", "the-overmind"],
+    "location": "Aiur & Char"
+  },
+  {
+    "id": "sc1-enslavers",
+    "name": {
+      "en": "StarCraft: Enslavers — Alan Schezar & the Captive Cerebrate",
+      "vi": "StarCraft: Enslavers — Alan Schezar & Cerebrate Bị Cầm Tù"
+    },
+    "date": "Mid 2500",
+    "era": "great-war",
+    "game": "SC1: Enslavers",
+    "description": {
+      "en": "In Blizzard's official bonus campaign set amid the Great War's chaos, notorious smuggler Alan Schezar and his Scavengers use forbidden tech to enslave a rogue Zerg Cerebrate as a private superweapon. Dominion forces and Protoss warriors under Mojo team up to rescue captive Protoss and dismantle Schezar's stronghold — though Schezar escapes to ally later with Ulrezaj.",
+      "vi": "Trong chiến dịch mở rộng chính thức của Blizzard diễn ra giữa hỗn loạn Đại Chiến, tay buôn lậu khét tiếng Alan Schezar cùng băng Scavengers dùng công nghệ cấm khống chế một Cerebrate Zerg làm siêu vũ khí riêng. Lực lượng Dominion và chiến binh Protoss dưới quyền Mojo hợp lực giải cứu tù binh Protoss và triệt phá căn cứ Schezar — dù hắn tẩu thoát để sau này bắt tay với Ulrezaj."
+    },
+    "characters": ["arcturus-mengsk"],
+    "location": "Koprulu Fringe Worlds"
+  },
+  {
+    "id": "bw-ep4-stand",
+    "name": {
+      "en": "Brood War Ep. IV: The Stand — Exodus to Shakuras & Xel'Naga Temple",
+      "vi": "Brood War Hồi IV: The Stand — Di Tản Tới Shakuras & Đền Xel'Naga"
+    },
+    "date": "Late 2500",
+    "era": "brood-war",
+    "game": "Brood War Ep. IV",
+    "description": {
+      "en": "Evacuating ruined Aiur through a warp gate defended by Fenix and Raynor, Zeratul and Artanis lead Khalai survivors to the Dark Templar homeworld Shakuras. To purge pursuing Zerg, they recover the twin Xel'Naga crystals Uraj and Khalis — unaware that Sarah Kerrigan has already secretly enslaved Matriarch Raszagal's mind.",
+      "vi": "Sơ tán khỏi Aiur đổ nát qua cổng dịch chuyển do Fenix và Raynor tử thủ, Zeratul và Artanis đưa người Khalai sống sót tới quê hương Dark Templar Shakuras. Để thanh tẩy Zerg đuổi theo, họ đi tìm cặp tinh thể Xel'Naga Uraj và Khalis — không hề hay biết Sarah Kerrigan đã âm thầm tẩy não Nữ Tộc Trưởng Raszagal."
+    },
+    "storyBeats": {
+      "en": [
+        "With Aiur overrun by feral Zerg after the Overmind's death, Zeratul convinces surviving Khalai led by young Praetor Artanis and Judicator Aldaris to evacuate through an ancient warp gate to the Nerazim world of Shakuras.",
+        "Fenix and Jim Raynor voluntarily stay behind on Aiur's surface to hold the warp gate open against endless Zerg waves before sealing it from the Aiur side.",
+        "On Shakuras, Matriarch Raszagal welcomes the refugees — but Zerg broods led by new Cerebrates slip through before the gate closes. Suddenly, Sarah Kerrigan arrives claiming she has broken free of the Overmind and wants to help stop a newly forming second Overmind on Char.",
+        "Suspicious yet desperate, Artanis and Zeratul accept Raszagal's decree to ally temporarily with Kerrigan. Together they locate the twin Khaydarin crystals required to activate Shakuras's ancient Xel'Naga Temple: the Uraj (on icy Braxis, where they first clash with newly arrived Earth UED scouts) and the Khalis (on Char, guarded by the infant Overmind).",
+        "While Artanis and Zeratul are away, Judicator Aldaris discovers a horrifying truth: Kerrigan has subtly brainwashed Matriarch Raszagal to manipulate the Protoss into eliminating Kerrigan's rival Cerebrates. Aldaris sparks a Khalai rebellion on Shakuras to stop the deception.",
+        "Artanis and Zeratul crush Aldaris's uprising, thinking him merely clinging to old Conclave bigotry. As Aldaris tries to reveal Raszagal's corruption, Kerrigan teleports in and murders Aldaris in cold blood before he can finish his sentence, then vanishes mocking the Protoss as her pawns.",
+        "Betrayed yet out of options, Artanis and Zeratul place the Uraj and Khalis atop the Xel'Naga Temple. A blinding wave of combined Khala and Void energy sweeps across Shakuras, vaporizing every Zerg on the planet and securing a fragile new sanctuary for the reunited Protoss."
+      ],
+      "vi": [
+        "Khi Aiur bị Zerg mất chủ tràn ngập sau cái chết của Overmind, Zeratul thuyết phục người Khalai sống sót do Chấp Chính Quan trẻ Artanis và Phán Quan Aldaris dẫn đầu sơ tán qua cổng dịch chuyển cổ tới hành tinh Shakuras của Nerazim.",
+        "Fenix và Jim Raynor tự nguyện ở lại mặt đất Aiur tử thủ giữ cổng dịch chuyển mở trước từng đợt sóng Zerg bất tận rồi tự khóa cổng từ phía Aiur.",
+        "Trên Shakuras, Nữ Tộc Trưởng Raszagal chào đón dân tị nạn — nhưng các bầy Zerg dưới trướng Cerebrate mới đã kịp tràn sang. Bất ngờ, Sarah Kerrigan xuất hiện tuyên bố đã thoát khỏi Overmind và đề nghị hợp tác chặn một Overmind thứ hai đang hình thành trên Char.",
+        "Nghi ngại nhưng cùng đường, Artanis và Zeratul tuân lệnh Raszagal tạm bắt tay với Kerrigan. Họ cùng nhau truy tìm hai tinh thể Khaydarin để kích hoạt Đền Xel'Naga trên Shakuras: tinh thể Uraj (trên hành tinh băng Braxis, nơi họ lần đầu đụng độ trinh sát UED từ Trái Đất) và tinh thể Khalis (trên Char, do Overmind non trẻ canh giữ).",
+        "Khi Artanis và Zeratul vắng mặt, Phán Quan Aldaris phát hiện sự thật kinh hoàng: Kerrigan đã ngấm ngầm tẩy não Nữ Tộc Trưởng Raszagal để lợi dụng Protoss tiêu diệt các Cerebrate đối thủ của ả. Aldaris phát động cuộc nổi dậy của người Khalai trên Shakuras nhằm chặn âm mưu.",
+        "Artanis và Zeratul dẹp tan cuộc nổi dậy của Aldaris vì tưởng ông chỉ cố chấp theo định kiến cũ. Khi Aldaris chuẩn bị nói ra sự tha hóa của Raszagal, Kerrigan dịch chuyển tới giết chết ông ngay lập tức rồi biến mất đầy chế nhạo.",
+        "Bị phản bội nhưng không còn lựa chọn, Artanis và Zeratul đặt Uraj và Khalis lên Đền Xel'Naga. Một làn sóng năng lượng Khala – Hư Không chói lòa quét sạch toàn bộ Zerg trên Shakuras, mang lại chốn dung thân mong manh cho dân tộc Protoss."
+      ]
+    },
+    "characters": ["artanis", "zeratul", "sarah-kerrigan", "fenix-talandar", "jim-raynor"],
+    "location": "Aiur, Shakuras, Braxis & Char"
+  },
+  {
+    "id": "bw-ep5-iron-fist",
+    "name": {
+      "en": "Brood War Ep. V: The Iron Fist — The UED Invasion of Koprulu",
+      "vi": "Brood War Hồi V: The Iron Fist — Cuộc Xâm Lược Của UED"
+    },
+    "date": "Late 2500 – Early 2501",
+    "era": "brood-war",
+    "game": "Brood War Ep. V",
+    "description": {
+      "en": "Alarmed by alien contact, Earth's United Earth Directorate dispatches a mighty Expeditionary Fleet under Admiral Gerard DuGalle and Vice Admiral Alexei Stukov. Aided — and secretly sabotaged — by mysterious lieutenant Samir Duran, the UED conquers Korhal and enslaves the new Overmind on Char, at the tragic cost of Stukov's life.",
+      "vi": "Báo động trước sự xuất hiện của chủng tộc ngoài hành tinh, Liên Minh Chỉ Đạo Trái Đất (UED) phái Hạm Đội Viễn Chinh hùng mạnh dưới quyền Đô Đốc Gerard DuGalle và Phó Đô Đốc Alexei Stukov. Được trung úy bí ẩn Samir Duran trợ giúp — đồng thời phá hoại ngầm — UED chiếm Korhal và khống chế Overmind mới trên Char, nhưng phải trả giá bằng cái chết bi thảm của Stukov."
+    },
+    "storyBeats": {
+      "en": [
+        "Having watched humanity's exiled colonies in silence for two centuries, Earth's totalitarian United Earth Directorate (UED) launches a massive Expeditionary Fleet led by Admiral Gerard DuGalle and his lifelong friend Vice Admiral Alexei Stukov. Their mission: topple Arcturus Mengsk, pacify the Koprulu Sector, and capture the new Overmind to weaponize the Zerg against the Protoss.",
+        "On Braxis, the UED recruits Confederate resistance fighter Samir Duran (secretly Amon's shapeshifting servant) and raids Dominion shipyards on Dylar IV, seizing battlecruisers and humbling General Edmund Duke.",
+        "On ruined Tarsonis, Stukov and Duran locate the lost Confederate Psi Disrupter — a machine capable of scrambling Zerg hive-mind control. Duran convinces DuGalle the device is too dangerous and should be destroyed, while Stukov secretly recognizes its decisive strategic value and spirits it away to Braxis to rebuild it.",
+        "The UED storms Korhal IV and captures Augustgrad. Just as DuGalle corners Arcturus Mengsk, Jim Raynor arrives aboard the Hyperion alongside Protoss ships and rescues his hated enemy Mengsk through a warp gate to Aiur — because Earth's conquest poses an even greater immediate threat.",
+        "Pursuing Raynor and Mengsk onto Aiur, UED forces nearly capture both before a sudden Zerg ambush — suspiciously enabled when Duran abandons his post — allows Raynor, Fenix, and Mengsk to slip away.",
+        "The Tragedy of Braxis: Duran feeds DuGalle fabricated evidence that Stukov has gone rogue with the Psi Disrupter. Trusting Duran over his oldest friend, DuGalle orders Duran to eliminate Stukov. Duran shoots Stukov mortally and flees, revealing himself as an infested agent of Kerrigan before disappearing.",
+        "Dying, Stukov exposes Duran's treachery over comms and begs DuGalle to protect the Psi Disrupter. Devastated by guilt, DuGalle secures the device, deploys its scrambling signal across Char, and uses neuro-stim drugs to enslave the infant Overmind — briefly making Earth the undisputed master of the Koprulu Sector."
+      ],
+      "vi": [
+        "Sau hai thế kỷ âm thầm theo dõi các thuộc địa lưu đày, chính quyền chuyên chế UED trên Trái Đất tung Hạm Đội Viễn Chinh khổng lồ do Đô Đốc Gerard DuGalle và người bạn tri kỷ Phó Đô Đốc Alexei Stukov chỉ huy. Mục tiêu: lật đổ Arcturus Mengsk, bình định Koprulu Sector và bắt sống Overmind mới để dùng Zerg khống chế Protoss.",
+        "Trên Braxis, UED chiêu mộ chiến binh kháng chiến cũ Samir Duran (thực chất là tay sai biến hình của Amon) và đột kích xưởng đóng tàu Dylar IV của Dominion, chiếm đoạt hạm đội chiến hạm và đánh bại Tướng Edmund Duke.",
+        "Trên phế tích Tarsonis, Stukov và Duran tìm thấy Psi Disrupter thất lạc của Liên Bang — cỗ máy có thể gây nhiễu hoàn toàn mạng tâm trí bầy đàn Zerg. Duran thuyết phục DuGalle phá hủy nó, nhưng Stukov nhìn ra giá trị chiến lược tối thượng và bí mật đưa nó về Braxis tái thiết.",
+        "UED tấn công Korhal IV và chiếm lĩnh Augustgrad. Đúng lúc DuGalle dồn ép Arcturus Mengsk vào chân tường, Jim Raynor lái Hyperion cùng tàu Protoss lao vào giải cứu kẻ thù truyền kiếp Mengsk qua cổng dịch chuyển tới Aiur — bởi ách thống trị của Trái Đất là mối họa cấp bách hơn.",
+        "Truy đuổi Raynor và Mengsk tới Aiur, quân UED suýt bắt được cả hai trước khi một đòn phục kích Zerg bất ngờ — xảy ra đúng lúc Duran bỏ vị trí đầy khả nghi — giúp Raynor, Fenix và Mengsk tẩu thoát.",
+        "Bi Kịch Trên Braxis: Duran đưa cho DuGalle bằng chứng giả rằng Stukov phản bội và tự chiếm giữ Psi Disrupter. Tin kẻ lạ hơn bạn thân suốt đời, DuGalle hạ lệnh cho Duran thủ tiêu Stukov. Duran bắn trọng thương Stukov rồi lộ mặt là tay sai nhiễm Zerg của Kerrigan trước khi biến mất.",
+        "Trước lúc trút hơi thở cuối, Stukov vạch trần âm mưu Duran qua bộ đàm và khẩn cầu DuGalle bảo vệ Psi Disrupter. Đau đớn tột cùng vì hối hận, DuGalle giữ lấy thiết bị, phát sóng gây nhiễu khắp Char và tiêm thuốc thần kinh khống chế Overmind non trẻ — đưa Trái Đất lên đỉnh cao quyền lực ngắn ngủi tại Koprulu Sector."
+      ]
+    },
+    "characters": ["gerard-dugalle", "alexei-stukov", "samir-duran-narud", "arcturus-mengsk", "jim-raynor", "edmund-duke", "fenix-talandar"],
+    "location": "Braxis, Tarsonis, Korhal IV, Aiur & Char"
+  },
+  {
+    "id": "bw-ep6-queen-of-blades",
+    "name": {
+      "en": "Brood War Ep. VI: Queen of Blades — Kerrigan's Triumph & Dark Origin",
+      "vi": "Brood War Hồi VI: Queen of Blades — Đỉnh Cao Của Kerrigan & Dark Origin"
+    },
+    "date": "2501",
+    "era": "brood-war",
+    "game": "Brood War Ep. VI",
+    "description": {
+      "en": "Sarah Kerrigan executes a masterclass in Machiavellian warfare: allying with Raynor, Fenix, and Mengsk to break the UED, betraying and killing Fenix and Duke, forcing Zeratul to mercy-kill corrupted Matriarch Raszagal, and annihilating all three rival fleets over Char — while Zeratul uncovers Samir Duran's secret Hybrid laboratory in Dark Origin.",
+      "vi": "Sarah Kerrigan thực hiện màn thao túng chính trị tàn nhẫn bậc nhất: liên minh với Raynor, Fenix và Mengsk đánh gục UED, phản bội sát hại Fenix và Duke, ép Zeratul tự tay kết liễu Nữ Tộc Trưởng Raszagal bị tha hóa, rồi nghiền nát cả ba hạm đội đối địch trên quỹ đạo Char — trong khi Zeratul phát hiện phòng thí nghiệm Hybrid bí mật của Samir Duran trong Dark Origin."
+    },
+    "storyBeats": {
+      "en": [
+        "Stripped of most of the Swarm by the UED's Psi Disrupter, Sarah Kerrigan (aided by infested Samir Duran) pitches an audacious alliance of necessity to Jim Raynor, Fenix, and even her sworn enemy Arcturus Mengsk: unite to smash Earth's empire, or all perish separately.",
+        "Reluctantly agreeing, Mengsk supplies Psi Emitters to rebuild Kerrigan's broods, Fenix raids Kel-Morian resources on Moria, and the coalition storms Braxis to shatter the Psi Disrupter — freeing Kerrigan's broods across the sector.",
+        "With Kerrigan's aid, Mengsk retakes Korhal IV from the UED. Then, at the moment of victory, Kerrigan springs her merciless betrayal: Zerg broods ambush the resting Dominion and Protoss camps overnight, slaughtering General Edmund Duke aboard Norad III and murdering Fenix.",
+        "Furious and devastated by his best friend's death, Jim Raynor swears over comms that he will one day be the man who kills Sarah Kerrigan — a vow that will haunt him for years.",
+        "To kill the UED's captive second Overmind permanently, Kerrigan needs Dark Templar power. She raids Shakuras, abducts her mind-controlled puppet Matriarch Raszagal, and blackmails Zeratul into leading his Dark Templar onto Char to slay the new Overmind.",
+        "After the second Overmind dies, Zeratul rescues Raszagal — only to realize Kerrigan's corruption has irreversibly hollowed out her mind. To spare her eternal enslavement, Zeratul strikes Raszagal down with his own warp blade; in her dying clarity, she blesses him and names him leader of the Nerazim. Kerrigan cruelly spares Zeratul so he must live with the guilt.",
+        "Secret Mission (Dark Origin): Searching for Artanis on a shadowed moon, Zeratul stumbles into a hidden stasis facility containing monstrous Protoss–Zerg Hybrids. Samir Duran appears, revealing he does not serve Kerrigan at all, but 'a far greater power' sleeping for countless ages — planting the apocalyptic seed of StarCraft II.",
+        "Battle of the Orbital Platform over Char: The surviving fleets of the UED (DuGalle), Terran Dominion (Mengsk), and Protoss (Artanis) converge simultaneously to stop Kerrigan. Outnumbered three-to-one, Kerrigan outmaneuvers and crushes all three fleets. Writing a final tragic letter to his wife Helena, Admiral DuGalle shoots himself aboard the Aleksander as Kerrigan's Zerg wipe out every UED ship before it can reach Earth. Sarah Kerrigan stands alone as undisputed Queen of Blades."
+      ],
+      "vi": [
+        "Mất phần lớn Bầy Đàn vì Psi Disrupter của UED, Sarah Kerrigan (cùng Samir Duran nhiễm Zerg) đưa ra đề nghị liên minh sinh tử táo bạo với Jim Raynor, Fenix và thậm chí kẻ thù không đội trời chung Arcturus Mengsk: hợp lực đập tan đế quốc Trái Đất, hoặc lần lượt diệt vong.",
+        "Miễn cưỡng chấp thuận, Mengsk cung cấp Psi Emitter giúp Kerrigan gom lại bầy Zerg, Fenix đột kích tài nguyên trên Moria, và cả liên minh đánh úp Braxis phá hủy Psi Disrupter — giải phóng quyền kiểm soát Zerg cho Kerrigan.",
+        "Nhờ Kerrigan hỗ trợ, Mengsk giành lại Korhal IV từ tay UED. Ngay khi chiến thắng vừa ngã ngũ, Kerrigan tung cú phản bội máu lạnh: bầy Zerg tập kích doanh trại Dominion và Protoss trong đêm, tiêu diệt Tướng Edmund Duke trên kỳ hạm Norad III và sát hại Fenix.",
+        "Đau đớn và căm phẫn tột độ trước cái chết của người bạn thân nhất, Jim Raynor gầm lên lời thề qua liên lạc rằng một ngày anh sẽ là người tự tay kết liễu Sarah Kerrigan — lời thề ám ảnh anh suốt nhiều năm.",
+        "Để giết vĩnh viễn Overmind thứ hai bị UED giam giữ, Kerrigan cần sức mạnh Dark Templar. Cô tập kích Shakuras, bắt cóc con rối Raszagal và ép Zeratul dẫn Dark Templar xuống Char hạ sát Overmind mới.",
+        "Sau khi Overmind thứ hai chết, Zeratul giải cứu Raszagal — nhưng bàng hoàng nhận ra sự tha hóa của Kerrigan đã hủy hoại tâm trí bà vĩnh viễn. Để giải thoát bà khỏi kiếp nô lệ, Zeratul đớn đau dùng lưỡi kiếm tự tay kết liễu Raszagal; trong khoảnh khắc tỉnh táo cuối cùng, bà chúc phúc và trao trọng trách Nerazim cho ông. Kerrigan tàn nhẫn tha mạng để Zeratul sống trong dằn vặt.",
+        "Màn Bí Mật (Dark Origin): Trong lúc tìm Artanis trên một mặt trăng tăm tối, Zeratul tình cờ phát hiện phòng thí nghiệm tĩnh chứa những quái vật Hybrid lai Protoss–Zerg. Samir Duran hiện thân, tiết lộ hắn chưa từng phục vụ Kerrigan mà phụng sự 'một quyền năng vĩ đại hơn gấp bội' đã ngủ yên hàng thiên niên kỷ — gieo hạt mầm tận thế cho StarCraft II.",
+        "Trận Chiến Quỹ Đạo Trên Char: Các hạm đội còn lại của UED (DuGalle), Đế Chế Terran (Mengsk) và Protoss (Artanis) cùng hội tụ để tiêu diệt Kerrigan. Đối đầu ba phe cùng lúc, Kerrigan dùng mưu lược nghiền nát cả ba hạm đội. Viết bức thư tuyệt mệnh đầy xót xa gửi vợ Helena, Đô Đốc DuGalle tự sát trên kỳ hạm Aleksander khi bầy Zerg xóa sổ toàn bộ tàu UED trước khi kịp trở về Trái Đất. Sarah Kerrigan đứng trên đỉnh vinh quang đen tối với ngôi vị Nữ Hoàng Lưỡi Kiếm độc tôn."
+      ]
+    },
+    "characters": ["sarah-kerrigan", "jim-raynor", "fenix-talandar", "arcturus-mengsk", "edmund-duke", "zeratul", "artanis", "gerard-dugalle", "samir-duran-narud"],
+    "location": "Braxis, Korhal IV, Shakuras & Char"
+  },
+  {
+    "id": "enslavers-dark-vengeance",
+    "name": {
+      "en": "Enslavers II: Dark Vengeance — Ulrezaj's Insurrection",
+      "vi": "Enslavers II: Dark Vengeance — Cuộc Nổi Loạn Của Ulrezaj"
+    },
+    "date": "2501",
+    "era": "brood-war",
+    "game": "Enslavers II",
+    "description": {
+      "en": "Radical Nerazim extremist Ulrezaj rejects the Khalai refugees living on Shakuras, allying with smuggler Alan Schezar's EMP technology and Zerg broods to wipe them out. Fusing with fanatical followers into a terrifying Dark Archon, Ulrezaj is defeated by loyal Protoss forces — but escapes into the shadows to return in The Dark Templar Saga.",
+      "vi": "Kẻ cực đoan Nerazim Ulrezaj căm ghét người Khalai tị nạn trên Shakuras, bắt tay công nghệ EMP của tay buôn lậu Alan Schezar và các bầy Zerg hòng xóa sổ họ. Hợp thể cùng tín đồ thành một Dark Archon kinh hoàng, Ulrezaj bị lực lượng Protoss trung thành đánh bại — nhưng tẩu thoát vào bóng tối để tái xuất trong The Dark Templar Saga."
+    },
+    "characters": ["ulrezaj", "zeratul"],
+    "location": "Shakuras & Ehlna"
+  },
+  {
+    "id": "ghost-nova-spectres",
+    "name": {
+      "en": "Ghost: Nova & Spectres — The Ghost Academy & Project Shadowblade",
+      "vi": "Ghost: Nova & Spectres — Học Viện Ghost & Dự Án Shadowblade"
+    },
+    "date": "2500–2503",
+    "era": "interbellum",
+    "game": "Ghost: Nova / Spectres",
+    "description": {
+      "en": "Expanded-universe espionage novels chronicling November 'Nova' Terra's survival after her aristocratic family is slaughtered during the Fall of Tarsonis, her involuntary psychic blast, and her mind-wiped induction into the Dominion Ghost Academy alongside Gabriel Tosh. Uncovering Mengsk's brutal terrazine-enhanced Project Shadowblade, Tosh defects to found the rogue Spectres while Nova becomes the Dominion's premier Ghost assassin.",
+      "vi": "Các tiểu thuyết gián điệp vũ trụ mở rộng kể về hành trình sống sót của November 'Nova' Terra sau khi gia đình quý tộc bị thảm sát lúc Tarsonis sụp đổ, vụ bùng nổ tâm linh vô thức của cô và quãng thời gian bị xóa ký ức tại Học Viện Ghost của Dominion cùng Gabriel Tosh. Phát hiện tội ác Dự Án Shadowblade dùng khí terrazine của Mengsk, Tosh đào ngũ lập phe Spectre còn Nova trở thành sát thủ Ghost số một của Đế Chế."
+    },
+    "characters": ["nova-terra", "gabriel-tosh", "arcturus-mengsk"],
+    "location": "Tarsonis & Dominion Ghost Academy"
+  },
+  {
+    "id": "dark-templar-saga",
+    "name": {
+      "en": "The Dark Templar Saga — Jake Ramsey, Preserver Zamara & Ulrezaj",
+      "vi": "Bộ Ba Dark Templar — Jake Ramsey, Preserver Zamara & Ulrezaj"
+    },
+    "date": "2503",
+    "era": "interbellum",
+    "game": "Dark Templar Saga (Novels)",
+    "description": {
+      "en": "Christie Golden's canonical trilogy (Firstborn, Shadow Hunters, Twilight) bridging Brood War and StarCraft II. Human archaeologist Jake Ramsey absorbs the consciousness of dying Protoss Preserver Zamara, triggering a galactic manhunt involving Crown Prince Valerian Mengsk, Zeratul, and the seven-soul Dark Archon Ulrezaj.",
+      "vi": "Bộ ba tiểu thuyết chính sử của Christie Golden (Firstborn, Shadow Hunters, Twilight) nối liền Brood War và StarCraft II. Nhà khảo cổ nhân loại Jake Ramsey tiếp nhận ý thức của Protoss Preserver hấp hối Zamara, châm ngòi cuộc truy đuổi xuyên thiên hà có Hoàng Thái Tử Valerian Mengsk, Zeratul và Dark Archon bảy linh hồn Ulrezaj."
+    },
+    "storyBeats": {
+      "en": [
+        "Firstborn: Crown Prince Valerian Mengsk secretly funds xenoarchaeologist Jake Ramsey to investigate a newly discovered Xel'Naga temple on the planet Nemaka, hoping Xel'Naga relics will earn his father Arcturus's respect and reveal cosmic truths.",
+        "Deep within the ruins, Ramsey encounters Zamara — an ancient, dying Protoss Preserver holding thousands of years of Protoss memory, including the true history of the Xel'Naga, the Aeon of Strife, and Adun's sacrifice. To prevent her memories from perishing, Zamara transfers her consciousness into Ramsey's human mind.",
+        "Sharing a brain with an ancient alien slowly begins killing Ramsey while flooding him with Protoss knowledge. Hunted simultaneously by Dominion agents, Valerian's mercenaries, and Zerg swarms drawn to Zamara's psionic resonance, Ramsey flees alongside tough smuggler-bodyguard Rosemary Dahl.",
+        "Shadow Hunters: Ramsey and Zamara journey to devastated Aiur to locate a sacred crystal capable of extracting Zamara safely. There they discover a secret enclave of stranded Protoss survivors — and learn that the seven-soul Dark Archon Ulrezaj is manipulating rogue Terrans, Zerg, and early Tal'darim zealots to steal Xel'Naga power.",
+        "Meanwhile, Zeratul — wandering in self-imposed exile since Brood War — crosses paths with Ramsey and Zamara, gaining vital clues about Xel'Naga prophecies and the coming Hybrid shadow.",
+        "Twilight: The chase converges on the ancient moon Ehlna (vault of the Alysaar memory crystals). Ulrezaj launches a cataclysmic assault seeking to absorb Zamara's vast psychic archive and wipe out the Khalai forever.",
+        "With aid from Valerian Mengsk (who chooses conscience over blind obedience to his father), Rosemary Dahl, and Protoss allies, Ramsey turns the crystal vault against Ulrezaj — trapping the monstrous seven-soul Dark Archon inside an unbreakable stasis crystal.",
+        "Significance: Zamara's consciousness is safely extracted into a crystal matrix, saving Jake Ramsey's life. Valerian Mengsk's exposure to Xel'Naga lore directly inspires him to fund the Moebius Foundation to assemble the Keystone — setting the stage for StarCraft II: Wings of Liberty."
+      ],
+      "vi": [
+        "Firstborn: Hoàng Thái Tử Valerian Mengsk bí mật tài trợ nhà khảo cổ Jake Ramsey điều tra một ngôi đền Xel'Naga mới phát hiện trên hành tinh Nemaka, hy vọng các thánh vật Xel'Naga sẽ giúp anh chứng tỏ bản thân trước cha là Arcturus và khám phá chân lý vũ trụ.",
+        "Sâu trong phế tích, Ramsey gặp Zamara — một Protoss Preserver cổ đại đang hấp hối lưu giữ hàng nghìn năm ký ức chủng tộc, gồm cả lịch sử thật về Xel'Naga, Kỷ Nguyên Hỗn Loạn và sự hy sinh của Adun. Để ký ức không mai một, Zamara truyền ý thức mình vào tâm trí con người của Ramsey.",
+        "Chia sẻ não bộ với một cổ nhân ngoài hành tinh dần bào mòn sinh mạng Ramsey đồng thời tuôn trào tri thức Protoss. Bị truy lùng cùng lúc bởi mật vụ Dominion, lính đánh thuê của Valerian và Zerg bị thu hút bởi sóng tâm linh của Zamara, Ramsey chạy trốn cùng nữ vệ sĩ gan góc Rosemary Dahl.",
+        "Shadow Hunters: Ramsey và Zamara tiến vào hành tinh đổ nát Aiur để tìm tinh thể thiêng tách Zamara ra an toàn. Tại đây họ phát hiện nhóm Protoss sống sót bị kẹt lại — và biết Dark Archon bảy linh hồn Ulrezaj đang thao túng đám Terran lưu manh, Zerg và phe Tal'darim sơ khai để đoạt sức mạnh Xel'Naga.",
+        "Cùng lúc đó, Zeratul — đang tự lưu đày từ sau Brood War — chạm mặt Ramsey và Zamara, thu được manh mối sống còn về lời tiên tri Xel'Naga và bóng tối Hybrid đang tới.",
+        "Twilight: Cuộc rượt đuổi hội tụ tại mặt trăng cổ Ehlna (kho lưu giữ tinh thể ký ức hội Alysaar). Ulrezaj tung đòn tấn công hủy diệt hòng nuốt trọn kho ký ức của Zamara và xóa sổ người Khalai mãi mãi.",
+        "Với sự giúp sức từ Valerian Mengsk (người chọn lương tri thay vì mù quáng phục tùng cha), Rosemary Dahl và đồng minh Protoss, Ramsey đảo ngược kho tinh thể chống lại Ulrezaj — phong ấn tên Dark Archon bảy linh hồn trong một tinh thể tĩnh bất khả xâm phạm.",
+        "Ý nghĩa: Ý thức Zamara được chuyển an toàn vào ma trận tinh thể, cứu sống Jake Ramsey. Việc tiếp xúc với bí mật Xel'Naga trực tiếp thôi thúc Valerian Mengsk tài trợ Tổ Chức Moebius truy tìm Keystone — mở đường cho StarCraft II: Wings of Liberty."
+      ]
+    },
+    "characters": ["jake-ramsey", "valerian-mengsk", "ulrezaj", "zeratul", "vorazun", "arcturus-mengsk"],
+    "location": "Nemaka, Aiur, Shakuras & Ehlna"
+  },
+  {
+    "id": "sc2-wol",
+    "name": {
+      "en": "Wings of Liberty — Raynor's Rebellion, the Keystone & Battle of Char",
+      "vi": "Wings of Liberty — Cuộc Nổi Dậy Của Raynor, Keystone & Trận Chiến Char"
+    },
+    "date": "2504",
+    "era": "second-great-war",
+    "game": "SC2: Wings of Liberty",
+    "description": {
+      "en": "After four years of silence, the Zerg Swarm erupts across Dominion space. Jim Raynor reunites with old outlaw friend Tychus Findlay to recover Xel'Naga artifacts, exposes Mengsk's Tarsonis crimes, receives Zeratul's apocalyptic prophecy, allies with Crown Prince Valerian Mengsk, and invades Char to restore Sarah Kerrigan's humanity.",
+      "vi": "Sau bốn năm im lặng, Bầy Đàn Zerg bất ngờ tràn khắp không gian Đế Chế. Jim Raynor tái hợp chiến hữu cũ Tychus Findlay đi thu thập cổ vật Xel'Naga, vạch trần tội ác Tarsonis của Mengsk, nhận lời tiên tri tận thế từ Zeratul, liên minh cùng Hoàng Thái Tử Valerian Mengsk và tiến công Char để trả lại nhân tính cho Sarah Kerrigan."
+    },
+    "storyBeats": {
+      "en": [
+        "2504 — Four years after the Brood War: Haunted by guilt over Fenix and Kerrigan, Jim Raynor drinks in Joeyray's Bar on Mar Sara while Matt Horner struggles to keep Raynor's Raiders afloat. Suddenly, Raynor's old outlaw partner Tychus Findlay — newly freed from New Folsom prison inside a permanently locked CMC suit — arrives with a lucrative contract from the Moebius Foundation to retrieve ancient Xel'Naga artifacts.",
+        "Simultaneously, Sarah Kerrigan's Zerg Swarm breaks four years of silence and invades Dominion worlds, hunting the very same Xel'Naga artifacts. Raynor sparks an open rebellion on Mar Sara and evacuates aboard the Hyperion.",
+        "Across the sector, Raynor's Raiders race both Kerrigan and Tal'darim guardians to collect the five pieces of the Xel'Naga Keystone. Along the way, Raynor aids colonists (saving Haven from Purifier sterilization in canon) and sides with Gabriel Tosh over Ghost Nova Terra to liberate imprisoned Spectres from New Folsom prison.",
+        "Exposing the Tyrant: Matt Horner and Raynor raid a Dominion adjutant archive on Tarsonis, recovering Arcturus Mengsk's original recording ordering the Psi Emitter deployment on Tarsonis. Hijacking the UNN broadcast tower on Korhal, Raynor airs Mengsk's confession across the galaxy, triggering massive civil unrest.",
+        "Zeratul's Prophecy: Zeratul secretly boards the Hyperion and hands Raynor an Ihan Crystal containing his visions from the Overmind's corpse and Ulaan. Through the crystal, Raynor witnesses a horrifying alternate future ('In Utter Darkness') where Amon's Hybrids exterminate the galaxy because Kerrigan died too soon — and learns the Overmind created Kerrigan specifically to defy Amon.",
+        "The Unlikely Alliance: Moebius Foundation's secret patron reveals himself — Crown Prince Valerian Mengsk. Despite Tychus's cynicism and Horner's shock, Valerian proves the completed Keystone can purge Kerrigan's Zerg infestation and offers half the Dominion fleet to invade Char.",
+        "Invasion of Char: Raynor's Raiders and Valerian's Dominion armada (led by General Horace Warfield) fight a brutal meat-grinder campaign across Char's volcanic surface to reach Kerrigan's primary hive cluster and defend the charging Keystone.",
+        "Redemption & Heartbreak: The Keystone unleashes a massive psionic nova that vaporizes nearby Zerg and strips away Kerrigan's infestation, leaving Sarah Kerrigan human once more. In the quiet cavern, Arcturus Mengsk activates Tychus Findlay's secret kill-switch deal — ordering Tychus to shoot Kerrigan in exchange for his freedom. Tychus raises his rifle; Raynor blocks the shot and reluctantly executes his oldest friend, carrying the human Sarah Kerrigan out into the daylight."
+      ],
+      "vi": [
+        "Năm 2504 — Bốn năm sau Brood War: Dằn vặt vì Fenix và Kerrigan, Jim Raynor chìm trong men rượu tại Joeyray's Bar trên Mar Sara trong khi Matt Horner gồng gánh duy trì Raynor's Raiders. Bất ngờ, chiến hữu cũ Tychus Findlay — vừa ra khỏi nhà tù New Folsom trong bộ giáp CMC khóa chết — xuất hiện mang theo hợp đồng hậu hĩnh từ Tổ Chức Moebius để truy tìm các cổ vật Xel'Naga.",
+        "Cùng lúc đó, Bầy Đàn Zerg của Sarah Kerrigan phá vỡ bốn năm im lặng và xâm lược các hành tinh Dominion, săn lùng chính những cổ vật Xel'Naga đó. Raynor châm ngòi nổi dậy trên Mar Sara rồi sơ tán lên chiến hạm Hyperion.",
+        "Khắp thiên hà, Raynor's Raiders chạy đua với cả Kerrigan lẫn vệ binh Tal'darim để thu thập năm mảnh Keystone Xel'Naga. Trên đường đi, Raynor giúp dân thuộc địa và theo chính sử đã chọn đứng về phía Gabriel Tosh thay vì Ghost Nova Terra để giải phóng các Spectre khỏi nhà tù New Folsom.",
+        "Vạch Trần Bạo Chúa: Matt Horner và Raynor đột kích kho dữ liệu Tarsonis, thu được bản ghi âm gốc Arcturus Mengsk ra lệnh đặt Psi Emitter hủy diệt Tarsonis. Chiếm đài phát sóng UNN trên Korhal, Raynor phát thẳng lời thú tội của Mengsk ra toàn thiên hà, làm rung chuyển Đế Chế.",
+        "Lời Tiên Tri Của Zeratul: Zeratul bí mật lên tàu Hyperion trao cho Raynor tinh thể Ihan chứa khải tượng ông đọc từ xác Overmind và đền Ulaan. Qua tinh thể, Raynor chứng kiến tương lai diệt vong ('In Utter Darkness') nơi quân Hybrid của Amon hủy diệt cả thiên hà vì Kerrigan chết quá sớm — và hiểu ra Overmind cố tình tạo Kerrigan để chống lại Amon.",
+        "Liên Minh Bất Ngờ: Nhà tài trợ bí mật đứng sau Tổ Chức Moebius lộ diện — chính là Hoàng Thái Tử Valerian Mengsk. Bất chấp sự hoài nghi, Valerian chứng minh Keystone hoàn chỉnh có thể giải nhiễm cho Kerrigan và điều nửa hạm đội Dominion cùng Raynor tiến công Char.",
+        "Cuộc Đổ Bộ Lên Char: Raynor's Raiders và hạm đội Dominion của Valerian (do Tướng Horace Warfield chỉ huy) trải qua chiến dịch đẫm máu trên bề mặt núi lửa Char để tiếp cận tổ chính của Kerrigan và bảo vệ Keystone nạp năng lượng.",
+        "Cứu Chuộc & Đớn Đau: Keystone phát xung tâm linh khổng lồ thiêu rụi Zerg quanh đó và gột sạch sự lây nhiễm, trả Sarah Kerrigan trở lại làm người. Trong hang động tĩnh lặng, Arcturus Mengsk kích hoạt giao kèo tử thần với Tychus Findlay — buộc Tychus bắn chết Kerrigan để đổi tự do. Tychus nâng súng; Raynor chắn đạn rồi đớn đau nổ súng kết liễu người bạn lâu năm, bế Sarah Kerrigan trở lại ánh sáng."
+      ]
+    },
+    "characters": ["jim-raynor", "sarah-kerrigan", "tychus-findlay", "matt-horner", "valerian-mengsk", "arcturus-mengsk", "zeratul", "gabriel-tosh", "nova-terra", "samir-duran-narud"],
+    "location": "Mar Sara, Tarsonis, Korhal IV, New Folsom & Char"
+  },
+  {
+    "id": "sc2-flashpoint",
+    "name": {
+      "en": "StarCraft II: Flashpoint — Flight from Char",
+      "vi": "StarCraft II: Flashpoint — Cuộc Đào Thoát Khỏi Char"
+    },
+    "date": "Late 2504 – Early 2505",
+    "era": "second-great-war",
+    "game": "Flashpoint (Novel)",
+    "description": {
+      "en": "Christie Golden's bridge novel picking up immediately after Wings of Liberty. Arcturus Mengsk ambushes Valerian's fleet over Char to execute his own son and Kerrigan. Raynor, Valerian, and newly human Sarah Kerrigan flee across Dominion space — uncovering lingering psychic fractures in Kerrigan's mind — before finding secret sanctuary inside an Umojan Protectorate research station.",
+      "vi": "Tiểu thuyết cầu nối của Christie Golden tiếp diễn ngay sau Wings of Liberty. Arcturus Mengsk phục kích hạm đội Valerian trên quỹ đạo Char hòng thủ tiêu cả con trai lẫn Kerrigan. Raynor, Valerian và Sarah Kerrigan vừa trở lại làm người phải chạy trốn khắp không gian Dominion — đối mặt những chấn thương tâm linh còn sót lại trong cô — trước khi tìm được nơi ẩn náu bí mật trong cơ sở nghiên cứu của Umojan Protectorate."
+    },
+    "characters": ["jim-raynor", "sarah-kerrigan", "valerian-mengsk", "matt-horner", "arcturus-mengsk"],
+    "location": "Char Orbit → Umojan Protectorate"
+  },
+  {
+    "id": "sc2-hots",
+    "name": {
+      "en": "Heart of the Swarm — Rebirth on Zerus & Fall of Arcturus Mengsk",
+      "vi": "Heart of the Swarm — Tái Sinh Trên Zerus & Sự Sụp Đổ Của Mengsk"
+    },
+    "date": "2505",
+    "era": "second-great-war",
+    "game": "SC2: Heart of the Swarm",
+    "description": {
+      "en": "After Dominion Ghost Nova captures Jim Raynor, Sarah Kerrigan rebuilds the Zerg Swarm, travels to primordial Zerus to become the Primal Queen of Blades free of Amon's corruption, exposes and kills Emil Narud's physical form with Alexei Stukov, rescues Raynor, and storms Korhal to execute Arcturus Mengsk.",
+      "vi": "Sau khi Ghost Nova của Dominion bắt giữ Jim Raynor, Sarah Kerrigan tái thiết Bầy Đàn Zerg, hành hương tới hành tinh nguyên thủy Zerus hóa thành Nữ Hoàng Lưỡi Kiếm Nguyên Thủy thoát khỏi ô uế Amon, cùng Alexei Stukov vạch trần và giết thân xác Emil Narud, giải cứu Raynor rồi công phá Korhal xử tử Arcturus Mengsk."
+    },
+    "storyBeats": {
+      "en": [
+        "Inside a secret Umojan Protectorate lab, Valerian Mengsk tests Sarah Kerrigan's residual psionic power while Jim Raynor urges her to leave vengeance behind. Suddenly, Ghost Nova Terra leads a massive Dominion assault on the facility. Kerrigan escapes with Valerian, but Raynor is captured — and Arcturus Mengsk broadcasts a false report claiming Raynor has been executed.",
+        "Consumed by grief and fury, Kerrigan links with Leviathan advisor Izsha and Evolution Master Abathur to reclaim the fractured Swarm. On Char, she defeats rebellious Broodmother Zagara (choosing to mentor her as an heir) and kills General Horace Warfield after his forces collapse.",
+        "On icy Kaldir, Kerrigan spawns Broodmother Niadra to wipe out a fleeing Protoss shuttle — losing contact afterward and inadvertently creating a rogue anti-Protoss menace that will resurface years later in Shadow Wars.",
+        "Pilgrimage to Zerus: Zeratul visits Kerrigan aboard her Leviathan and urges her to travel to the Zerg birthplace of Zerus rather than blindly re-enslaving herself to Amon's tainted hive power. On Zerus, Kerrigan awakens the Ancient One Zurvan, absorbs pure essence inside the first Spawning Pool, and emerges reborn as the Primal Queen of Blades — wielding immense power by her own free will, joined by Primal pack leader Dehaka.",
+        "Revenge & Revelation at Skygeirr: Mengsk taunts Kerrigan with proof Jim Raynor is still alive aboard the prison ship Moros. Before rescuing him, Kerrigan follows a psychic disturbance to Skygeirr Station — discovering Dr. Emil Narud (actually Samir Duran) using Hybrid labs and the energy siphoned from her by the Keystone on Char to resurrect Amon.",
+        "Joining forces with the newly freed, infested Alexei Stukov, Kerrigan shatters Skygeirr's temples and battles Narud face-to-face. Narud mocks her in both human and Queen of Blades forms before Kerrigan impales him — though Narud dies smiling, declaring Amon is already awake.",
+        "Rescue on the Moros: Kerrigan storms the Dominion prison vessel and frees Jim Raynor. Seeing her voluntarily transformed back into the Queen of Blades shatters Raynor's heart, straining their bond as he tells her they are done — yet he refuses to let her die alone.",
+        "Siege of Augustgrad: Kerrigan unleashes the Swarm upon Korhal IV, deliberately sparing civilian evacuation zones at Valerian's request. Raynor arrives with the Hyperion to back her final push into Mengsk's palace. Arcturus Mengsk ambushes Kerrigan with the Keystone, nearly killing her until Raynor bursts in and destroys the remote. Sarah Kerrigan vaporizes Arcturus Mengsk in psionic fire, ending his tyranny forever. Crowning Valerian as Emperor, Kerrigan reconciles tearfully with Raynor and departs into deep space to confront Amon."
+      ],
+      "vi": [
+        "Trong phòng thí nghiệm mật của Umojan Protectorate, Valerian Mengsk kiểm tra năng lực tâm linh còn lại của Sarah Kerrigan trong khi Jim Raynor khuyên cô buông bỏ thù hận. Bất ngờ, Ghost Nova Terra dẫn đội quân Dominion tập kích dữ dội. Kerrigan thoát ra cùng Valerian, nhưng Raynor bị bắt — và Arcturus Mengsk phát tin giả tuyên bố đã hành quyết Raynor.",
+        "Chìm trong đau đớn và phẫn nộ, Kerrigan kết nối với cố vấn Izsha trên Leviathan và Bậc Thầy Tiến Hóa Abathur để thu phục lại Bầy Đàn phân tán. Trên Char, cô khuất phục Broodmother nổi loạn Zagara (chọn đào tạo bà làm người kế vị) và hạ gục Tướng Horace Warfield.",
+        "Trên hành tinh băng Kaldir, Kerrigan sinh ra Broodmother Niadra để tiêu diệt một con tàu Protoss — rồi mất liên lạc, vô tình tạo nên mối họa diệt chủng Protoss hoang dã sẽ tái xuất nhiều năm sau trong Shadow Wars.",
+        "Hành Hương Tới Zerus: Zeratul tới gặp Kerrigan trên Leviathan và khuyên cô tìm về cội nguồn Zerg trên Zerus thay vì sa vào sức mạnh bầy đàn bị Amon vấy bẩn. Trên Zerus, Kerrigan đánh thức Cổ Thú Zurvan, hấp thụ tinh chất thuần khiết trong Hố Sinh Sản Đầu Tiên và tái sinh thành Nữ Hoàng Lưỡi Kiếm Nguyên Thủy — làm chủ sức mạnh khổng lồ bằng ý chí tự do, có thêm thủ lĩnh Primal Dehaka đồng hành.",
+        "Báo Thù & Sự Thật Tại Skygeirr: Mengsk khiêu khích Kerrigan bằng bằng chứng Jim Raynor còn sống trên tàu tù Moros. Trước khi giải cứu, Kerrigan lần theo dị thường tâm linh tới Trạm Skygeirr — phát hiện Tiến Sĩ Emil Narud (chính là Samir Duran) đang dùng phòng thí nghiệm Hybrid và nguồn năng lượng Keystone từng hút từ cô trên Char để hồi sinh Amon.",
+        "Bắt tay với Alexei Stukov nhiễm Zerg vừa thoát khỏi giam cầm, Kerrigan san phẳng các ngôi đền Skygeirr và quyết đấu trực diện Narud. Narud hóa hình chế nhạo cô trước khi bị Kerrigan đâm xuyên tim — nhưng hắn chết trong nụ cười đắc thắng, tuyên bố Amon đã thức tỉnh.",
+        "Giải Cứu Trên Tàu Moros: Kerrigan đột kích tàu tù Dominion giải thoát Jim Raynor. Nhìn thấy cô tự nguyện biến lại thành Nữ Hoàng Lưỡi Kiếm khiến Raynor đau đớn và rạn nứt sâu sắc — nhưng anh vẫn không thể bỏ mặc cô một mình.",
+        "Vây Hãm Augustgrad: Kerrigan tung Bầy Đàn công phá Korhal IV nhưng chủ động chừa đường sơ tán dân thường theo đề nghị của Valerian. Raynor lái Hyperion yểm trợ đòn tiến công cuối vào cung điện Mengsk. Arcturus Mengsk kích hoạt Keystone phục kích suýt giết Kerrigan, nhưng Raynor lao vào phá vỡ bộ điều khiển. Sarah Kerrigan thiêu rụi Arcturus Mengsk bằng lửa tâm linh, chấm dứt vĩnh viễn chế độ độc tài. Để Valerian lên ngôi Hoàng Đế, Kerrigan nghẹn ngào tạm biệt Raynor rồi dẫn Swarm tiến vào không gian sâu thẳm đối mặt Amon."
+      ]
+    },
+    "characters": ["sarah-kerrigan", "jim-raynor", "valerian-mengsk", "arcturus-mengsk", "nova-terra", "zagara", "abathur", "dehaka", "alexei-stukov", "samir-duran-narud", "niadra", "zeratul", "matt-horner"],
+    "location": "Umoja, Char, Kaldir, Zerus, Skygeirr Station & Korhal IV"
+  },
+  {
+    "id": "whispers-of-oblivion",
+    "name": {
+      "en": "Whispers of Oblivion — Zeratul's Final Warning",
+      "vi": "Whispers of Oblivion — Lời Cảnh Báo Cuối Cùng Của Zeratul"
+    },
+    "date": "Early 2506",
+    "era": "end-war",
+    "game": "Whispers of Oblivion",
+    "description": {
+      "en": "Prologue to Legacy of the Void: Zeratul infiltrates Moebius Corps facilities, discovering that Amon has enslaved human scientists into a fanatic cult producing Hybrids. Inside a collapsing Xel'Naga temple on Atrias, Zeratul hears the final fragment of the Xel'Naga prophecy — pointing directly to the Keystone and Ulnar — and races to warn Artanis before the invasion of Aiur.",
+      "vi": "Tiền truyện của Legacy of the Void: Zeratul xâm nhập các cơ sở Moebius Corps, phát hiện Amon đã tẩy não các nhà khoa học nhân loại thành giáo phái cuồng tín sản xuất Hybrid. Trong ngôi đền Xel'Naga đang sụp đổ trên Atrias, Zeratul nghe mảnh ghép cuối của lời tiên tri — chỉ thẳng tới Keystone và Ulnar — rồi tức tốc quay về cảnh báo Artanis trước cuộc đổ bộ Aiur."
+    },
+    "characters": ["zeratul", "amon", "ouros", "artanis"],
+    "location": "Atrias & Moebius Facilities"
+  },
+  {
+    "id": "sc2-lotv",
+    "name": {
+      "en": "Legacy of the Void — Fall of the Khala & Reclamation of Aiur",
+      "vi": "Legacy of the Void — Khala Sụp Đổ & Giải Phóng Aiur"
+    },
+    "date": "2506",
+    "era": "end-war",
+    "game": "SC2: Legacy of the Void",
+    "description": {
+      "en": "As Hierarch Artanis launches the Golden Armada to reclaim Aiur, Amon corrupts the Khala and seizes control of the Khalai. Saved by Zeratul's sacrifice, Artanis awakens the arkship Spear of Adun, unites Nerazim, Purifiers, and Alarak's Tal'darim, and returns to Aiur to sever the Khala and banish Amon back to the Void.",
+      "vi": "Đúng lúc Đại Thủ Lĩnh Artanis tung Hạm Đội Hoàng Kim giành lại Aiur, Amon tha hóa Khala và khống chế toàn bộ người Khalai. Được cứu nhờ sự hy sinh của Zeratul, Artanis đánh thức siêu tàu Spear of Adun, hợp nhất Nerazim, Purifiers và Tal'darim của Alarak rồi trở lại Aiur cắt đứt Khala và đày Amon về Hư Không."
+    },
+    "storyBeats": {
+      "en": [
+        "Reclamation Turned Nightmare: Hierarch Artanis leads the mighty Golden Armada onto Aiur to reclaim the Protoss homeworld. Zeratul arrives mid-assault warning of Amon's return — too late. Amon awakens and floods the Khala with Void corruption, instantly turning almost every Khalai warrior and Golden Armada warship into his mindless puppets.",
+        "Zeratul's Sacrifice: Enraged and possessed by Amon through the Khala, Artanis duels Zeratul to the death. Refusing to strike his student fatally, Zeratul takes a mortal blow to sever Artanis's nerve cords with his warp blade — freeing Artanis with his dying breath and whispering 'My life for Aiur.'",
+        "Awakening the Spear of Adun: Grief-stricken, Artanis joins Phase-Smith Karax and Nerazim survivors to launch the 74-kilometer ancient arkship Spear of Adun buried beneath Aiur, awakening millennia-old Grand Preserver Rohana (who refuses to cut her cords, allowing Amon to taunt them while she resists him).",
+        "Korhal & Shakuras: Artanis helps Emperor Valerian Mengsk, Jim Raynor, and Matt Horner defend Korhal IV from Moebius Corps to recover the Xel'Naga Keystone. On Shakuras, Matriarch Vorazun and Artanis realize Amon's Zerg broods are unstoppable and make the agonizing choice to overload the Xel'Naga Temple, detonating Shakuras itself to deny Amon a fortress.",
+        "Alliance at Ulnar: Following Zeratul's prophecy into the dimensional rift of Ulnar, Artanis discovers all the ancient Xel'Naga lie slaughtered by Amon. Ambushed by Hybrids, Artanis is forced to fight side-by-side with Sarah Kerrigan — forging an unprecedented Protoss–Zerg truce as they uncover the true Infinite Cycle.",
+        "Purifiers & Tal'darim: Seeking armies immune to the Khala, Artanis and Karax awaken the digitized consciousness of Fenix (who chooses his own identity as Talandar) and liberate the ancient robotic Purifiers on Cybros as free equals of the Daelaam. Simultaneously, Artanis aids cunning Fourth Ascendant Alarak on Slayn to defeat Highlord Ma'lash in Rak'Shir ritual combat, turning the entire Tal'darim Death Fleet against Amon.",
+        "Final Battle for Aiur: Returning to Aiur with Khalai, Nerazim, Purifiers, and Tal'darim united, Artanis destroys Amon's newly forged Hybrid host body. As Amon's spirit retreats into the Khala and hurls the corrupted Golden Armada against them, Artanis activates the Keystone to temporarily pull Amon out of the Khalai minds.",
+        "Severing the Chains: Across Aiur and the Golden Armada, Artanis calls upon every Khalai Protoss — including Grand Preserver Rohana — to sever their own nerve cords forever. Stripped of his anchor in the physical universe, Amon is violently banished back into the Void. Aiur is finally free, though Amon still waits beyond the veil."
+      ],
+      "vi": [
+        "Cuộc Giải Phóng Hóa Ác Mộng: Đại Thủ Lĩnh Artanis dẫn Hạm Đội Hoàng Kim hùng hậu đổ bộ Aiur để giành lại quê hương. Zeratul kịp đến giữa trận cảnh báo Amon trở lại — nhưng đã quá muộn. Amon thức tỉnh và bơm năng lượng Hư Không tha hóa Khala, lập tức biến gần như toàn bộ chiến binh Khalai và Hạm Đội Hoàng Kim thành con rối vô tri.",
+        "Sự Hy Sinh Của Zeratul: Bị Amon khống chế qua Khala, Artanis lao vào quyết tử với Zeratul. Từ chối kết liễu học trò, Zeratul chấp nhận nhận nhát chém chí mạng để đưa lưỡi kiếm cắt đứt dây thần kinh của Artanis — giải thoát anh trong hơi thở cuối cùng với câu nói 'Mạng sống tôi vì Aiur.'",
+        "Đánh Thức Spear of Adun: Đau thương nhưng kiên quyết, Artanis cùng Kỹ Sư Pha Karax và người Nerazim khởi động siêu tàu hòm cổ dài 74 km Spear of Adun chôn dưới lòng Aiur, đánh thức Đại Lưu Giữ Ký Ức cổ đại Rohana (người giữ lại dây thần kinh và kiên cường kháng cự tâm linh trước Amon).",
+        "Korhal & Shakuras: Artanis hỗ trợ Hoàng Đế Valerian Mengsk, Jim Raynor và Matt Horner bảo vệ Korhal IV trước Moebius Corps để thu hồi Keystone Xel'Naga. Tại Shakuras, Nữ Tộc Trưởng Vorazun và Artanis nhận thấy bầy Zerg của Amon không thể ngăn cản nên đưa ra quyết định đớn đau là kích nổ Đền Xel'Naga, hủy diệt chính Shakuras để chặn đứng Amon.",
+        "Liên Minh Tại Ulnar: Lần theo lời tiên tri Zeratul tới khe nứt không gian Ulnar, Artanis bàng hoàng thấy toàn bộ các Xel'Naga cổ đại đều đã bị Amon tàn sát. Bị Hybrid phục kích, Artanis buộc phải chiến đấu lưng tựa lưng với Sarah Kerrigan — thiết lập liên minh Protoss–Zerg lịch sử và khám phá chân tướng Chu Kỳ Vô Tận.",
+        "Purifiers & Tal'darim: Cần đội quân miễn nhiễm Khala, Artanis và Karax đánh thức ý thức số hóa của Fenix (người chọn tên mới là Talandar) và giải phóng đội quân cơ khí Purifiers tại Cybros với tư cách thành viên bình đẳng của Daelaam. Đồng thời, Artanis giúp Alarak trên Slayn hạ bệ Cao Lãnh Chúa Ma'lash trong trận quyết đấu Rak'Shir, xoay chuyển toàn bộ Hạm Đội Tử Thần Tal'darim chống Amon.",
+        "Trận Chiến Cuối Tại Aiur: Trở về Aiur với liên minh Khalai, Nerazim, Purifiers và Tal'darim, Artanis phá hủy thân xác vật chủ Hybrid mới đúc của Amon. Khi linh hồn Amon rút vào Khala điều khiển Hạm Đội Hoàng Kim phản công, Artanis kích hoạt Keystone tạm thời kéo Amon khỏi tâm trí người Khalai.",
+        "Cắt Đứt Xiềng Xích: Khắp Aiur và Hạm Đội Hoàng Kim, Artanis kêu gọi mọi người Khalai — bao gồm cả Rohana — tự tay cắt bỏ dây thần kinh mãi mãi. Mất hoàn toàn điểm neo trong thế giới vật chất, Amon bị trục xuất dữ dội trở lại Hư Không. Aiur cuối cùng được giải phóng, nhưng Amon vẫn còn tồn tại bên kia ranh giới."
+      ]
+    },
+    "characters": ["artanis", "zeratul", "vorazun", "karax", "rohana", "fenix-talandar", "alarak", "sarah-kerrigan", "jim-raynor", "valerian-mengsk", "matt-horner", "amon"],
+    "location": "Aiur, Korhal IV, Shakuras, Ulnar, Cybros & Slayn"
+  },
+  {
+    "id": "sc2-into-the-void",
+    "name": {
+      "en": "Into the Void (Epilogue) — Kerrigan's Ascension & End of the Cycle",
+      "vi": "Into the Void (Chương Kết) — Sự Thăng Hoa Của Kerrigan & Kết Thúc Chu Kỳ"
+    },
+    "date": "2506–2508",
+    "era": "end-war",
+    "game": "Into the Void (Epilogue)",
+    "description": {
+      "en": "Knowing Amon will inevitably return unless destroyed within the Void itself, Sarah Kerrigan summons Jim Raynor and Hierarch Artanis to Ulnar. Together, Terran, Protoss, and Zerg invade the Void, free the last benevolent Xel'Naga Ouros, and witness Kerrigan ascend as a Xel'Naga to obliterate Amon forever.",
+      "vi": "Biết Amon chắc chắn sẽ quay lại trừ khi bị diệt ngay trong Hư Không, Sarah Kerrigan triệu tập Jim Raynor và Đại Thủ Lĩnh Artanis tới Ulnar. Terran, Protoss và Zerg cùng tiến công vào Hư Không, giải thoát Xel'Naga thiện lương cuối cùng Ouros và chứng kiến Kerrigan thăng hoa thành Xel'Naga xóa sổ Amon vĩnh viễn."
+    },
+    "storyBeats": {
+      "en": [
+        "Summoned by a psychic call from within the Void, Sarah Kerrigan invites Jim Raynor's Dominion fleet and Hierarch Artanis's Daelaam to Ulnar. Recognizing that Amon can only be permanently killed inside the Void itself, all three species cross the dimensional rift together.",
+        "Deep within the Void, they discover the source of the call: Ouros, the last surviving benevolent Xel'Naga (who had appeared to Zeratul wearing Tassadar's face), imprisoned behind Void crystals guarded by Emil Narud.",
+        "Final Vengeance: Leading the assault on Narud's prison spire alongside Raynor and Artanis, Alexei Stukov confronts his murderer and torturer one last time — personally blasting Emil Narud into oblivion inside the Void, ending Amon's oldest servant forever.",
+        "The Heir of Two Purities: Freed from his prison, dying Ouros reveals that only a true Xel'Naga can kill Amon — and that Sarah Kerrigan alone embodies both Purity of Essence (reclaimed freely on Zerus) and Purity of Form (her transcendent Class-12 psionic mind). Despite Raynor's fear of losing her forever, Kerrigan chooses to accept Ouros's essence.",
+        "Ascension: While Raynor's Terrans, Artanis's Protoss, and Zagara's Zerg hold off apocalyptic waves of Void forces, Ouros merges his dying essence into Sarah Kerrigan. She ascends into a radiant golden Xel'Naga of pure cosmic energy.",
+        "Death of Amon: Backed by the combined fleets of all three races shattering Amon's Void crystals, the ascended Kerrigan unleashes a blinding blast of cosmic power that obliterates Amon permanently — freeing the universe from the Infinite Cycle forever.",
+        "Epilogue (2508): Two years later, Emperor Valerian Mengsk and Admiral Matt Horner rebuild a reformed Terran Dominion; Hierarch Artanis leads a united Daelaam rebuilding Aiur (while Alarak's Tal'darim depart independently); Overqueen Zagara inherits the Zerg Swarm on Char as lush new life mysteriously blooms across barren worlds.",
+        "Joeyray's Bar, Mar Sara: Sitting alone over a drink, Jim Raynor looks up to see Sarah Kerrigan standing in the doorway in human form, asking 'Hell, it's about time?' Leaving his marshal badge on the bar, Raynor walks out with her — and neither is ever seen again."
+      ],
+      "vi": [
+        "Được dẫn lối bởi tiếng gọi tâm linh từ Hư Không, Sarah Kerrigan mời hạm đội Dominion của Jim Raynor và Daelaam của Artanis tới Ulnar. Nhận thức rằng Amon chỉ có thể bị giết vĩnh viễn ngay trong Hư Không, cả ba chủng tộc lần đầu tiên cùng bước qua khe nứt không gian.",
+        "Sâu trong Hư Không, họ tìm thấy chủ nhân tiếng gọi: Ouros, Xel'Naga thiện lương cuối cùng còn sống sót (người từng hiện hình dưới khuôn mặt Tassadar dẫn dắt Zeratul), đang bị giam sau các tinh thể Hư Không do Emil Narud canh giữ.",
+        "Báo Thù Trọn Vẹn: Dẫn mũi tiến công vào ngọn tháp giam giữ cùng Raynor và Artanis, Alexei Stukov đối mặt kẻ sát hại và tra tấn mình lần cuối — tự tay bắn tan xác Emil Narud ngay trong Hư Không, chấm dứt vĩnh viễn tay sai lâu đời nhất của Amon.",
+        "Người Kế Thừa Hai Sự Thuần Khiết: Được giải thoát, Ouros đang hấp hối tiết lộ chỉ một Xel'Naga thực thụ mới giết được Amon — và chỉ Sarah Kerrigan hội tụ cả Thuần Khiết Bản Chất (giành lại tự do trên Zerus) lẫn Thuần Khiết Hình Hài (tâm linh cấp 12 siêu việt). Bất chấp nỗi sợ mất cô mãi mãi của Raynor, Kerrigan chấp nhận đón nhận tinh chất từ Ouros.",
+        "Thăng Hoa: Trong khi quân Terran của Raynor, Protoss của Artanis và Zerg của Zagara gồng mình chặn đứng biển quái vật Hư Không, Ouros truyền toàn bộ tinh chất cuối cùng vào Sarah Kerrigan. Cô thăng hoa thành một Xel'Naga vàng rực năng lượng vũ trụ.",
+        "Cái Chết Của Amon: Được hạm đội hợp lực của cả ba chủng tộc phá vỡ tinh thể bảo vệ của Amon, Xel'Naga Kerrigan tung luồng sức mạnh vũ trụ chói lòa xóa sổ hoàn toàn Amon — giải phóng vũ trụ khỏi Chu Kỳ Vô Tận mãi mãi.",
+        "Vĩ Thanh (2508): Hai năm sau, Hoàng Đế Valerian Mengsk và Đô Đốc Matt Horner tái thiết Đế Chế Terran cải cách; Đại Thủ Lĩnh Artanis dẫn dắt Daelaam thống nhất dựng lại Aiur (còn Tal'darim của Alarak rời đi độc lập); Nữ Hoàng Zagara kế thừa Bầy Đàn Zerg trên Char khi sự sống xanh tươi kỳ diệu nở rộ trên nhiều hành tinh hoang tàn.",
+        "Joeyray's Bar, Mar Sara: Ngồi một mình bên ly rượu, Jim Raynor ngước lên thấy Sarah Kerrigan đứng ngay khung cửa trong hình hài con người, khẽ hỏi 'Chẳng phải đã đến lúc rồi sao?'. Đặt chiếc huy hiệu cảnh sát trưởng lên quầy bar, Raynor bước đi cùng cô — và không ai còn thấy hai người nữa."
+      ]
+    },
+    "characters": ["sarah-kerrigan", "jim-raynor", "artanis", "ouros", "amon", "alexei-stukov", "samir-duran-narud", "zagara", "valerian-mengsk", "matt-horner", "alarak"],
+    "location": "Ulnar, The Void & Mar Sara"
+  },
+  {
+    "id": "nova-covert-ops",
+    "name": {
+      "en": "Nova Covert Ops — The Defenders of Man Conspiracy",
+      "vi": "Nova Covert Ops — Âm Mưu Defenders of Man"
+    },
+    "date": "2509–2510",
+    "era": "post-end-war",
+    "game": "Nova Covert Ops",
+    "description": {
+      "en": "Years after the End War, top Dominion Ghost Nova Terra wakes mind-wiped inside a black-ops facility run by the Defenders of Man. Recovering her memories with volatile aid from Highlord Alarak, Nova uncovers General Carolina Davis's Psi Emitter false-flag conspiracy to topple Emperor Valerian — executing Davis and going rogue aboard the Griffin.",
+      "vi": "Vài năm sau Cuộc Chiến Tận Thế, đặc vụ Ghost hàng đầu Nova Terra tỉnh dậy bị xóa ký ức trong căn cứ bí mật của Defenders of Man. Khôi phục trí nhớ với sự hợp tác đầy rủi ro cùng Cao Lãnh Chúa Alarak, Nova vạch trần âm mưu dùng Psi Emitter giả mạo của Tướng Carolina Davis nhằm lật đổ Hoàng Đế Valerian — hành quyết Davis rồi hoạt động độc lập trên tàu Griffin."
+    },
+    "storyBeats": {
+      "en": [
+        "Circa 2509: Emperor Valerian Mengsk's reformist Dominion faces bitter backlash from hardliners nostalgic for Arcturus's iron fist. A shadowy separatist movement called the Defenders of Man wins public sympathy by 'heroically' rescuing planets from sudden feral Zerg attacks.",
+        "Ghost Nova Terra awakens inside a secret Defenders of Man compound with her recent memories erased and branded a traitor by the Dominion. Escaping with fellow operative Reigel, she contacts Admiral Matt Horner and Emperor Valerian to clear her name.",
+        "Investigating a devastating feral Zerg attack on the resort world Tyrador IX, Nova discovers the chilling truth: the Defenders of Man are planting stolen Psi Emitters on civilian Dominion worlds to lure Zerg intentionally — repeating Arcturus Mengsk's Tarsonis atrocity to make Valerian look incompetent.",
+        "When the Defenders of Man steal terrazine to provoke the Tal'darim, Highlord Alarak's Death Fleet arrives burning for vengeance. Facing Tal'darim wrath, Nova strikes a perilous bargain with Alarak: she harvests terrazine to safely unlock her erased memories, identifying the hidden mastermind behind the conspiracy.",
+        "The Betrayer Unmasked: Nova's restored memories reveal that high-ranking Dominion General Carolina Davis is the secret leader of the Defenders of Man — and had personally ordered Nova's mind-wipe after Nova discovered the Psi Emitters.",
+        "Exposed, Davis abandons pretense and launches an open coup on Vardona while Alarak's Death Fleet descends to annihilate the Defenders of Man indiscriminately. Nova fights between both sides to protect innocent civilians and corner Davis.",
+        "Showdown with the Xanthos: Refusing to surrender, General Davis pilots the colossal experimental war-mech Xanthos against Nova's covert-ops forces. Nova destroys the Xanthos and captures Davis alive.",
+        "Defiance & Departure: Emperor Valerian orders Nova to bring Davis back for public trial, but Nova realizes political factions will shield Davis or turn her into a martyr. Defying Valerian's direct order, Nova executes Carolina Davis and departs aboard the covert vessel Griffin with her loyal crew — vowing to protect the Dominion from the shadows without ever being anyone's pawn again."
+      ],
+      "vi": [
+        "Khoảng năm 2509: Đế Chế cải cách của Hoàng Đế Valerian Mengsk vấp phải sự phản kháng dữ dội từ phe bảo thủ hoài niệm bàn tay sắt của Arcturus. Một tổ chức ly khai bí ẩn mang tên Defenders of Man chiếm được cảm tình dư luận nhờ liên tục 'anh hùng' giải cứu các hành tinh khỏi những đợt Zerg hoang dã tấn công bất ngờ.",
+        "Đặc vụ Ghost Nova Terra tỉnh dậy trong căn cứ mật của Defenders of Man với ký ức gần nhất bị xóa sạch và bị Dominion truy nã như kẻ phản bội. Trốn thoát cùng cộng sự Reigel, cô liên lạc với Đô Đốc Matt Horner và Hoàng Đế Valerian để minh oan.",
+        "Điều tra vụ Zerg tấn công thảm khốc vào hành tinh nghỉ dưỡng Tyrador IX, Nova phát hiện sự thật rợn người: Defenders of Man cố tình đặt Psi Emitter đánh cắp lên các hành tinh dân sự để dụ Zerg tới — lặp lại chính tội ác Tarsonis của Arcturus Mengsk nhằm bôi nhọ Valerian yếu kém.",
+        "Khi Defenders of Man cướp khí terrazine và khiêu khích phe Tal'darim, Hạm Đội Tử Thần của Cao Lãnh Chúa Alarak kéo đến đòi báo thù. Trước cơn thịnh nộ Tal'darim, Nova lập thỏa thuận đầy rủi ro với Alarak: thu thập terrazine giúp cô mở khóa ký ức bị xóa, lần ra kẻ chủ mưu đứng sau tất cả.",
+        "Vạch Mặt Kẻ Chủ Mưu: Ký ức phục hồi cho thấy chính nữ tướng cấp cao Dominion Carolina Davis là thủ lĩnh bí mật của Defenders of Man — và chính bà ta đã ra lệnh xóa ký ức Nova khi cô phát hiện các Psi Emitter.",
+        "Bị lộ tẩy, Davis phát động đảo chính công khai trên Vardona đúng lúc Hạm Đội Tử Thần của Alarak đổ xuống tàn sát không phân biệt. Nova phải chiến đấu kẹp giữa hai chiến tuyến để cứu dân thường và dồn ép Davis.",
+        "Quyết Đấu Cỗ Máy Xanthos: Không chịu đầu hàng, Tướng Davis đích thân lái siêu cơ giáp thử nghiệm Xanthos đối đầu lực lượng đặc nhiệm của Nova. Nova phá hủy Xanthos và bắt sống Davis.",
+        "Bất Tuân & Ra Đi: Hoàng Đế Valerian lệnh đưa Davis về xét xử công khai, nhưng Nova hiểu rõ các phe phái chính trị sẽ bao che hoặc biến bà ta thành biểu tượng tử vì đạo. Trái lệnh trực tiếp của Valerian, Nova nổ súng xử tử Carolina Davis rồi rời đi trên chiến hạm ngầm Griffin cùng đồng đội trung thành — thề sẽ bảo vệ Dominion từ bóng tối mà không bao giờ làm quân cờ của ai nữa."
+      ]
+    },
+    "characters": ["nova-terra", "carolina-davis", "valerian-mengsk", "matt-horner", "alarak"],
+    "location": "Tyrador IX, Jarban Minor, Korhal IV & Vardona"
+  },
+  {
+    "id": "post-war-evolution-shadow-wars",
+    "name": {
+      "en": "StarCraft: Evolution, Shadow Wars & Nature of the Beast — The Fragile Peace",
+      "vi": "StarCraft: Evolution, Shadow Wars & Nature of the Beast — Nền Hòa Bình Mong Manh"
+    },
+    "date": "2511–2512+",
+    "era": "post-end-war",
+    "game": "Evolution & Comics",
+    "description": {
+      "en": "The latest frontier of StarCraft canon: Overqueen Zagara's historic peace summit on Gystt is sabotaged by Abathur (StarCraft: Evolution); illegal Jorium mining on Adena awakens rogue Broodmother Niadra against Terrans and Protoss (Shadow Wars); and Nova Terra investigates Arcturus Mengsk's buried bioweapon vaults (Nature of the Beast).",
+      "vi": "Biên giới chính sử mới nhất của StarCraft: hội nghị hòa bình lịch sử của Nữ Hoàng Zagara trên Gystt bị Abathur phá hoại (StarCraft: Evolution); hoạt động khai mỏ Jorium phi pháp trên Adena đánh thức Broodmother hoang dã Niadra đụng độ Terran và Protoss (Shadow Wars); và Nova Terra điều tra kho vũ khí sinh học chôn giấu của Arcturus Mengsk (Nature of the Beast)."
+    },
+    "storyBeats": {
+      "en": [
+        "StarCraft: Evolution (2511, by Timothy Zahn): Seeking to lead the Zerg Swarm beyond endless conquest, Overqueen Zagara invites Emperor Valerian Mengsk and Hierarch Artanis to the dead world of Gystt — which her broods have miraculously bio-terraformed into a thriving paradise — proposing peaceful coexistence and planetary restoration.",
+        "Skeptical yet hopeful, Valerian and Artanis dispatch a joint Terran–Protoss scientific and diplomatic expedition (including former Ghost Tanya Caulfield) to inspect Gystt's ecosystem.",
+        "Violence erupts on Gystt when aggressive, never-before-seen engineered Zerg strains — including psychic Psyolisks and razor-sharp Adostra — ambush the delegation, nearly shattering the three-way truce and plunging the Koprulu Sector back into total war.",
+        "Abathur's Betrayal: Working alongside Zagara, the Terran–Protoss team unmasks the hidden saboteur — Evolution Master Abathur himself. Believing peace betrays Zerg biological nature (which requires endless struggle and assimilation to evolve), Abathur engineered the monsters secretly to ignite war. Exposed and outmaneuvered, Abathur escapes into deep space aboard a Leviathan, remaining an active threat.",
+        "Shadow Wars (War Chest Comics, post-2511): On the fringe mining planet Adena, a corrupt Dominion commander runs an unauthorized operation to harvest psionic Jorium ore, using cynical mercenary Elm (a prosthetic-armed veteran with latent psionics) and expendable grunts.",
+        "Deep inside Adena's caverns, the miners awaken an ancient nightmare: Broodmother Niadra — spawned by Kerrigan during Heart of the Swarm and severed from Zagara's Swarm, still obeying her sole unrevoked order to grow strong and exterminate all Protoss.",
+        "Protoss forces under Admiral Urun arrive to contain Niadra's feral brood, leading to desperate cave battles where Terran mercenaries and Protoss Templar reluctantly fight side-by-side — with Templar merging into Archons to hold the line as Niadra proves splinter Zerg broods remain a mortal peril.",
+        "Nature of the Beast (War Chest Comics): Following Shadow Wars, rogue Ghost Nova Terra teams up unexpectedly with disgraced UNN reporter Donny Vermillion to investigate secret, buried bioweapon facilities left behind by the late Emperor Arcturus Mengsk — showing that the Koprulu Sector's peace rests atop a powder keg of old sins and unresolved threats."
+      ],
+      "vi": [
+        "StarCraft: Evolution (2511, Timothy Zahn): Muốn đưa Bầy Đàn Zerg vượt khỏi vòng xoáy chinh phạt bất tận, Nữ Hoàng Zagara mời Hoàng Đế Valerian Mengsk và Đại Thủ Lĩnh Artanis tới hành tinh chết Gystt — nơi các bầy Zerg của bà vừa cải tạo sinh học thành thiên đường xanh tươi — để đề xuất chung sống hòa bình và phục hồi các hành tinh bị chiến tranh tàn phá.",
+        "Hoài nghi nhưng đầy hy vọng, Valerian và Artanis cử phái đoàn khoa học – ngoại giao hỗn hợp Terran–Protoss (gồm cựu Ghost Tanya Caulfield) xuống khảo sát hệ sinh thái Gystt.",
+        "Bạo lực bất ngờ bùng nổ trên Gystt khi các chủng Zerg đột biến hung dữ chưa từng xuất hiện — gồm Psyolisk có năng lực tâm linh và Adostra sắc bén — phục kích phái đoàn, suýt xé nát nền đình chiến ba bên và kéo Koprulu Sector trở lại chiến tranh tổng lực.",
+        "Sự Phản Bội Của Abathur: Phối hợp cùng Zagara, nhóm Terran–Protoss lật mặt kẻ chủ mưu ẩn giấu — chính là Bậc Thầy Tiến Hóa Abathur. Tin rằng hòa bình là sự phản bội bản chất tiến hóa của Zerg (vốn cần chiến tranh và hấp thụ không ngừng), Abathur bí mật chế tạo quái vật để châm ngòi xung đột. Bị vạch trần và đánh bại, Abathur trốn thoát vào không gian sâu trên một Leviathan, trở thành mối đe dọa còn bỏ ngỏ.",
+        "Shadow Wars (Truyện Tranh War Chest, sau 2511): Trên hành tinh khai mỏ biên giới Adena, một chỉ huy Dominion tham nhũng tổ chức khai thác trái phép khoáng sản tâm linh Jorium, điều động nữ lính đánh thuê từng trải Elm (mang cánh tay cơ khí và năng lực tâm linh tiềm ẩn) cùng các binh sĩ thí mạng.",
+        "Sâu trong các hang động Adena, nhóm thợ mỏ vô tình đánh thức cơn ác mộng: Broodmother Niadra — được Kerrigan sinh ra từ Heart of the Swarm và mất liên lạc với Swarm của Zagara, vẫn cuồng tín thi hành mệnh lệnh duy nhất chưa từng bị hủy là lớn mạnh và diệt sạch Protoss.",
+        "Lực lượng Protoss dưới quyền Đô Đốc Urun kéo tới ngăn chặn bầy Zerg hoang dã của Niadra, dẫn tới những trận chiến tuyệt vọng trong lòng đất nơi lính đánh thuê Terran và chiến binh Protoss miễn cưỡng hợp tác — nhiều Templar hợp thể thành Archon tử thủ, chứng minh các bầy Zerg ly khai vẫn là hiểm họa chí mạng.",
+        "Nature of the Beast (Truyện Tranh War Chest): Tiếp nối Shadow Wars, đặc vụ độc lập Nova Terra bất ngờ hợp tác với nhà báo thất sủng Donny Vermillion điều tra các phòng thí nghiệm vũ khí sinh học bí mật chôn giấu từ thời cố Hoàng Đế Arcturus Mengsk — cho thấy hòa bình tại Koprulu Sector vẫn đặt trên thùng thuốc súng của những tội lỗi cũ và mối họa chưa dứt."
+      ]
+    },
+    "characters": ["zagara", "abathur", "valerian-mengsk", "artanis", "niadra", "nova-terra", "matt-horner"],
+    "location": "Gystt, Adena & Dominion Fringe Worlds"
+  }
+]

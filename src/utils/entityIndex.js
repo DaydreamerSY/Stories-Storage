@@ -375,10 +375,10 @@ const STATIC_ENTITIES = [
 export function buildEntityMap(storyData) {
   const map = new Map();
 
-  // 1. Characters from storyData
+  // 1. Characters from storyData (full name + optional aliases)
   if (storyData?.characters) {
     storyData.characters.forEach((c) => {
-      map.set(c.name, {
+      const info = {
         type: 'character',
         icon: '👤',
         color: c.color,
@@ -386,13 +386,29 @@ export function buildEntityMap(storyData) {
         name: c.name,
         desc: c.bio,
         character: c, // full character object for rich tooltip
-      });
+      };
+      map.set(c.name, info);
+      if (Array.isArray(c.aliases)) {
+        c.aliases.forEach((alias) => {
+          if (alias && !map.has(alias)) {
+            map.set(alias, info);
+          }
+        });
+      }
     });
   }
 
-  // 2. Static entities
-  STATIC_ENTITIES.forEach((entity) => {
-    entity.names.forEach((name) => {
+  // 2. Story-specific entities (from entities.json) or legacy RE static list
+  const storyEntities =
+    Array.isArray(storyData?.entities) && storyData.entities.length > 0
+      ? storyData.entities
+      : storyData?.id === 'resident-evil'
+      ? STATIC_ENTITIES
+      : [];
+
+  storyEntities.forEach((entity) => {
+    (entity.names || []).forEach((name) => {
+      if (!name) return;
       map.set(name, {
         type: entity.type,
         icon: entity.icon,
@@ -409,18 +425,18 @@ export function buildEntityMap(storyData) {
 
 /**
  * Build a sorted array of entity names (longest first) and a regex
- * that matches any of them as whole words.
+ * that matches any of them as whole words (Unicode-aware).
  */
 export function buildEntityPattern(entityMap) {
   const names = [...entityMap.keys()].sort((a, b) => b.length - a.length);
+  if (!names.length) return { names: [], pattern: null };
 
   // Escape regex special chars, then join with | in a capture group
   const escaped = names.map((n) =>
     n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
   );
 
-  // Use word-boundary-aware pattern: allow match at word boundaries
-  // or after punctuation/space. Use global flag for splitByEntities.
-  const pattern = new RegExp(`(${escaped.join('|')})`, 'g');
+  // Unicode letter/number boundary guards prevent partial-word matches (e.g. "Char" inside "Character")
+  const pattern = new RegExp(`(?<![\\p{L}\\p{N}])(${escaped.join('|')})(?![\\p{L}\\p{N}])`, 'gu');
   return { names, pattern };
 }

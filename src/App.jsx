@@ -17,7 +17,11 @@ import './App.css';
  * Loads story data and renders the active view
  */
 export default function App() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const stories = useStore((s) => s.stories);
+  const setStories = useStore((s) => s.setStories);
+  const currentStoryId = useStore((s) => s.currentStoryId);
+  const setCurrentStoryId = useStore((s) => s.setCurrentStoryId);
   const storyData = useStore((s) => s.storyData);
   const setStoryData = useStore((s) => s.setStoryData);
   const activeTab = useStore((s) => s.activeTab);
@@ -30,17 +34,57 @@ export default function App() {
     document.documentElement.setAttribute('data-fontsize', fontSize);
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
-  // Load story data on mount — parallel fetch from split files, then merge into one object
+  // Load story manifest on mount
   useEffect(() => {
-    const base = import.meta.env.BASE_URL + 'data/resident-evil/';
+    fetch(import.meta.env.BASE_URL + 'data/stories.json')
+      .then((r) => r.json())
+      .then((list) => {
+        setStories(list);
+        if (list.length > 0 && !list.some((s) => s.id === currentStoryId)) {
+          setCurrentStoryId(list[0].id);
+        }
+      })
+      .catch((err) => console.error('Failed to load stories manifest:', err));
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Load active story data — parallel fetch from split files, then merge into one object
+  useEffect(() => {
+    if (!currentStoryId || stories.length === 0) return;
+    const storyMeta = stories.find((s) => s.id === currentStoryId);
+    if (!storyMeta) return;
+
+    let cancelled = false;
+    const base = `${import.meta.env.BASE_URL}data/${currentStoryId}/`;
     const files = ['meta', 'eras', 'characters', 'relationships', 'events', 'locations'];
 
-    Promise.all(files.map((f) => fetch(base + f + '.json').then((r) => r.json())))
-      .then(([meta, eras, characters, relationships, events, locations]) => {
-        setStoryData({ ...meta, eras, characters, relationships, events, locations });
+    const requests = files.map((f) => fetch(base + f + '.json').then((r) => r.json()));
+    if (storyMeta.hasEntitiesFile) {
+      requests.push(
+        fetch(base + 'entities.json')
+          .then((r) => (r.ok ? r.json() : []))
+          .catch(() => [])
+      );
+    }
+
+    Promise.all(requests)
+      .then(([meta, eras, characters, relationships, events, locations, entities = []]) => {
+        if (cancelled) return;
+        setStoryData({ ...meta, eras, characters, relationships, events, locations, entities });
       })
-      .catch((err) => console.error('Failed to load story data:', err));
-  }, [setStoryData]);
+      .catch((err) => console.error(`Failed to load story data for ${currentStoryId}:`, err));
+
+    return () => {
+      cancelled = true;
+    };
+  }, [currentStoryId, stories, setStoryData]);
+
+  // Update document title when active story or language changes
+  useEffect(() => {
+    if (storyData?.title) {
+      const title = storyData.title[i18n.language] || storyData.title.en;
+      document.title = `${title} — ${t('app.title')}`;
+    }
+  }, [storyData, i18n.language, t]);
 
   if (!storyData) {
     return (

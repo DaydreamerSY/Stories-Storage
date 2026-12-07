@@ -28,11 +28,9 @@ export default function StoryBeats() {
   const containerRef = useRef(null);
   const [activeGameId, setActiveGameId] = useState(null);
 
-  if (!storyData) return null;
-
-  const eras   = storyData.eras   || [];
-  const events = storyData.events || [];
-  const chars  = storyData.characters || [];
+  const eras   = useMemo(() => storyData?.eras   || [], [storyData]);
+  const events = useMemo(() => storyData?.events || [], [storyData]);
+  const chars  = useMemo(() => storyData?.characters || [], [storyData]);
 
   // Game nav items = events that have beats, in data order
   const gameNavItems = useMemo(() =>
@@ -95,6 +93,8 @@ export default function StoryBeats() {
     const btn = navRef.current.querySelector(`[data-id="${activeGameId}"]`);
     if (btn) btn.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
   }, [activeGameId]);
+
+  if (!storyData) return null;
 
   return (
     <div className="story-beats-container" ref={containerRef}>
