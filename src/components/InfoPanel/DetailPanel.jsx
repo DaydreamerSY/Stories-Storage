@@ -14,6 +14,10 @@ export default function DetailPanel() {
   const setPanelOpen = useStore((s) => s.setPanelOpen);
   const setSelectedNode = useStore((s) => s.setSelectedNode);
   const storyData = useStore((s) => s.storyData);
+  const graphMode = useStore((s) => s.graphMode);
+  const focusCharacterId = useStore((s) => s.focusCharacterId);
+  const enterFocusMode = useStore((s) => s.enterFocusMode);
+  const exitFocusMode = useStore((s) => s.exitFocusMode);
 
   if (!panelOpen || !selectedNode) return null;
 
@@ -29,9 +33,21 @@ export default function DetailPanel() {
   const getCharName = (id) =>
     storyData?.characters?.find((c) => c.id === id)?.name || id;
 
+  const isFocusedHere = graphMode === 'focus' && focusCharacterId === character.id;
+
   const handleClose = () => {
     setPanelOpen(false);
     setSelectedNode(null);
+  };
+
+  const handleSelectRelated = (otherId) => {
+    const targetChar = storyData?.characters?.find((c) => c.id === otherId);
+    if (!targetChar) return;
+    if (graphMode === 'focus') {
+      enterFocusMode(targetChar);
+    } else {
+      setSelectedNode(targetChar);
+    }
   };
 
   return (
@@ -73,6 +89,19 @@ export default function DetailPanel() {
             </span>
           </div>
         </div>
+      </div>
+
+      {/* Quick Focus Mode action */}
+      <div className="panel-actions">
+        {isFocusedHere ? (
+          <button className="panel-focus-btn is-active" onClick={exitFocusMode}>
+            ← {tr('graph.backToOverview')}
+          </button>
+        ) : (
+          <button className="panel-focus-btn" onClick={() => enterFocusMode(character)}>
+            🎯 {tr('graph.focusOnCharacter')} ({relationships.length} {tr('graph.connections')})
+          </button>
+        )}
       </div>
 
       {/* Biography */}
@@ -139,13 +168,14 @@ export default function DetailPanel() {
               return (
                 <div
                   key={i}
-                  className="panel-rel-item"
+                  className="panel-rel-item panel-rel-item--clickable"
                   style={{ borderLeftColor: relColor[rel.type] || '#6B7280' }}
+                  onClick={() => handleSelectRelated(otherId)}
                 >
                   <div className="rel-type" style={{ color: relColor[rel.type] }}>
                     {tr(`relationship.${rel.type}`, rel.type)}
                   </div>
-                  <div className="rel-target">{otherName}</div>
+                  <div className="rel-target">{otherName} →</div>
                   <div className="rel-desc">{t(rel.label, lang)}</div>
                 </div>
               );

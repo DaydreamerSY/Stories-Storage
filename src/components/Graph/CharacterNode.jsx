@@ -4,16 +4,27 @@ import useStore from '../../store/useStore';
 import { t, getStatusColor } from '../../utils/textHelpers';
 
 /**
- * Custom React Flow node for characters
- * Shows avatar circle with name, role badge, and status indicator
- * Handles hover → tooltip and click → detail panel
+ * Custom React Flow node for characters.
+ * - Uses centered invisible handles so radial curved chords & focus spokes
+ *   connect seamlessly to the exact perimeter of each card.
+ * - Supports Spotlight dimming, active highlighting, and Focus center styling.
  */
 const CharacterNode = memo(({ data }) => {
-  const { character, lang } = data;
+  const {
+    character,
+    lang,
+    degree = 0,
+    isFocusCenter = false,
+    isHighlighted = false,
+    isDimmed = false,
+  } = data;
+
   const setHoveredNode = useStore((s) => s.setHoveredNode);
   const setSelectedNode = useStore((s) => s.setSelectedNode);
   const setPanelOpen = useStore((s) => s.setPanelOpen);
   const selectedNode = useStore((s) => s.selectedNode);
+  const graphMode = useStore((s) => s.graphMode);
+  const enterFocusMode = useStore((s) => s.enterFocusMode);
 
   const isSelected = selectedNode?.id === character.id;
 
@@ -27,9 +38,21 @@ const CharacterNode = memo(({ data }) => {
 
   const handleClick = useCallback(() => {
     setHoveredNode(null);
-    setSelectedNode(character);
-    setPanelOpen(true);
-  }, [character, setHoveredNode, setSelectedNode, setPanelOpen]);
+    if (graphMode === 'focus') {
+      enterFocusMode(character);
+    } else {
+      setSelectedNode(character);
+      setPanelOpen(true);
+    }
+  }, [character, graphMode, enterFocusMode, setHoveredNode, setSelectedNode, setPanelOpen]);
+
+  const handleDoubleClick = useCallback(
+    (e) => {
+      e.stopPropagation();
+      enterFocusMode(character);
+    },
+    [character, enterFocusMode]
+  );
 
   // Role badge colors
   const roleBadgeColor = {
@@ -42,31 +65,45 @@ const CharacterNode = memo(({ data }) => {
   const statusColor = getStatusColor(character.stats?.status);
   const borderColor = character.color || '#6B7280';
 
+  const cls = [
+    'character-node',
+    isDimmed ? 'is-dimmed' : '',
+    isHighlighted ? 'is-highlighted' : '',
+    isFocusCenter ? 'is-focus-center' : '',
+  ]
+    .filter(Boolean)
+    .join(' ');
+
   return (
     <div
-      className="character-node"
+      className={cls}
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
       onClick={handleClick}
+      onDoubleClick={handleDoubleClick}
       style={{
-        border: `3px solid ${borderColor}`,
-        boxShadow: isSelected
-          ? `0 0 0 3px ${borderColor}44, 0 4px 20px rgba(0,0,0,0.15)`
-          : '0 2px 8px rgba(0,0,0,0.1)',
-        transform: isSelected ? 'scale(1.08)' : 'scale(1)',
+        border: `${isFocusCenter ? 4 : 3}px solid ${borderColor}`,
+        boxShadow: isFocusCenter
+          ? `0 0 0 6px ${borderColor}33, 0 8px 28px rgba(0,0,0,0.32)`
+          : isSelected || isHighlighted
+          ? `0 0 0 4px ${borderColor}44, 0 6px 20px rgba(0,0,0,0.22)`
+          : '0 2px 10px rgba(0,0,0,0.14)',
+        transform: isFocusCenter ? 'scale(1.12)' : isSelected ? 'scale(1.06)' : 'scale(1)',
       }}
     >
-      {/* Connection handles */}
-      <Handle type="target" position={Position.Top} className="node-handle" />
-      <Handle type="source" position={Position.Bottom} className="node-handle" />
-      <Handle type="target" position={Position.Left} className="node-handle" />
-      <Handle type="source" position={Position.Right} className="node-handle" />
+      {/* Centered invisible handles for clean radial/ego Bezier geometry */}
+      <Handle type="target" position={Position.Top} className="node-handle-center" />
+      <Handle type="source" position={Position.Bottom} className="node-handle-center" />
+
+      {/* Connection count badge */}
+      {degree > 0 && (
+        <span className="node-degree-badge" title={`${degree} links`}>
+          {degree}
+        </span>
+      )}
 
       {/* Avatar circle with initial */}
-      <div
-        className="node-avatar"
-        style={{ backgroundColor: borderColor }}
-      >
+      <div className="node-avatar" style={{ backgroundColor: borderColor }}>
         <span>{character.name.charAt(0)}</span>
       </div>
 

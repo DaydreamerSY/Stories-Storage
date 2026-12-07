@@ -45,7 +45,10 @@ const useStore = create((set) => ({
       storyData: null,
       selectedNode: null,
       hoveredNode: null,
+      hoveredEdgeId: null,
       panelOpen: false,
+      graphMode: 'radial',
+      focusCharacterId: null,
       eraFilter: 'all',
       groupFilter: 'all',
       relationshipFilter: 'all',
@@ -63,6 +66,37 @@ const useStore = create((set) => ({
 
   hoveredNode: null,
   setHoveredNode: (node) => set({ hoveredNode: node }),
+
+  hoveredEdgeId: null,
+  setHoveredEdgeId: (edgeId) => set({ hoveredEdgeId: edgeId }),
+
+  // Graph view mode: 'radial' (overview) | 'focus' (ego-centric 1-hop)
+  graphMode: 'radial',
+  setGraphMode: (mode) => set({ graphMode: mode }),
+
+  focusCharacterId: null,
+  setFocusCharacterId: (id) => set({ focusCharacterId: id }),
+
+  enterFocusMode: (character) =>
+    set({
+      graphMode: 'focus',
+      focusCharacterId: character?.id || null,
+      selectedNode: character || null,
+      panelOpen: Boolean(character),
+      hoveredNode: null,
+      hoveredEdgeId: null,
+    }),
+
+  exitFocusMode: () =>
+    set({
+      graphMode: 'radial',
+      focusCharacterId: null,
+      hoveredNode: null,
+      hoveredEdgeId: null,
+    }),
+
+  showAllLabels: false,
+  toggleShowAllLabels: () => set((state) => ({ showAllLabels: !state.showAllLabels })),
 
   // UI State
   activeTab: 'graph',

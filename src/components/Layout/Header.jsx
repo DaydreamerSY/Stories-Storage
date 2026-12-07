@@ -10,6 +10,7 @@ export default function Header() {
   const { t, i18n } = useTranslation();
   const activeTab   = useStore((s) => s.activeTab);
   const setActiveTab = useStore((s) => s.setActiveTab);
+  const graphMode   = useStore((s) => s.graphMode);
   const stories     = useStore((s) => s.stories);
   const currentStoryId = useStore((s) => s.currentStoryId);
   const setCurrentStoryId = useStore((s) => s.setCurrentStoryId);
@@ -97,8 +98,8 @@ export default function Header() {
       </div>
 
       <div className="header-right">
-        {/* Era filter — graph tab only */}
-        {storyData?.eras && activeTab === 'graph' && (
+        {/* Era filter — graph Overview mode only */}
+        {storyData?.eras && activeTab === 'graph' && graphMode === 'radial' && (
           <select
             className="filter-select"
             value={eraFilter}
@@ -113,8 +114,8 @@ export default function Header() {
           </select>
         )}
 
-        {/* Group filter — graph tab only */}
-        {activeTab === 'graph' && (
+        {/* Group filter — graph Overview mode only */}
+        {activeTab === 'graph' && graphMode === 'radial' && (
           <select
             className="filter-select"
             value={groupFilter}

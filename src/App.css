@@ -377,6 +377,11 @@ body {
 .graph-canvas-wrapper {
   width: 100%;
   height: 100%;
+  transition: width 0.25s ease;
+}
+
+.graph-canvas-wrapper.has-panel {
+  width: calc(100% - 380px);
 }
 
 /* React Flow overrides */
@@ -393,15 +398,25 @@ body {
   background: var(--node-bg);
   border-radius: var(--radius-lg);
   padding: 12px 16px;
-  min-width: 140px;
+  width: 152px;
   text-align: center;
   cursor: pointer;
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease, filter 0.2s ease;
   position: relative;
 }
 
 .character-node:hover {
-  transform: scale(1.05) !important;
+  transform: scale(1.06) !important;
+  z-index: 10;
+}
+
+.character-node.is-dimmed {
+  opacity: 0.16;
+  filter: grayscale(0.55);
+}
+
+.character-node.is-focus-center {
+  z-index: 15;
 }
 
 .node-handle {
@@ -409,6 +424,62 @@ body {
   height: 8px !important;
   background: var(--border-color) !important;
   border: 2px solid var(--bg-card) !important;
+}
+
+.node-handle-center {
+  position: absolute !important;
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  width: 4px !important;
+  height: 4px !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  border: none !important;
+}
+
+.node-degree-badge {
+  position: absolute;
+  top: 6px;
+  left: 8px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 9px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  color: var(--text-muted);
+  font-size: 10px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Custom Curved Edge Label (EdgeLabelRenderer) */
+.curved-edge-label {
+  position: absolute;
+  pointer-events: none;
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1.5px solid var(--border-color);
+  background: var(--edge-label-bg, rgba(30, 41, 59, 0.94));
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.22);
+  z-index: 30;
+}
+
+.curved-edge-label.is-overview {
+  font-size: 15px;
+  padding: 5px 12px;
+}
+
+.curved-edge-label.is-highlighted {
+  font-weight: 600;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
 }
 
 .node-avatar {
@@ -698,6 +769,50 @@ body {
   border-left: 3px solid;
 }
 
+.panel-rel-item--clickable {
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.panel-rel-item--clickable:hover {
+  background: var(--bg-hover);
+  transform: translateX(2px);
+}
+
+.panel-actions {
+  margin-bottom: 20px;
+}
+
+.panel-focus-btn {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--accent);
+  background: rgba(59, 130, 246, 0.12);
+  color: var(--accent-hover);
+  border-radius: var(--radius);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.panel-focus-btn:hover,
+.panel-focus-btn.is-active {
+  background: var(--accent);
+  color: #fff;
+}
+
+[data-theme="light"] .panel-focus-btn {
+  background: rgba(123, 45, 0, 0.08);
+  color: var(--accent);
+}
+
+[data-theme="light"] .panel-focus-btn:hover,
+[data-theme="light"] .panel-focus-btn.is-active {
+  background: var(--accent);
+  color: #fff;
+}
+
 .rel-type {
   font-size: 10px;
   font-weight: 700;
@@ -734,27 +849,134 @@ body {
   color: var(--text-secondary);
 }
 
-/* ===== Graph Legend ===== */
-.graph-legend {
+/* ===== Graph Toolbar & Interactive Legend ===== */
+.graph-toolbar {
   position: absolute;
   top: 12px;
   left: 12px;
   z-index: 10;
   display: flex;
-  gap: 16px;
-  padding: 8px 14px;
+  flex-direction: column;
+  gap: 8px;
+  max-width: calc(100vw - 24px);
+}
+
+.graph-mode-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.graph-mode-seg {
+  display: inline-flex;
+  padding: 3px;
+  gap: 3px;
   background: var(--bg-secondary);
   border: 1px solid var(--border-color);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
 }
 
-.legend-item {
+.mode-btn,
+.labels-toggle-btn {
+  padding: 5px 11px;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.mode-btn:hover,
+.labels-toggle-btn:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.mode-btn.active {
+  background: var(--accent);
+  color: #fff;
+}
+
+.labels-toggle-btn {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow);
+}
+
+.labels-toggle-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.focus-target-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-primary);
+  box-shadow: var(--shadow);
+}
+
+.focus-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.graph-legend {
   display: flex;
   align-items: center;
   gap: 6px;
+  flex-wrap: wrap;
+  padding: 6px 10px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.legend-item-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
   font-size: 11px;
+  font-weight: 500;
   color: var(--text-secondary);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.legend-item-btn:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.legend-item-btn.active {
+  background: var(--bg-primary);
+  border-color: var(--accent);
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.legend-item-btn.dimmed {
+  opacity: 0.42;
 }
 
 /* ===== Timeline View ===== */

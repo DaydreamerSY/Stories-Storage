@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useEffect } from 'react';
+import { useCallback, useMemo, useEffect, useRef } from 'react';
 import {
   ReactFlow,
   Background,
@@ -6,65 +6,155 @@ import {
   MiniMap,
   useNodesState,
   useEdgesState,
+  useReactFlow,
   MarkerType,
 } from '@xyflow/react';
 import '@xyflow/react/dist/style.css';
 import { useTranslation } from 'react-i18next';
 import useStore from '../../store/useStore';
 import CharacterNode from './CharacterNode';
+import CurvedEdge from './CurvedEdge';
 import HoverTooltip from '../InfoPanel/HoverTooltip';
 import { buildGraph } from '../../utils/graphLayout';
 
-/**
- * Main graph canvas component
- * Renders React Flow with character nodes and relationship edges
- */
 const nodeTypes = { characterNode: CharacterNode };
+const edgeTypes = { curvedEdge: CurvedEdge };
 
+/**
+ * Main graph canvas component.
+ * Renders React Flow with Radial Grouped Overview & Ego-Centric Focus View,
+ * Spotlight 1-hop highlighting, edge hover inspection, and smooth auto-fitView.
+ */
 export default function GraphCanvas() {
   const { i18n } = useTranslation();
   const lang = i18n.language;
+  const { fitView } = useReactFlow();
+
   const storyData = useStore((s) => s.storyData);
   const eraFilter = useStore((s) => s.eraFilter);
   const groupFilter = useStore((s) => s.groupFilter);
+  const relationshipFilter = useStore((s) => s.relationshipFilter);
+  const graphMode = useStore((s) => s.graphMode);
+  const focusCharacterId = useStore((s) => s.focusCharacterId);
+  const showAllLabels = useStore((s) => s.showAllLabels);
   const hoveredNode = useStore((s) => s.hoveredNode);
+  const selectedNode = useStore((s) => s.selectedNode);
+  const panelOpen = useStore((s) => s.panelOpen);
+  const hoveredEdgeId = useStore((s) => s.hoveredEdgeId);
+  const setHoveredEdgeId = useStore((s) => s.setHoveredEdgeId);
+  const setSelectedNode = useStore((s) => s.setSelectedNode);
+  const setPanelOpen = useStore((s) => s.setPanelOpen);
 
-  // Build graph from data + filters
-  const { nodes: initialNodes, edges: initialEdges } = useMemo(
-    () => buildGraph(storyData, lang, eraFilter, groupFilter),
-    [storyData, lang, eraFilter, groupFilter]
+  // Active Spotlight node: hovered node takes precedence over selected node
+  const activeNodeId = hoveredNode?.id || selectedNode?.id || null;
+
+  const { nodes: computedNodes, edges: computedEdges, resolvedFocusId } = useMemo(
+    () =>
+      buildGraph(storyData, {
+        lang,
+        eraFilter,
+        groupFilter,
+        relationshipFilter,
+        graphMode,
+        focusCharacterId,
+        activeNodeId,
+        hoveredEdgeId,
+        showAllLabels,
+      }),
+    [
+      storyData,
+      lang,
+      eraFilter,
+      groupFilter,
+      relationshipFilter,
+      graphMode,
+      focusCharacterId,
+      activeNodeId,
+      hoveredEdgeId,
+      showAllLabels,
+    ]
   );
 
   const [nodes, setNodes, onNodesChange] = useNodesState([]);
   const [edges, setEdges, onEdgesChange] = useEdgesState([]);
 
-  // Update nodes/edges when data changes
+  const layoutKey = `${storyData?.id || ''}|${graphMode}|${resolvedFocusId || ''}|${eraFilter}|${groupFilter}`;
+  const prevLayoutKeyRef = useRef('');
+
+  // Sync nodes & edges; preserve user-dragged positions while layout key is unchanged
   useEffect(() => {
-    setNodes(initialNodes);
+    const layoutChanged = prevLayoutKeyRef.current !== layoutKey;
+    prevLayoutKeyRef.current = layoutKey;
+
+    if (layoutChanged) {
+      setNodes(computedNodes);
+    } else {
+      setNodes((prev) => {
+        const posMap = new Map(prev.map((n) => [n.id, n.position]));
+        return computedNodes.map((n) => ({
+          ...n,
+          position: posMap.get(n.id) || n.position,
+        }));
+      });
+    }
+
     setEdges(
-      initialEdges.map((e) => ({
+      computedEdges.map((e) => ({
         ...e,
-        markerEnd: { type: MarkerType.ArrowClosed, width: 15, height: 15 },
+        markerEnd: {
+          type: MarkerType.ArrowClosed,
+          width: 14,
+          height: 14,
+          color: e.style?.stroke,
+        },
       }))
     );
-  }, [initialNodes, initialEdges, setNodes, setEdges]);
+  }, [computedNodes, computedEdges, layoutKey, setNodes, setEdges]);
 
-  const onNodeDragStop = useCallback(() => {
-    // Nodes are draggable by default — positions persist in state
-  }, []);
+  // Smoothly refit camera after nodes measure on layout change, story switch, or panel toggle
+  useEffect(() => {
+    if (computedNodes.length === 0) return;
+    const timer = window.setTimeout(() => {
+      fitView({ padding: 0.22, duration: 350 });
+    }, 80);
+    return () => window.clearTimeout(timer);
+  }, [layoutKey, panelOpen, computedNodes.length, fitView]);
+
+  const onPaneClick = useCallback(() => {
+    if (graphMode === 'radial') {
+      setSelectedNode(null);
+      setPanelOpen(false);
+    }
+  }, [graphMode, setSelectedNode, setPanelOpen]);
+
+  const onEdgeMouseEnter = useCallback(
+    (_, edge) => {
+      setHoveredEdgeId(edge.id);
+    },
+    [setHoveredEdgeId]
+  );
+
+  const onEdgeMouseLeave = useCallback(() => {
+    setHoveredEdgeId(null);
+  }, [setHoveredEdgeId]);
+
+  const showTooltip = hoveredNode && !(panelOpen && selectedNode?.id === hoveredNode.id);
 
   return (
-    <div className="graph-canvas-wrapper">
+    <div className={`graph-canvas-wrapper ${panelOpen ? 'has-panel' : ''}`}>
       <ReactFlow
         nodes={nodes}
         edges={edges}
         onNodesChange={onNodesChange}
         onEdgesChange={onEdgesChange}
-        onNodeDragStop={onNodeDragStop}
+        onPaneClick={onPaneClick}
+        onEdgeMouseEnter={onEdgeMouseEnter}
+        onEdgeMouseLeave={onEdgeMouseLeave}
         nodeTypes={nodeTypes}
+        edgeTypes={edgeTypes}
         fitView
-        fitViewOptions={{ padding: 0.2 }}
-        minZoom={0.3}
+        fitViewOptions={{ padding: 0.22 }}
+        minZoom={0.15}
         maxZoom={2}
         attributionPosition="bottom-left"
         proOptions={{ hideAttribution: true }}
@@ -79,7 +169,7 @@ export default function GraphCanvas() {
       </ReactFlow>
 
       {/* Hover tooltip overlay */}
-      {hoveredNode && <HoverTooltip character={hoveredNode} lang={lang} />}
+      {showTooltip && <HoverTooltip character={hoveredNode} lang={lang} />}
     </div>
   );
 }

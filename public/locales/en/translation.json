@@ -21,7 +21,14 @@
     "fitView": "Fit View",
     "filterByEra": "Filter by Era",
     "allEras": "All Eras",
-    "showRelationships": "Show Relationships"
+    "showRelationships": "Show Relationships",
+    "overview": "Overview",
+    "focus": "Focus",
+    "labels": "Labels",
+    "allTypes": "All",
+    "focusOnCharacter": "Focus Map",
+    "backToOverview": "Back to Overview",
+    "connections": "connections"
   },
   "panel": {
     "biography": "Biography",

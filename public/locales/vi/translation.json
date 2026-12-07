@@ -21,7 +21,14 @@
     "fitView": "Vừa Khung",
     "filterByEra": "Lọc Theo Thời Kỳ",
     "allEras": "Tất Cả",
-    "showRelationships": "Hiện Quan Hệ"
+    "showRelationships": "Hiện Quan Hệ",
+    "overview": "Tổng Quan",
+    "focus": "Tâm Điểm",
+    "labels": "Nhãn Dây",
+    "allTypes": "Tất Cả",
+    "focusOnCharacter": "Xem Tâm Điểm",
+    "backToOverview": "Về Tổng Quan",
+    "connections": "liên kết"
   },
   "panel": {
     "biography": "Tiểu Sử",
